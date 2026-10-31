@@ -530,14 +530,14 @@ const DAYS = [
     city:'Fort Worth → Orlando', theme:'orlando',
     summary:'Fort Worth Zoo · AA2186 DFW→MCO · Royal Pacific check-in',
     lodging:{ name:'Loews Royal Pacific Resort', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/19YiowcSX28ifQHXbDfXzPjCG93SaoPpQ/view', addr:'6300 Hollywood Way, Orlando, FL 32819', map:'https://www.google.com/maps/dir/?api=1&destination=Loews+Royal+Pacific+Resort,6300+Hollywood+Way,Orlando,FL+32819' },
-    flights:[{ num:'AA2186', airline:'American Airlines', from:'DFW', to:'MCO', dep:'~18:45 DFW', arr:'~22:00 MCO', cabin:'Economy', doc:'https://drive.google.com/file/d/19AthULv_hU1dIM0hs44cidvP1J3ZRjLJ/view', depTerm:'DFW C', arrTerm:'MCO B', checkin:'https://www.aa.com/reservation/view/find-your-reservation', track:'https://www.flightradar24.com/AA2186' }],
+    flights:[{ num:'AA2186', airline:'American Airlines', from:'DFW', to:'MCO', dep:'18:05 DFW', arr:'21:42 MCO', cabin:'Economy', doc:'https://drive.google.com/file/d/19AthULv_hU1dIM0hs44cidvP1J3ZRjLJ/view', depTerm:'DFW C', arrTerm:'MCO B', checkin:'https://www.aa.com/reservation/view/find-your-reservation', track:'https://www.flightradar24.com/AA2186' }],
     docs:[],
     timeline:[
       { time:'~09:00', icon:'💼', text:'<strong>Nicholas working</strong>', map:null, warn:null },
       { time:'~09:00', icon:'🦒', text:'Fort Worth Zoo — Cheryl + kids', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Fort+Worth+Zoo,Fort+Worth,TX&travelmode=driving', warn:null },
       { time:'~16:00', icon:'🧳', text:'Pack + checkout, rideshare to DFW', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Dallas+Fort+Worth+International+Airport&travelmode=driving', warn:null },
-      { time:'~18:45', icon:'✈️', text:'AA2186 departs DFW', map:null, warn:null },
-      { time:'~22:00', icon:'✈️', text:'Arrive MCO — straight to hotel, no restaurant', map:null, warn:null },
+      { time:'18:05', icon:'✈️', text:'AA2186 departs DFW', map:null, warn:null },
+      { time:'~21:42', icon:'✈️', text:'Arrive MCO — straight to hotel, no restaurant', map:null, warn:null },
       { time:'~22:30', icon:'🚗', text:'UberXL MCO → Loews Royal Pacific Resort (~15–20 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Orlando+International+Airport&destination=Loews+Royal+Pacific+Resort,Universal+Orlando&travelmode=driving', warn:null }
     ],
     meals:[
@@ -716,8 +716,8 @@ const DAYS = [
   {
     id:'dec28', date:'2026-12-28', label:'28 Dec', day:'Monday',
     city:'Vermont → Boston', theme:'boston',
-    summary:'Drive: Ben & Jerry\'s · Concord lunch · Boston Long Wharf',
-    lodging:{ name:'Boston Marriott Long Wharf', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1xHZpnCDvR9ttpUUwNrCBxDVh-RlsIz6N/view', addr:'296 State St, Boston, MA 02109', map:'https://www.google.com/maps/dir/?api=1&destination=Boston+Marriott+Long+Wharf,296+State+St,Boston,MA+02109' },
+    summary:'Drive: Ben & Jerry\'s · Concord lunch · The Dagny Boston',
+    lodging:{ name:'The Dagny Boston', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1onKmXzwEUjdFgwLJzCygX7PJIWW_NyUM/view', addr:'89 Broad St, Boston, MA 02110', map:'https://www.google.com/maps/dir/?api=1&destination=The+Dagny+Boston,89+Broad+St,Boston,MA+02110' },
     flights:[], docs:[],
     timeline:[
       { time:'~08:30', icon:'🌅', text:'Wake, feed baby, final pack', map:null, warn:null },
@@ -725,19 +725,19 @@ const DAYS = [
       { time:'~10:05', icon:'🍦', text:'<strong>Ben & Jerry\'s Factory Tour</strong>, Waterbury (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Smugglers+Notch+Resort,Jeffersonville,Vermont&destination=Ben+and+Jerrys+Factory,Waterbury,Vermont&travelmode=driving', warn:null },
       { time:'~10:05', icon:'🍩', text:'Cold Hollow Cider Mill — cider donuts (same stop)', map:'https://www.google.com/maps/dir/?api=1&origin=Ben+and+Jerrys+Factory,Waterbury,Vermont&destination=Cold+Hollow+Cider+Mill,Waterbury,Vermont&travelmode=driving', warn:null },
       { time:'~12:50', icon:'🍔', text:'Concord, NH — lunch + mandatory 2-hr car-seat break (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Waterbury,Vermont&destination=Concord,New+Hampshire&travelmode=driving', warn:null },
-      { time:'~15:00', icon:'🏨', text:'Check in Boston Marriott Long Wharf', map:'https://www.google.com/maps/dir/?api=1&origin=Concord,New+Hampshire&destination=Boston+Marriott+Long+Wharf,Boston,MA&travelmode=driving', warn:null }
+      { time:'~15:00', icon:'🏨', text:'Check in The Dagny Boston (check-in from 16:00 — ask for early check-in or use bell-desk luggage hold)', map:'https://www.google.com/maps/dir/?api=1&origin=Concord,New+Hampshire&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'Condo before departure' },
       { tag:'Lunch', text:'Concord, NH rest stop — casual, not a food destination' },
-      { tag:'Dinner', text:'Light/easy near Long Wharf — save bigger Boston food for tomorrow' }
+      { tag:'Dinner', text:'Light/easy near The Dagny — save bigger Boston food for tomorrow' }
     ]
   },
   {
     id:'dec29', date:'2026-12-29', label:'29 Dec', day:'Tuesday',
     city:'Boston', theme:'boston',
     summary:'Aquarium · Quincy Market · Children\'s Museum · North End cannoli',
-    lodging:{ name:'Boston Marriott Long Wharf', status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:'The Dagny Boston', status:'booked', ci:false, co:false, doc:null },
     flights:[], docs:[
       { label:'New England Aquarium tickets', doc:null },
       { label:'Boston Children\'s Museum tickets', doc:null }
@@ -750,7 +750,7 @@ const DAYS = [
       { time:'~17:00', icon:'⛸️', text:'Frog Pond skating + Parker House cream pie — bonus only if energy allows', map:null, warn:null }
     ],
     meals:[
-      { tag:'Breakfast', text:'Hotel (Long Wharf foregoes Gold free breakfast — check what\'s on offer)' },
+      { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person, not included in room rate' },
       { tag:'Lunch', text:'Quincy Market — clam chowder + lobster roll' },
       { tag:'Dinner', text:'Regina Pizzeria — North End (on the walk back from Children\'s Museum, historic since 1926)' },
       { tag:'Treat', text:'North End cannoli — Mike\'s or Modern Pastry' }
@@ -759,43 +759,43 @@ const DAYS = [
   {
     id:'dec30', date:'2026-12-30', label:'30 Dec', day:'Wednesday',
     city:'Boston → NYC', theme:'nyc',
-    summary:'Drive: Providence Children\'s Museum · New Haven apizza · Conrad check-in',
-    lodging:{ name:'Conrad New York Downtown', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1T6pjP6zKbm3z4q48FjOcYbxjwbpP0aXn/view', addr:'102 North End Ave, New York, NY 10282', map:'https://www.google.com/maps/dir/?api=1&destination=Conrad+New+York+Downtown,102+North+End+Ave,New+York,NY+10282' },
-    flights:[], docs:[{ label:'SpotHero Parking — Conrad (30–31 Dec)', doc:'https://drive.google.com/file/d/1F2zWu3fDLHIczTfcgsNYM97eT2KdgYeF/view' }],
+    summary:'Drive: Providence Children\'s Museum · New Haven apizza · Gild Hall check-in',
+    lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/19wLEJlCsi2epnNE8ekaBgGrW7F6KSmUS/view', addr:'15 Gold St, New York, NY 10038', map:'https://www.google.com/maps/dir/?api=1&destination=Gild+Hall+A+Thompson+Hotel,15+Gold+St,New+York,NY+10038' },
+    flights:[], docs:[{ label:'SpotHero Parking ⚠ 60 North End Ave (old Conrad site) — ~15 min walk from Gild Hall; 30 Dec 19:00–31 Dec 19:00', doc:'https://drive.google.com/file/d/1F2zWu3fDLHIczTfcgsNYM97eT2KdgYeF/view' }],
     timeline:[
-      { time:'~09:30', icon:'🍳', text:'Breakfast at Long Wharf before checkout', map:null, warn:null },
+      { time:'~09:30', icon:'🍳', text:'Breakfast at The Dagny before checkout — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00)', map:null, warn:null },
       { time:'~10:00', icon:'🚗', text:'Checkout + depart Boston (I-95 S via Providence → New Haven → Manhattan)', map:null, warn:null },
       { time:'~11:00', icon:'👶', text:'<strong>Providence Children\'s Museum</strong>, RI (~75 min — car-seat break + real activity)', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Marriott+Long+Wharf,Boston&destination=Providence+Childrens+Museum,Providence,Rhode+Island&travelmode=driving', warn:null },
       { time:'~13:00', icon:'🍕', text:'<strong>New Haven apizza</strong> — Frank Pepe\'s or Sally\'s (~60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Providence,Rhode+Island&destination=Frank+Pepe+Pizzeria,New+Haven,Connecticut&travelmode=driving', warn:'Both can have long waits — pick shorter queue on arrival or call ahead' },
-      { time:'~17:00', icon:'🏨', text:'Check in Conrad New York Downtown', map:'https://www.google.com/maps/dir/?api=1&origin=New+Haven,Connecticut&destination=Conrad+New+York+Downtown,New+York,NY&travelmode=driving', warn:null }
+      { time:'~17:00', icon:'🏨', text:'Check in Gild Hall, Financial District (check-in from 15:00)', map:'https://www.google.com/maps/dir/?api=1&origin=New+Haven,Connecticut&destination=Gild+Hall,15+Gold+St,New+York,NY&travelmode=driving', warn:null }
     ],
     meals:[
-      { tag:'Breakfast', text:'Long Wharf before checkout' },
+      { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person' },
       { tag:'Lunch', text:'New Haven apizza — Pepe\'s or Sally\'s (a real food destination)' },
-      { tag:'Dinner', text:'Casual near Conrad or delivery — long day' }
+      { tag:'Dinner', text:'Casual near Gild Hall or delivery — long day' }
     ]
   },
   {
     id:'dec31', date:'2026-12-31', label:'31 Dec', day:'Thursday',
     city:'New York City — Departure', theme:'nyc',
     summary:'Statue of Liberty · 9/11 Memorial · OWO · SQ23 22:05',
-    lodging:{ name:'Conrad New York Downtown', status:'booked', ci:false, co:true, doc:null },
+    lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:false, co:true, doc:null },
     flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Premium Economy', doc:'https://drive.google.com/file/d/1g0Yehd9flAxbTYYMdxfLYS2K8B_WGXON/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
     docs:[
       { label:'Statue of Liberty ferry — timed entry', doc:null },
       { label:'One World Observatory — timed entry', doc:null }
     ],
     timeline:[
-      { time:'~09:00', icon:'🗽', text:'<strong>Statue of Liberty ferry</strong> — Liberty Island only (book earliest ~9:00–9:30am slot)', map:'https://www.google.com/maps/dir/?api=1&origin=Conrad+New+York+Downtown,New+York&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
-      { time:'~12:00', icon:'🥪', text:'Lunch + farewell cheesecake — <strong>Stage Door Deli</strong>, 26 Vesey St (steps from Conrad)', map:'https://www.google.com/maps/dir/?api=1&origin=Battery+Park+City,New+York&destination=26+Vesey+St,New+York,NY&travelmode=walking', warn:null },
+      { time:'~09:00', icon:'🗽', text:'<strong>Statue of Liberty ferry</strong> — Liberty Island only (book earliest ~9:00–9:30am slot)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
+      { time:'~12:00', icon:'🥪', text:'Lunch + farewell cheesecake — <strong>Stage Door Deli</strong>, 26 Vesey St (~10 min walk from Gild Hall)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=26+Vesey+St,New+York,NY&travelmode=walking', warn:null },
       { time:'~13:30', icon:'🕊️', text:'9/11 Memorial reflecting pools — brief walk (same WTC complex, no transit)', map:null, warn:null },
       { time:'~15:30', icon:'🌆', text:'<strong>One World Observatory</strong> — book ~3:30–3:45pm for golden-hour skyline (sunset 4:35pm)', map:'https://www.google.com/maps/dir/?api=1&origin=9%2F11+Memorial+%26+Museum,New+York,NY&destination=One+World+Observatory,285+Fulton+St,New+York,NY&travelmode=walking', warn:null },
-      { time:'~17:00', icon:'🚗', text:'Self-drive Hertz minivan → JFK Federal Circle (15.6 mi — budget 45min–1h15m for NYE traffic)', map:'https://www.google.com/maps/dir/?api=1&origin=Conrad+New+York+Downtown,New+York&destination=Hertz+Car+Rental,Federal+Circle,JFK+Airport&travelmode=driving', warn:null },
+      { time:'~17:00', icon:'🚗', text:'Self-drive Hertz minivan → JFK Federal Circle (15.6 mi — budget 45min–1h15m for NYE traffic)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Hertz+Car+Rental,Federal+Circle,JFK+Airport&travelmode=driving', warn:null },
       { time:'~18:00', icon:'🚇', text:'Return minivan → free AirTrain to T4 (~4 min, every 5 min, no fare)', map:null, warn:null },
       { time:'22:05', icon:'✈️', text:'<strong>SQ23 departs JFK T4</strong> → Singapore', map:null, warn:null }
     ],
     meals:[
-      { tag:'Breakfast', text:'ATRIO at the Conrad — in-hotel, zero transit before the ferry' },
+      { tag:'Breakfast', text:'Near Gild Hall (Financial District) — no longer free for adults since the Conrad switch; budget ~$80–120 for the family before the ferry' },
       { tag:'Lunch', text:'Stage Door Deli, 26 Vesey St — pastrami/Reuben + NY cheesecake (all four WTC stops in the same complex)' }
     ]
   },
@@ -822,8 +822,8 @@ const LOCKED_COSTS = [
   { label:'Loews Royal Pacific Resort (2 nts)',             cat:'hotels',     amt:1970.51, date:'2026-12-18' },
   { label:"Disney's Beach Club Resort (4 nts)",             cat:'hotels',     amt:3364.56, date:'2026-12-20' },
   { label:"Smugglers' Notch Resort (4 nts)",                cat:'hotels',     amt:5315.98, date:'2026-12-24' },
-  { label:'Boston Marriott Long Wharf (2 nts)',             cat:'hotels',     amt:1017.46, date:'2026-12-28' },
-  { label:'Conrad New York Downtown (1 nt)',                cat:'hotels',     amt:759.48,  date:'2026-12-30' },
+  { label:'The Dagny Boston (2 nts)',                        cat:'hotels',     amt:532.25,  date:'2026-12-28' },
+  { label:'Gild Hall (1 nt)',                               cat:'hotels',     amt:599.70,  date:'2026-12-30' },
   { label:'Universal Park-to-Park + Epic Universe Tickets (4 pax)', cat:'activities', amt:1706.40, date:'2026-12-19' },
   { label:'Epic Universe Express Passes (4 pax)',           cat:'activities', amt:1277.96, date:'2026-12-20' },
   { label:"Disney 2-Day Base Tickets (4 pax)",              cat:'activities', amt:1621.86, date:'2026-12-21' },

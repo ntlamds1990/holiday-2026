@@ -123,6 +123,6 @@ All confirmed booking PDFs are now linked via Google Drive. Open items remaining
 ---
 
 ## 3-line session close
-- Budget_12 sync: corrected SQ24 arrival (17:25), AA865 fare/times/cabin, Universal upgrade ($1,706), hotel actuals, airline change to United for MCO→BTV, SUV→minivan throughout; linked 20 booking PDFs across all hotel, flight, and activity doc slots
-- Next: theme park strategies for Dec 19 (Universal), Dec 20 (Epic Universe), Dec 21 (Hollywood Studios); book Top of Rock / Statue of Liberty / OWO ASAP; Tavern on the Green opens 15 Oct
-- Marriott Long Wharf occupancy fix (1 adult only — Nicholas to call Marriott) is the only open action item before the 15 Oct reservation window
+- Budget_13 sync: Boston hotel → The Dagny Boston (89 Broad St, $532.25, doc linked); NYC hotel → Gild Hall (15 Gold St, $599.70, doc linked); AA2186 times corrected to 18:05/21:42; all Conrad/Long Wharf references purged; SpotHero warning added (old Conrad site, needs rebook)
+- Next: theme park strategies for Dec 19 (Universal), Dec 20 (Epic Universe), Dec 21 (Hollywood Studios); book Top of Rock / Statue of Liberty / OWO ASAP; SpotHero rebook near Gild Hall (Gold St) is a live open action
+- LOCKED_COSTS total updated to ~$32,257 (down from ~$32,734 due to hotel switches)
