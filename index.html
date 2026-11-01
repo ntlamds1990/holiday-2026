@@ -463,8 +463,8 @@ const DAYS = [
     summary:'Bryant Park · Top of the Rock · AMNH · Tavern on the Green',
     lodging:{ name:'Residence Inn Times Square', status:'booked', ci:false, co:false, doc:null },
     flights:[], docs:[
-      { label:'Top of the Rock — timed entry', doc:null },
-      { label:'AMNH tickets', doc:null },
+      { label:'Top of the Rock — timed entry 11:00', doc:'https://drive.google.com/file/d/1qzxWTaDq4-kfZYqjcJTUTlQms5ZGu8XL/view' },
+      { label:'AMNH tickets', doc:'https://drive.google.com/file/d/1HVPsoAe4-HI4gWRrMij10J4bc8NHcStM/view' },
       { label:'Tavern on the Green — reservation (opens 15 Oct)', doc:null }
     ],
     timeline:[
@@ -472,7 +472,7 @@ const DAYS = [
       { time:'07:00 ⚠️', icon:'📱', text:'<strong>Buy Guardians: Cosmic Rewind LLSP</strong> — 7-day window opens today (EPCOT visit is Dec 22)', map:null, warn:'Buy Guardians Cosmic Rewind ($~80 for 4) on My Disney Experience app at exactly 7am ET — also buy Lightning Lane Multi Pass for EPCOT day (Frozen Ever After, Remy\'s, Test Track, Soarin\'). LLMP can be stacked: once you tap in on one, book the next immediately.' },
       { time:'~09:30', icon:'🎄', text:'Bryant Park Winter Village + 5th Ave windows', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Bryant+Park,New+York,NY&travelmode=walking', warn:null },
       { time:'~10:15', icon:'🏙️', text:'Rockefeller Center tree', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York&destination=Rockefeller+Center,New+York,NY&travelmode=walking', warn:null },
-      { time:'~10:45', icon:'🌆', text:'<strong>Top of the Rock</strong> — book timed entry 30–45 min after arriving', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York,NY&destination=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&travelmode=walking', warn:null },
+      { time:'11:00', icon:'🌆', text:'<strong>Top of the Rock</strong> — BOOKED 11:00 timed entry', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York,NY&destination=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&travelmode=walking', warn:null },
       { time:'~12:30', icon:'🍕', text:'Quick NY pizza slice — keep pace, not a sit-down', map:null, warn:null },
       { time:'~13:00', icon:'🦕', text:'<strong>American Museum of Natural History</strong> (~3 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=Rockefeller+Center,New+York&destination=American+Museum+of+Natural+History,New+York,NY&travelmode=transit', warn:null },
       { time:'~19:00', icon:'🍽️', text:'<strong>Tavern on the Green</strong> — dinner reservation', map:'https://www.google.com/maps/dir/?api=1&origin=American+Museum+of+Natural+History,New+York&destination=Tavern+on+the+Green,New+York,NY&travelmode=walking', warn:'Reservation opens 15 Oct 2026 — book then' }
@@ -647,14 +647,14 @@ const DAYS = [
       { num:'UA4454', airline:'United', from:'EWR', to:'BTV', dep:'12:22 EWR', arr:'13:43 BTV', cabin:'Economy', doc:'https://drive.google.com/file/d/1R5fC8yrTLBhOdLMCgo1m4v-0GovjKOVy/view', depTerm:'EWR C', arrTerm:'BTV', checkin:'https://www.united.com/en/us/checkin', track:'https://www.flightradar24.com/UAL4454' }
     ],
     docs:[
-      { label:'Hertz Minivan — BTV pickup', doc:'https://drive.google.com/file/d/1bYMdycwhutGnXYwFPl9MaC0AK31CbFuy/view' }
+      { label:'Alamo SUV — BTV pickup', doc:null }
     ],
     timeline:[
       { time:'~05:30', icon:'🚗', text:'UberXL Beach Club → MCO (~20–25 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+International+Airport&travelmode=driving', warn:null },
       { time:'08:00', icon:'✈️', text:'MCO → EWR (arrive 10:40)', map:null, warn:null },
       { time:'10:40', icon:'🕐', text:'~1h42m layover at Newark', map:null, warn:null },
       { time:'12:22', icon:'✈️', text:'EWR → BTV (arrive 13:43)', map:null, warn:null },
-      { time:'~14:00', icon:'🚗', text:'Hertz minivan pickup at BTV (7-day, BTV→JFK one-way)', map:null, warn:null },
+      { time:'~14:00', icon:'🚗', text:'Alamo SUV pickup at BTV (7-day, BTV→JFK one-way)', map:null, warn:null },
       { time:'~14:30', icon:'🛒', text:'Hannaford grocery stop, Burlington (~5 min off route)', map:'https://www.google.com/maps/dir/?api=1&origin=Burlington+International+Airport,Vermont&destination=Hannaford+North+Avenue,Burlington,Vermont&travelmode=driving', warn:null },
       { time:'~15:30', icon:'🏔️', text:"Arrive Smugglers' Notch Resort, Jeffersonville", map:'https://www.google.com/maps/dir/?api=1&origin=Hannaford+North+Avenue,Burlington,Vermont&destination=Smugglers+Notch+Resort,Jeffersonville,Vermont&travelmode=driving', warn:'Use VT-15 — do NOT use VT-108 (Smugglers\' Notch Pass), closed for winter' }
     ],
@@ -671,12 +671,12 @@ const DAYS = [
     timeline:[
       { time:'~08:30', icon:'⛷️', text:'<strong>Ski camp check-in</strong> — Evan & Elena', map:null, warn:null },
       { time:'~09:00', icon:'🎿', text:'Parents alternate: one on slopes, one with baby', map:null, warn:null },
-      { time:'~18:00', icon:'🎄', text:'Christmas dinner — home-cooked at condo or Morse Mountain Grille on-site', map:null, warn:null }
+      { time:'~18:00', icon:'🎄', text:'Christmas dinner — eating out, ~$200 (resort dining TBC; off-site backup open)', map:null, warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'Condo (stocked from Hannaford)' },
       { tag:'Kids\' lunch', text:'Ski camp — confirm if included in camp fee when booking' },
-      { tag:'Christmas dinner', text:'OPEN: home-cooked or Morse Mountain Grille on-site' }
+      { tag:'Christmas dinner', text:'Eating out ~$200 — resort dining TBC; off-site backup open' }
     ]
   },
   {
@@ -717,7 +717,7 @@ const DAYS = [
     id:'dec28', date:'2026-12-28', label:'28 Dec', day:'Monday',
     city:'Vermont → Boston', theme:'boston',
     summary:'Drive: Ben & Jerry\'s · Concord lunch · The Dagny Boston',
-    lodging:{ name:'The Dagny Boston', status:'booked', ci:true, co:false, doc:'https://docs.google.com/document/d/11nDyBv76YOofa29od5SfXjUVPvBdz7tKBUL2huajphU/view', addr:'89 Broad St, Boston, MA 02110', map:'https://www.google.com/maps/dir/?api=1&destination=The+Dagny+Boston,89+Broad+St,Boston,MA+02110' },
+    lodging:{ name:'The Dagny Boston', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1nstjzZqTy1HvmJxJ9PvWsQ07nZk7US9i/view', addr:'89 Broad St, Boston, MA 02110', map:'https://www.google.com/maps/dir/?api=1&destination=The+Dagny+Boston,89+Broad+St,Boston,MA+02110' },
     flights:[], docs:[],
     timeline:[
       { time:'~08:30', icon:'🌅', text:'Wake, feed baby, final pack', map:null, warn:null },
@@ -736,23 +736,23 @@ const DAYS = [
   {
     id:'dec29', date:'2026-12-29', label:'29 Dec', day:'Tuesday',
     city:'Boston', theme:'boston',
-    summary:'Aquarium · Quincy Market · Children\'s Museum · North End cannoli',
+    summary:'Aquarium · Quincy Market · MIT Museum · North End cannoli',
     lodging:{ name:'The Dagny Boston', status:'booked', ci:false, co:false, doc:null },
     flights:[], docs:[
       { label:'New England Aquarium tickets', doc:null },
-      { label:'Boston Children\'s Museum tickets', doc:null }
+      { label:'MIT Museum tickets', doc:null }
     ],
     timeline:[
       { time:'~09:30', icon:'🐟', text:'<strong>New England Aquarium</strong> — walk from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Marriott+Long+Wharf,Boston&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:null },
       { time:'~12:00', icon:'🦞', text:'<strong>Faneuil Hall / Quincy Market</strong> — chowder + lobster roll', map:'https://www.google.com/maps/dir/?api=1&origin=New+England+Aquarium,Boston&destination=Faneuil+Hall+Marketplace,Boston,MA&travelmode=walking', warn:null },
-      { time:'~13:30', icon:'🚗', text:'Drive to Boston Children\'s Museum (~10 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Faneuil+Hall+Marketplace,Boston&destination=Boston+Childrens+Museum,Boston,MA&travelmode=driving', warn:null },
-      { time:'~16:00', icon:'🍮', text:'<strong>North End cannoli</strong> — Mike\'s or Modern Pastry', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Childrens+Museum,Boston&destination=Modern+Pastry,Boston,MA&travelmode=walking', warn:null },
+      { time:'~13:30', icon:'🚗', text:'Drive to MIT Museum, Kendall Square (~15 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Faneuil+Hall+Marketplace,Boston&destination=MIT+Museum,314+Main+St,Cambridge,MA&travelmode=driving', warn:null },
+      { time:'~16:00', icon:'🍮', text:'<strong>North End cannoli</strong> — Mike\'s or Modern Pastry', map:'https://www.google.com/maps/dir/?api=1&origin=MIT+Museum,Cambridge,MA&destination=Modern+Pastry,Boston,MA&travelmode=transit', warn:null },
       { time:'~17:00', icon:'⛸️', text:'Frog Pond skating + Parker House cream pie — bonus only if energy allows', map:null, warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person, not included in room rate' },
       { tag:'Lunch', text:'Quincy Market — clam chowder + lobster roll' },
-      { tag:'Dinner', text:'Regina Pizzeria — North End (on the walk back from Children\'s Museum, historic since 1926)' },
+      { tag:'Dinner', text:'Regina Pizzeria — North End (on the way back from MIT Museum via North End, historic since 1926)' },
       { tag:'Treat', text:'North End cannoli — Mike\'s or Modern Pastry' }
     ]
   },
@@ -782,16 +782,16 @@ const DAYS = [
     lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:false, co:true, doc:null },
     flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Premium Economy', doc:'https://drive.google.com/file/d/1g0Yehd9flAxbTYYMdxfLYS2K8B_WGXON/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
     docs:[
-      { label:'Statue of Liberty ferry — timed entry', doc:'https://docs.google.com/document/d/15Ap0ijalNJ2vo5lpDOifZqutA9ruPPu9eBb_Dx_GCus/view' },
-      { label:'One World Observatory — timed entry', doc:null }
+      { label:'Statue of Liberty ferry — timed entry', doc:'https://drive.google.com/file/d/1PCm0CK5PpxXcuVoz1HvT1wKHu69TVXPg/view' },
+      { label:'One World Observatory — timed entry 13:40', doc:'https://drive.google.com/file/d/1QaiX_c1sYhIAs5DNcJpEcKnmUrqK0OBf/view' }
     ],
     timeline:[
-      { time:'~09:00', icon:'🗽', text:'<strong>Statue of Liberty ferry</strong> — Liberty Island only (book earliest ~9:00–9:30am slot)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
+      { time:'08:30', icon:'🗽', text:'<strong>Statue of Liberty ferry</strong> — BOOKED 08:30 security check-in, Liberty Island + Pedestal', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
       { time:'~12:00', icon:'🥪', text:'Lunch + farewell cheesecake — <strong>Stage Door Deli</strong>, 26 Vesey St (~10 min walk from Gild Hall)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=26+Vesey+St,New+York,NY&travelmode=walking', warn:null },
       { time:'~13:30', icon:'🕊️', text:'9/11 Memorial reflecting pools — brief walk (same WTC complex, no transit)', map:null, warn:null },
-      { time:'~15:30', icon:'🌆', text:'<strong>One World Observatory</strong> — book ~3:30–3:45pm for golden-hour skyline (sunset 4:35pm)', map:'https://www.google.com/maps/dir/?api=1&origin=9%2F11+Memorial+%26+Museum,New+York,NY&destination=One+World+Observatory,285+Fulton+St,New+York,NY&travelmode=walking', warn:null },
-      { time:'~17:00', icon:'🚗', text:'Self-drive Hertz minivan → JFK Federal Circle (15.6 mi — budget 45min–1h15m for NYE traffic)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Hertz+Car+Rental,Federal+Circle,JFK+Airport&travelmode=driving', warn:null },
-      { time:'~18:00', icon:'🚇', text:'Return minivan → free AirTrain to T4 (~4 min, every 5 min, no fare)', map:null, warn:null },
+      { time:'13:40', icon:'🌆', text:'<strong>One World Observatory</strong> — BOOKED 13:40 entry', map:'https://www.google.com/maps/dir/?api=1&origin=9%2F11+Memorial+%26+Museum,New+York,NY&destination=One+World+Observatory,285+Fulton+St,New+York,NY&travelmode=walking', warn:null },
+      { time:'~17:00', icon:'🚗', text:'Self-drive Alamo SUV → JFK Federal Circle (15.6 mi — budget 45min–1h15m for NYE traffic)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Alamo+Rent+A+Car,JFK+Airport&travelmode=driving', warn:null },
+      { time:'~18:00', icon:'🚇', text:'Return Alamo SUV → free AirTrain to T4 (~4 min, every 5 min, no fare)', map:null, warn:null },
       { time:'22:05', icon:'✈️', text:'<strong>SQ23 departs JFK T4</strong> → Singapore', map:null, warn:null }
     ],
     meals:[
@@ -821,14 +821,18 @@ const LOCKED_COSTS = [
   { label:'Residence Inn Times Square (2 nts)',             cat:'hotels',     amt:1275.90, date:'2026-12-14' },
   { label:'Loews Royal Pacific Resort (2 nts)',             cat:'hotels',     amt:1970.51, date:'2026-12-18' },
   { label:"Disney's Beach Club Resort (4 nts)",             cat:'hotels',     amt:3364.56, date:'2026-12-20' },
-  { label:"Smugglers' Notch Resort (4 nts)",                cat:'hotels',     amt:5315.98, date:'2026-12-24' },
-  { label:'The Dagny Boston (2 nts)',                        cat:'hotels',     amt:532.25,  date:'2026-12-28' },
+  { label:"Smugglers' Notch Resort (4 nts)",                cat:'hotels',     amt:5365.98, date:'2026-12-24' },
+  { label:'The Dagny Boston (2 nts)',                        cat:'hotels',     amt:430.54,  date:'2026-12-28' },
   { label:'Gild Hall (1 nt)',                               cat:'hotels',     amt:599.70,  date:'2026-12-30' },
   { label:'Universal Park-to-Park + Epic Universe Tickets (4 pax)', cat:'activities', amt:1706.40, date:'2026-12-19' },
   { label:'Epic Universe Express Passes (4 pax)',           cat:'activities', amt:1277.96, date:'2026-12-20' },
   { label:"Disney 2-Day Base Tickets (4 pax)",              cat:'activities', amt:1621.86, date:'2026-12-21' },
   { label:"Mickey's Very Merry Christmas Party (4 pax)",   cat:'activities', amt:954.26,  date:'2026-12-22' },
-  { label:'Hertz Minivan (7 days, BTV→JFK one-way)',        cat:'transport',  amt:988.45,  date:'2026-12-24' },
+  { label:'AMNH — 15 Dec timed entry (4 pax)',              cat:'activities', amt:129.74,  date:'2026-12-15' },
+  { label:'Top of the Rock — 15 Dec timed entry (4 pax)',  cat:'activities', amt:189.73,  date:'2026-12-15' },
+  { label:'Statue of Liberty ferry (4 pax)',                cat:'activities', amt:87.20,   date:'2026-12-31' },
+  { label:'One World Observatory — 31 Dec 13:40 (4 pax)', cat:'activities', amt:159.05,  date:'2026-12-31' },
+  { label:'Alamo SUV (7 days, BTV→JFK one-way)',           cat:'transport',  amt:798.82,  date:'2026-12-24' },
 ];
 // Note: Worthington Renaissance Fort Worth (2 nts) excluded — cost TBC, work/self split pending
 
