@@ -465,7 +465,7 @@ const DAYS = [
     flights:[], docs:[
       { label:'Top of the Rock — timed entry 11:00', doc:'https://drive.google.com/file/d/1qzxWTaDq4-kfZYqjcJTUTlQms5ZGu8XL/view' },
       { label:'AMNH tickets', doc:'https://drive.google.com/file/d/1HVPsoAe4-HI4gWRrMij10J4bc8NHcStM/view' },
-      { label:'Tavern on the Green — reservation (opens 15 Oct)', doc:null }
+      { label:'Tavern on the Green — 18:30, table for 5 (OpenTable 2110986363)', doc:'https://drive.google.com/file/d/1fTAzF5JSZfaRRjCYij6W2NdCdSCjqR3S/view' }
     ],
     timeline:[
       { time:'~08:30', icon:'🥯', text:'Bagel run — Ess-a-Bagel or H&H before heading out', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Ess-a-Bagel,New+York,NY&travelmode=walking', warn:null },
@@ -475,12 +475,12 @@ const DAYS = [
       { time:'11:00', icon:'🌆', text:'<strong>Top of the Rock</strong> — BOOKED 11:00 timed entry', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York,NY&destination=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&travelmode=walking', warn:null },
       { time:'~12:30', icon:'🍕', text:'Quick NY pizza slice — keep pace, not a sit-down', map:null, warn:null },
       { time:'~13:00', icon:'🦕', text:'<strong>American Museum of Natural History</strong> (~3 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=Rockefeller+Center,New+York&destination=American+Museum+of+Natural+History,New+York,NY&travelmode=transit', warn:null },
-      { time:'~19:00', icon:'🍽️', text:'<strong>Tavern on the Green</strong> — dinner reservation', map:'https://www.google.com/maps/dir/?api=1&origin=American+Museum+of+Natural+History,New+York&destination=Tavern+on+the+Green,New+York,NY&travelmode=walking', warn:'Reservation opens 15 Oct 2026 — book then' }
+      { time:'18:30', icon:'🍽️', text:'<strong>Tavern on the Green</strong> — BOOKED 18:30, table for 5', map:'https://www.google.com/maps/dir/?api=1&origin=American+Museum+of+Natural+History,New+York&destination=Tavern+on+the+Green,New+York,NY&travelmode=walking', warn:'15-min grace period — call (212) 877-8684 if running late' }
     ],
     meals:[
       { tag:'Breakfast', text:'Bagels — Ess-a-Bagel or H&H' },
       { tag:'Lunch', text:'Quick NY pizza slice (en route to AMNH)' },
-      { tag:'Dinner', text:'Tavern on the Green (reservation opens 15 Oct)' }
+      { tag:'Dinner', text:'Tavern on the Green — booked 18:30' }
     ]
   },
   {
@@ -529,7 +529,7 @@ const DAYS = [
     id:'dec18', date:'2026-12-18', label:'18 Dec', day:'Friday',
     city:'Fort Worth → Orlando', theme:'orlando',
     summary:'Fort Worth Zoo · AA2186 DFW→MCO · Royal Pacific check-in',
-    lodging:{ name:'Loews Royal Pacific Resort', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/19YiowcSX28ifQHXbDfXzPjCG93SaoPpQ/view', addr:'6300 Hollywood Way, Orlando, FL 32819', map:'https://www.google.com/maps/dir/?api=1&destination=Loews+Royal+Pacific+Resort,6300+Hollywood+Way,Orlando,FL+32819' },
+    lodging:{ name:'Loews Royal Pacific Resort', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/12RpaaqSq08dNXGiodAwfnZjVDvgtruUp/view', addr:'6300 Hollywood Way, Orlando, FL 32819', map:'https://www.google.com/maps/dir/?api=1&destination=Loews+Royal+Pacific+Resort,6300+Hollywood+Way,Orlando,FL+32819' },
     flights:[{ num:'AA2186', airline:'American Airlines', from:'DFW', to:'MCO', dep:'18:05 DFW', arr:'21:42 MCO', cabin:'Economy', doc:'https://drive.google.com/file/d/19AthULv_hU1dIM0hs44cidvP1J3ZRjLJ/view', depTerm:'DFW C', arrTerm:'MCO B', checkin:'https://www.aa.com/reservation/view/find-your-reservation', track:'https://www.flightradar24.com/AA2186' }],
     docs:[],
     timeline:[
@@ -640,7 +640,7 @@ const DAYS = [
   {
     id:'dec24', date:'2026-12-24', label:'24 Dec', day:'Thursday',
     city:'Orlando → Vermont', theme:'vermont',
-    summary:'MCO→EWR→BTV · Minivan pickup · Smugglers\' Notch check-in',
+    summary:'MCO→EWR→BTV · Alamo SUV pickup · Smugglers\' Notch check-in',
     lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1PXX7WSkPb1H7N4AE2_I-2Kjn-LiZR_KC/view', addr:'4323 VT-108 S, Jeffersonville, VT 05464', map:'https://www.google.com/maps/dir/?api=1&destination=Smugglers+Resort,Jeffersonville,VT+05464' },
     flights:[
       { num:'UA1718', airline:'United', from:'MCO', to:'EWR', dep:'08:00 MCO', arr:'10:40 EWR', cabin:'Economy', doc:'https://drive.google.com/file/d/14p6brlf8G8rUPJRHZmrq2-Se_xLCBIjD/view', depTerm:'MCO B', arrTerm:'EWR C', checkin:'https://www.united.com/en/us/checkin', track:'https://www.flightradar24.com/UAL1718' },
@@ -650,7 +650,7 @@ const DAYS = [
       { label:'Alamo SUV — BTV pickup', doc:null }
     ],
     timeline:[
-      { time:'~05:30', icon:'🚗', text:'UberXL Beach Club → MCO (~20–25 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+International+Airport&travelmode=driving', warn:null },
+      { time:'05:15', icon:'🚗', text:'<strong>UberXXL RESERVED</strong> — Beach Club main lobby → MCO Terminal B, United (~31 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+International+Airport+Terminal+B&travelmode=driving', warn:'Bags checked by 07:15, at gate by 07:45. No driver assigned by ~04:45 → book Lyft or ask the front desk for a taxi.' },
       { time:'08:00', icon:'✈️', text:'MCO → EWR (arrive 10:40)', map:null, warn:null },
       { time:'10:40', icon:'🕐', text:'~1h42m layover at Newark', map:null, warn:null },
       { time:'12:22', icon:'✈️', text:'EWR → BTV (arrive 13:43)', map:null, warn:null },
@@ -819,7 +819,7 @@ const LOCKED_COSTS = [
   { label:'AA865 — JFK→DFW (Economy, 5 pax)',              cat:'flights',    amt:1865.37, date:'2026-12-16' },
   { label:'United UA1718/UA4454 — MCO→EWR→BTV (Economy, 5 pax)', cat:'flights', amt:1380.91, date:'2026-12-24' },
   { label:'Residence Inn Times Square (2 nts)',             cat:'hotels',     amt:1275.90, date:'2026-12-14' },
-  { label:'Loews Royal Pacific Resort (2 nts)',             cat:'hotels',     amt:1970.51, date:'2026-12-18' },
+  { label:'Loews Royal Pacific Resort (2 nts, Pelago)',     cat:'hotels',     amt:1764.86, date:'2026-12-18' },
   { label:"Disney's Beach Club Resort (4 nts)",             cat:'hotels',     amt:3364.56, date:'2026-12-20' },
   { label:"Smugglers' Notch Resort (4 nts)",                cat:'hotels',     amt:5365.98, date:'2026-12-24' },
   { label:'The Dagny Boston (2 nts)',                        cat:'hotels',     amt:430.54,  date:'2026-12-28' },
@@ -832,6 +832,7 @@ const LOCKED_COSTS = [
   { label:'Top of the Rock — 15 Dec timed entry (4 pax)',  cat:'activities', amt:189.73,  date:'2026-12-15' },
   { label:'Statue of Liberty ferry (4 pax)',                cat:'activities', amt:87.20,   date:'2026-12-31' },
   { label:'One World Observatory — 31 Dec 13:40 (4 pax)', cat:'activities', amt:159.05,  date:'2026-12-31' },
+  { label:'UberXXL Beach Club → MCO (Reserve, 05:15)',      cat:'transport',  amt:56.97,   date:'2026-12-24' },
   { label:'Alamo SUV (7 days, BTV→JFK one-way)',           cat:'transport',  amt:798.82,  date:'2026-12-24' },
 ];
 // Note: Worthington Renaissance Fort Worth (2 nts) excluded — cost TBC, work/self split pending
