@@ -493,7 +493,8 @@ const DAYS = [
       { time:'Pre-trip ✅', icon:'📱', text:'<strong>Disney Lightning Lanes should already be booked</strong> — window opened <strong>Sun 13 Dec, 20:00 SGT</strong> (07:00 ET), the night before the flight', map:null, warn:'Disney hotel guests can book 7 days before check-in (Beach Club, 20 Dec) for the whole stay, so both park days were booked in one sitting. HS 21 Dec: Rise of the Resistance Single Pass + Multi Pass. EPCOT 22 Dec: Guardians Single Pass + Multi Pass (Test Track as the top pick). Buy for 4 only (Nicholas, Cheryl, Evan, Elena). Elarie rides free and uses Rider Switch. If anything was missed, fix it in the app before boarding. SQ24 leaves 12:10 SGT on 14 Dec.' },
       { time:'17:25', icon:'✈️', text:'Arrive JFK — immigration, baggage, customs (~1.5–2 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~19:15', icon:'🚗', text:'UberXL → Residence Inn Times Square', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
-      { time:'~20:15', icon:'🏨', text:'Check in. Recovery evening — formula/grocery delivery pre-arranged', map:null, warn:null }
+      { time:'~20:15', icon:'🏨', text:'Check in. Recovery evening.', map:null, warn:null },
+      { time:'~20:45', icon:'🛒', text:'<strong>Groceries, in store:</strong> one adult walks to Whole Foods at Bryant Park (6th Ave, a few blocks north) for formula, nappies, water, milk and snacks. Breakfast is included at the hotel.', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,1033+6th+Ave,New+York&destination=Whole+Foods+Market+Bryant+Park,New+York,NY&travelmode=walking', warn:'Check its closing time. 24-hour pharmacies nearby are the backup for formula and nappies. If everyone is wiped out, order Whole Foods delivery via Amazon instead.' }
     ],
     meals:[{ tag:'Dinner', text:'Room delivery — keep it easy after 18+ hr journey' }]
   },
@@ -535,7 +536,8 @@ const DAYS = [
       { time:'12:06', icon:'✈️', text:'AA865 departs JFK', map:null, warn:null },
       { time:'15:22', icon:'✈️', text:'Arrive DFW', map:null, warn:null },
       { time:'~16:00', icon:'🚗', text:'Rideshare DFW → Worthington Renaissance (~25 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Dallas+Fort+Worth+International+Airport&destination=Worthington+Renaissance+Fort+Worth+Hotel,200+Main+St,Fort+Worth&travelmode=driving', warn:null },
-      { time:'~17:30', icon:'🌆', text:'Sundance Square — walkable from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Sundance+Square,Fort+Worth,TX&travelmode=walking', warn:null }
+      { time:'~17:30', icon:'🌆', text:'Sundance Square — walkable from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Sundance+Square,Fort+Worth,TX&travelmode=walking', warn:null },
+      { time:'Evening', icon:'🛒', text:'<strong>Groceries for the Fort Worth days:</strong> snacks and water for Cheryl\'s two transit days with the kids, plus quick breakfast extras. In store if a shop is walkable from the hotel; otherwise Amazon (Whole Foods) or Instacart delivery to the Worthington.', map:null, warn:'No car here. Small order only: the suite has a fridge but you leave on the 18th.' }
     ],
     meals:[
       { tag:'Breakfast', text:'Hotel before checkout' },
@@ -556,7 +558,8 @@ const DAYS = [
       { time:'~10:30', icon:'🐑', text:'<strong>Barnyard Petting Corral</strong> — Cheryl + kids (opens 10:30am; $5 entry + $3 feed/person)', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Fort+Worth+Stockyards+National+Historic+District,Fort+Worth,TX&travelmode=transit', warn:'Trinity Metro Orange Line from Sundance Square stop (next to Worthington) → Stockyards. Every 15 min, ~$12 day passes for Cheryl + Evan + Elena (newborn free).' },
       { time:'11:30', icon:'🐄', text:'<strong>Fort Worth Stockyards cattle drive</strong> — free, ~20–30 min', map:null, warn:null },
       { time:'~12:30', icon:'🍖', text:'Lunch — Love Shack or Cattlemen\'s Steakhouse (Stockyards)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Love+Shack+Fort+Worth&travelmode=walking', warn:null },
-      { time:'~14:00', icon:'🔬', text:'<strong>Fort Worth Museum of Science and History</strong> (~2.5 hrs, open until 5pm)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Fort+Worth+Museum+of+Science+and+History,1600+Gendy+St,Fort+Worth,TX&travelmode=transit', warn:'Orange Line back to Fort Worth Central Station → Route 4 (every 30 min) to Cultural District. Fallback: single UberXL if energy runs short (~$15–20).' }
+      { time:'~14:00', icon:'🔬', text:'<strong>Fort Worth Museum of Science and History</strong> (~2.5 hrs, open until 5pm)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Fort+Worth+Museum+of+Science+and+History,1600+Gendy+St,Fort+Worth,TX&travelmode=transit', warn:'Orange Line back to Fort Worth Central Station → Route 4 (every 30 min) to Cultural District. Fallback: single UberXL if energy runs short (~$15–20).' },
+      { time:'Evening', icon:'📱', text:'<strong>Grocery orders for Orlando + Vermont:</strong> place the delivery for Royal Pacific (lands 18 Dec afternoon) and, if using it, the curbside pickup slot for 24 Dec in Vermont', map:null, warn:'Christmas Eve pickup slots fill early. If you\'d rather shop in store on the 24th, skip the pickup order.' }
     ],
     meals:[
       { tag:'Breakfast', text:'Hotel' },
@@ -577,7 +580,8 @@ const DAYS = [
       { time:'~16:00', icon:'🧳', text:'Pack + checkout, rideshare to DFW', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Dallas+Fort+Worth+International+Airport&travelmode=driving', warn:null },
       { time:'18:05', icon:'✈️', text:'AA2186 departs DFW', map:null, warn:null },
       { time:'~21:42', icon:'✈️', text:'Arrive MCO — straight to hotel, no restaurant', map:null, warn:null },
-      { time:'~22:30', icon:'🚗', text:'UberXL MCO → Loews Royal Pacific Resort (~15–20 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Orlando+International+Airport&destination=Loews+Royal+Pacific+Resort,Universal+Orlando&travelmode=driving', warn:null }
+      { time:'~22:30', icon:'🚗', text:'UberXL MCO → Loews Royal Pacific Resort (~15–20 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Orlando+International+Airport&destination=Loews+Royal+Pacific+Resort,Universal+Orlando&travelmode=driving', warn:null },
+      { time:'Check-in', icon:'🛒', text:'<strong>Collect the grocery delivery from the bell desk</strong> (ordered ahead to land this afternoon; Garden Grocer, Amazon or Instacart). No chance to shop in store with a 22:30 arrival.', map:null, warn:'Covers breakfasts on the 19th and 20th (out at 07:15 and 07:30) plus park snacks. Mostly shelf-stable (cereal bars, fruit, boxed long-life milk) so leftovers travel to Beach Club. Tell the front desk groceries are waiting.' }
     ],
     meals:[
       { tag:'Breakfast', text:'Hotel' },
@@ -623,6 +627,7 @@ const DAYS = [
       { time:'~13:00', icon:'🐉', text:'<strong>Sit-down break:</strong> Isle of Berk dragon show + play areas for the kids. A quiet carousel ride in Celestial Park.', map:null, warn:null },
       { time:'~16:00', icon:'🚌', text:'Shuttle back to Royal Pacific — collect bags from the bell desk', map:null, warn:null },
       { time:'~17:00', icon:'🚗', text:'<strong>UberXL → Disney\'s Beach Club</strong> (~20–30 min). Check in before dark.', map:'https://www.google.com/maps/dir/?api=1&origin=Loews+Royal+Pacific+Resort,Universal+Orlando&destination=Disney+Beach+Club+Resort,Orlando,FL&travelmode=driving', warn:'Choose UberXL or bigger for 5 people plus luggage and the infant seat.' },
+      { time:'~18:00', icon:'🛒', text:'<strong>Top up breakfast supplies:</strong> carry over the Royal Pacific leftovers, and buy milk, yoghurt and fruit in store at Beach Club Marketplace. Or have a small delivery left at the bell desk (window ~14:00–17:00).', map:null, warn:'Mini fridge only. Buy for the two early-entry mornings (21 and 22 Dec).' },
       { time:'~18:30', icon:'🍦', text:'Dinner at the resort — Beaches & Cream, or quick service at the Beach Club. Early night ahead of Hollywood Studios Early Entry.', map:null, warn:null }
     ],
     meals:[{ tag:'All meals', text:'Casual in-park dining' }]
@@ -721,7 +726,7 @@ const DAYS = [
       { time:'10:40', icon:'🕐', text:'~1h42m layover at Newark', map:null, warn:null },
       { time:'12:22', icon:'✈️', text:'EWR → BTV (arrive 13:43)', map:null, warn:null },
       { time:'~14:00', icon:'🚗', text:'Alamo SUV pickup at BTV (7-day, BTV→JFK one-way)', map:null, warn:null },
-      { time:'~14:30', icon:'🛒', text:'Hannaford grocery stop, Burlington (~5 min off route)', map:'https://www.google.com/maps/dir/?api=1&origin=Burlington+International+Airport,Vermont&destination=Hannaford+North+Avenue,Burlington,Vermont&travelmode=driving', warn:null },
+      { time:'~14:30', icon:'🛒', text:'<strong>Big grocery shop, in store:</strong> Hannaford, Burlington (~5 min off route). Stock the condo for all 4 nights.', map:'https://www.google.com/maps/dir/?api=1&origin=Burlington+International+Airport,Vermont&destination=Hannaford+North+Avenue,Burlington,Vermont&travelmode=driving', warn:'Stores close early on Christmas Eve and are shut on Christmas Day, so buy everything for the 25th now, including Christmas dinner if eating in. Full kitchen + washer-dryer in the condo. If the shop is packed, a curbside pickup slot booked on 17 Dec is the fallback.' },
       { time:'~15:30', icon:'🏔️', text:"Arrive Smugglers' Notch Resort, Jeffersonville", map:'https://www.google.com/maps/dir/?api=1&origin=Hannaford+North+Avenue,Burlington,Vermont&destination=Smugglers+Notch+Resort,Jeffersonville,Vermont&travelmode=driving', warn:'Use VT-15 — do NOT use VT-108 (Smugglers\' Notch Pass), closed for winter' }
     ],
     meals:[{ tag:'All day', text:'Travel day — snacks en route. Stock condo at Hannaford for 4 Vermont nights.' }]
