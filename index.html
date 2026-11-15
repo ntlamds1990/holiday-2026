@@ -170,6 +170,22 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); font-family:
 /* ── MEALS ── */
 .meal-row { font-size: 13px; color: var(--t2); margin-bottom: 5px; line-height: 1.4; }
 .meal-row:last-child { margin-bottom: 0; }
+
+/* ── RIDE HEIGHTS ── */
+.rh-kids { font-size: 11px; color: var(--t3); margin-bottom: 8px; }
+.rh-row { padding: 7px 0; border-bottom: 1px solid var(--border); }
+.rh-row:last-of-type { border-bottom: none; }
+.rh-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.rh-name { font-size: 12px; font-weight: 600; color: var(--t2); }
+.rh-lim { font-size: 11px; font-weight: 800; color: var(--t1); flex-shrink: 0; }
+.rh-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.rh-chip { font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 12px; }
+.rh-ok   { background: var(--gbg); color: var(--green); }
+.rh-edge { background: var(--abg); color: var(--amber); }
+.rh-no   { background: #2a0d0d; color: #f87171; }
+.rh-swap { background: #151c28; color: var(--t2); }
+.conv-ref { font-size: 11px; color: var(--t3); line-height: 1.5; margin-top: 8px; }
+.conv-ref strong { color: var(--t2); }
 .meal-tag { font-size: 10px; font-weight: 800; color: var(--t3); margin-right: 5px; text-transform: uppercase; }
 
 /* ── DOCUMENTS ── */
@@ -354,6 +370,11 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); font-family:
         <input class="conv-input" id="h-cm" type="number" placeholder="cm" oninput="calcHeight('met')">
         <span class="conv-lbl">cm</span>
       </div>
+      <div class="conv-ref">
+        <strong>Kids:</strong> Evan 135 cm = 4′5″ (53.1″) · Elena 130 cm = 4′3″ (51.2″)<br>
+        <strong>Ride limits:</strong> 38″ = 97 cm · 40″ = 102 cm · 42″ = 107 cm · 44″ = 112 cm · 48″ = 122 cm · 51″ = 130 cm · 54″ = 137 cm<br>
+        Both clear everything up to 48″. VelociCoaster (51″) is borderline for Elena, and Hulk (54″) is out for both. Ride heights are listed on each park day.
+      </div>
     </div>
 
     <div class="panel-sec">
@@ -364,6 +385,25 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); font-family:
         <span class="conv-eq">=</span>
         <input class="conv-input" id="w-kg"  type="number" placeholder="kg"  oninput="calcWeight('met')">
         <span class="conv-lbl">kg</span>
+      </div>
+      <div class="conv-ref">
+        <strong>Checked bags (United, AA):</strong> 50 lb = 22.7 kg max. 51–70 lb (23–32 kg) costs about $100–200 extra per bag, each way.<br>
+        <strong>Car seats</strong> (Uber, Alamo) are rated in lb: check the weight range on Elarie's infant seat label.
+      </div>
+    </div>
+
+    <div class="panel-sec">
+      <div class="panel-sec-title">🌡 Temperature</div>
+      <div class="conv-row">
+        <input class="conv-input" id="t-f" type="number" placeholder="°F" oninput="calcTemp('imp')">
+        <span class="conv-lbl">°F</span>
+        <span class="conv-eq">=</span>
+        <input class="conv-input" id="t-c" type="number" placeholder="°C" oninput="calcTemp('met')">
+        <span class="conv-lbl">°C</span>
+      </div>
+      <div class="conv-ref">
+        <strong>Quick guide:</strong> 14°F = −10°C · 32°F = 0°C (freezing) · 50°F = 10°C · 68°F = 20°C · 86°F = 30°C<br>
+        Vermont in late December often sits between 10 and 30°F (−12 to −1°C). NYC, Boston and Fort Worth are usually 30–50°F (−1 to 10°C), Orlando 55–75°F (13–24°C).
       </div>
     </div>
   </div>
@@ -447,10 +487,10 @@ const DAYS = [
     city:'New York City', theme:'nyc',
     summary:'Arrive JFK · Check in Times Square',
     lodging:{ name:'Residence Inn Times Square', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1japPeJM6lcCdYj8dVzGPTxMtMs7puOy1/view', addr:'1033 6th Ave, New York, NY 10018', map:'https://www.google.com/maps/dir/?api=1&destination=Residence+Inn+Times+Square,1033+6th+Ave,New+York,NY+10018' },
-    flights:[{ num:'SQ24', airline:'Singapore Airlines', from:'SIN', to:'JFK', dep:'12:10 SIN (13 Dec)', arr:'17:25 JFK', cabin:'Premium Economy', doc:'https://drive.google.com/file/d/1g0Yehd9flAxbTYYMdxfLYS2K8B_WGXON/view', depTerm:'SIN T3', arrTerm:'JFK T4', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ24' }],
+    flights:[{ num:'SQ24', airline:'Singapore Airlines', from:'SIN', to:'JFK', dep:'12:10 SIN (14 Dec)', arr:'17:25 JFK', cabin:'Premium Economy', doc:'https://drive.google.com/file/d/1g0Yehd9flAxbTYYMdxfLYS2K8B_WGXON/view', depTerm:'SIN T3', arrTerm:'JFK T4', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ24' }],
     docs:[{ label:'SQ Business Award Waitlist (Cheryl + kids)', doc:'https://drive.google.com/file/d/1iuAuRPRgxgkiqyB5agokeG8RDkaQUr-5/view' }],
     timeline:[
-      { time:'07:00 ⚠️', icon:'📱', text:'<strong>Buy Rise of the Resistance LLSP</strong> — 7-day window opens today (HS visit is Dec 21)', map:null, warn:'Disney Lightning Lane Single Pass window opens 7 days out for resort guests. Buy Rise of the Resistance ($~100 for 4) on My Disney Experience app at 7am ET — you\'ll be in-flight; use in-flight WiFi or buy immediately on landing.' },
+      { time:'Pre-trip ✅', icon:'📱', text:'<strong>Disney Lightning Lanes should already be booked</strong> — window opened <strong>Sun 13 Dec, 20:00 SGT</strong> (07:00 ET), the night before the flight', map:null, warn:'Disney hotel guests can book 7 days before check-in (Beach Club, 20 Dec) for the whole stay, so both park days were booked in one sitting. HS 21 Dec: Rise of the Resistance Single Pass + Multi Pass. EPCOT 22 Dec: Guardians Single Pass + Multi Pass (Test Track as the top pick). Buy for 4 only (Nicholas, Cheryl, Evan, Elena). Elarie rides free and uses Rider Switch. If anything was missed, fix it in the app before boarding. SQ24 leaves 12:10 SGT on 14 Dec.' },
       { time:'17:25', icon:'✈️', text:'Arrive JFK — immigration, baggage, customs (~1.5–2 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~19:15', icon:'🚗', text:'UberXL → Residence Inn Times Square', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~20:15', icon:'🏨', text:'Check in. Recovery evening — formula/grocery delivery pre-arranged', map:null, warn:null }
@@ -469,7 +509,6 @@ const DAYS = [
     ],
     timeline:[
       { time:'~08:30', icon:'🥯', text:'Bagel run — Ess-a-Bagel or H&H before heading out', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Ess-a-Bagel,New+York,NY&travelmode=walking', warn:null },
-      { time:'07:00 ⚠️', icon:'📱', text:'<strong>Buy Guardians: Cosmic Rewind LLSP</strong> — 7-day window opens today (EPCOT visit is Dec 22)', map:null, warn:'Buy Guardians Cosmic Rewind ($~80 for 4) on My Disney Experience app at exactly 7am ET — also buy Lightning Lane Multi Pass for EPCOT day (Frozen Ever After, Remy\'s, Test Track, Soarin\'). LLMP can be stacked: once you tap in on one, book the next immediately.' },
       { time:'~09:30', icon:'🎄', text:'Bryant Park Winter Village + 5th Ave windows', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Bryant+Park,New+York,NY&travelmode=walking', warn:null },
       { time:'~10:15', icon:'🏙️', text:'Rockefeller Center tree', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York&destination=Rockefeller+Center,New+York,NY&travelmode=walking', warn:null },
       { time:'11:00', icon:'🌆', text:'<strong>Top of the Rock</strong> — BOOKED 11:00 timed entry', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York,NY&destination=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&travelmode=walking', warn:null },
@@ -590,7 +629,7 @@ const DAYS = [
       { label:'Lightning Lane — Hollywood Studios', doc:null }
     ],
     timeline:[
-      { time:'07:00 ⚠️', icon:'📱', text:'<strong>First Lightning Lane Multi Pass selection</strong> — book now on My Disney Experience', map:null, warn:'Rise LLSP was purchased on Dec 14 (7-day window). At 7am today: buy LLMP and make your first selection (Slinky Dog or Tower of Terror). Stack another LLMP as soon as you tap into the first.' },
+      { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — Rise Single Pass and Multi Pass times were booked on 13 Dec. Swap to an earlier slot if one has opened up.', map:null, warn:'Once you tap in for your first Multi Pass ride, book the next one straight away. Keep doing this all day.' },
       { time:'~08:15', icon:'🚶', text:'Depart Beach Club on foot — ~15 min walk to Hollywood Studios', map:null, warn:null },
       { time:'~08:30', icon:'🚀', text:'Rise of the Resistance — use your LLSP timed window', map:null, warn:null },
       { time:'~10:00', icon:'🎢', text:'Slinky Dog Dash + Smugglers Run + Tower of Terror (LLMP)', map:null, warn:null }
@@ -600,24 +639,26 @@ const DAYS = [
   {
     id:'dec22', date:'2026-12-22', label:'22 Dec', day:'Tuesday',
     city:'Orlando — EPCOT + MVMCP', theme:'disney',
-    summary:'EPCOT · Mickey\'s Very Merry Christmas Party (7pm)',
+    summary:'EPCOT morning · rest at hotel · Christmas Party at MK',
     lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:null },
     flights:[], docs:[
       { label:'Mickey\'s Very Merry Christmas Party', doc:'https://drive.google.com/file/d/1e0O5s1lB1sMtCVkk6ZYkQe7upVqXqRI1/view' },
       { label:'Lightning Lane — EPCOT', doc:null }
     ],
     timeline:[
-      { time:'07:00 ⚠️', icon:'📱', text:'<strong>LLMP opens — book Frozen Ever After FIRST</strong> on My Disney Experience', map:null, warn:'Guardians LLSP was booked Dec 15 (7-day window) — you already have a timed return slot. At 7am today: buy LLMP and select Frozen Ever After as your first pick (World Showcase location means waits climb fast once day guests arrive). Stack another LLMP each time you tap in.' },
-      { time:'~08:15', icon:'🛶', text:'Depart Beach Club — Friendship Boat or walk to EPCOT (~5–15 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=EPCOT,Orlando,FL&travelmode=walking', warn:null },
-      { time:'~08:30', icon:'🎢', text:'<strong>Early Entry: Frozen Ever After → Remy\'s Ratatouille Adventure</strong> — both done before day guests arrive', map:null, warn:null },
-      { time:'~09:15', icon:'🚀', text:'<strong>Guardians of the Galaxy: Cosmic Rewind</strong> — use your LLSP at its designated window. Then Test Track + Soarin\' via LLMP (stack each time you tap in)', map:null, warn:null },
-      { time:'~12:30', icon:'🌍', text:'<strong>World Showcase food walk</strong> — France → Norway → Japan → Germany. Graze across pavilions (~2.5–3 hrs). This is the culinary highlight of the Orlando leg.', map:null, warn:null },
-      { time:'~15:00', icon:'🚌', text:'<strong>Leave EPCOT for Magic Kingdom</strong> — Disney bus from EPCOT main entrance (~20 min). Aim to arrive by 15:30.', map:null, warn:'Leave no later than 15:00. MVMCP entry begins at 4pm — two hours of lower crowds before the party officially starts at 7pm. Day guests must leave by 7pm; ride waits drop sharply after that.' },
-      { time:'16:00', icon:'🎄', text:'MVMCP early entry — use the bonus two hours while day crowds thin. Good time for Haunted Mansion, Big Thunder Mountain, Space Mountain', map:null, warn:null },
+      { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — the Guardians Single Pass and Multi Pass times were booked on 13 Dec. Swap to a better slot if one has opened up, and confirm the Early Entry time.', map:null, warn:'Multi Pass: once you tap in for a ride, book the next one straight away. Keep doing this all day.' },
+      { time:'~08:00', icon:'🚶', text:'<strong>Walk to EPCOT\'s back entrance (International Gateway)</strong> — ~5–10 min from Beach Club, comes out between France and the UK. Early Entry starts 30 min before park opening.', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=EPCOT+International+Gateway,Orlando,FL&travelmode=walking', warn:null },
+      { time:'~08:30', icon:'🎢', text:'<strong>Early Entry: Remy\'s → Frozen Ever After</strong> — Remy\'s is right by the gate, and Frozen is in Norway. Ride both standby before the queues build. No height limit, so Elarie rides too.', map:null, warn:null },
+      { time:'~09:30', icon:'🚀', text:'<strong>Guardians: Cosmic Rewind (Single Pass) → Test Track → Soarin\' (Multi Pass)</strong> — rebook a ride each time you tap in. Use Rider Switch for Elarie on all three.', map:null, warn:null },
+      { time:'~11:30', icon:'🌍', text:'<strong>World Showcase food walk</strong> — head back around the lagoon: Norway → Germany → Japan → France, grazing the Festival of the Holidays booths. Exit via International Gateway.', map:null, warn:null },
+      { time:'~13:30', icon:'🏨', text:'<strong>Back to Beach Club: rest</strong> — naps for the kids, then change and pack layers for the evening (Magic Kingdom drops to ~13–15°C after dark).', map:null, warn:'This break is what makes the party work. Without it the day runs 15 hours with a baby.' },
+      { time:'~15:45', icon:'🚌', text:'<strong>Beach Club bus → Magic Kingdom</strong> (direct, ~20–30 min) — no need to go through EPCOT', map:null, warn:'Party guests can usually enter from 4pm. Check the time on the ticket. Day guests have to leave around 7pm, so ride waits drop sharply after that.' },
+      { time:'~16:30', icon:'🎄', text:'Party early entry — ride while day crowds thin: Haunted Mansion, Big Thunder Mountain, Space Mountain (see ride heights below)', map:null, warn:null },
       { time:'19:00', icon:'🎅', text:'<strong>Party begins</strong> — Mickey\'s Once Upon a Christmastime Parade (runs twice, check schedule), Holiday Wishes fireworks (party-exclusive), character meets in holiday costumes, free cookies + hot cocoa throughout the park', map:null, warn:'Popular character meets (rare holiday costumes) fill quickly — check My Disney Experience queue times on arrival and join early. Parade route runs down Main Street; stake out a spot 20–30 min ahead of first showing for best viewing with kids.' }
     ],
     meals:[
       { tag:'World Showcase', text:'Graze the food pavilions — France (Les Halles pastries + crêpes), Japan (Katsura Grill teriyaki/soba), Norway (Kringla school bread), Germany (Sommerfest bratwurst). No sit-down needed; this is the best eating in Orlando.' },
+      { tag:'Festival', text:'EPCOT Festival of the Holidays will be running: seasonal food booths around World Showcase. Check the festival menu in the app on the morning.' },
       { tag:'Evening', text:'MVMCP — complimentary cookies + hot cocoa included at Magic Kingdom' }
     ]
   },
@@ -647,10 +688,11 @@ const DAYS = [
       { num:'UA4454', airline:'United', from:'EWR', to:'BTV', dep:'12:22 EWR', arr:'13:43 BTV', cabin:'Economy', doc:'https://drive.google.com/file/d/1R5fC8yrTLBhOdLMCgo1m4v-0GovjKOVy/view', depTerm:'EWR C', arrTerm:'BTV', checkin:'https://www.united.com/en/us/checkin', track:'https://www.flightradar24.com/UAL4454' }
     ],
     docs:[
+      { label:'UberXXL 05:30 Beach Club → MCO (Reserve)', doc:'https://drive.google.com/file/d/1onws3Ezm3J27YAW-nJnYm1X2E3swiCDX/view' },
       { label:'Alamo SUV — BTV pickup', doc:null }
     ],
     timeline:[
-      { time:'05:15', icon:'🚗', text:'<strong>UberXXL RESERVED</strong> — Beach Club main lobby → MCO Terminal B, United (~31 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+International+Airport+Terminal+B&travelmode=driving', warn:'Bags checked by 07:15, at gate by 07:45. No driver assigned by ~04:45 → book Lyft or ask the front desk for a taxi.' },
+      { time:'05:30', icon:'🚗', text:'<strong>UberXXL RESERVED</strong> — Beach Club main lobby → MCO Terminal B, United (~31 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+International+Airport+Terminal+B&travelmode=driving', warn:'Only 5 min wait included — be at the lobby with bags by 05:25. Bags checked by 07:15, at gate by 07:45. No driver assigned by ~04:45 → book Lyft or ask the front desk for a taxi.' },
       { time:'08:00', icon:'✈️', text:'MCO → EWR (arrive 10:40)', map:null, warn:null },
       { time:'10:40', icon:'🕐', text:'~1h42m layover at Newark', map:null, warn:null },
       { time:'12:22', icon:'✈️', text:'EWR → BTV (arrive 13:43)', map:null, warn:null },
@@ -832,7 +874,7 @@ const LOCKED_COSTS = [
   { label:'Top of the Rock — 15 Dec timed entry (4 pax)',  cat:'activities', amt:189.73,  date:'2026-12-15' },
   { label:'Statue of Liberty ferry (4 pax)',                cat:'activities', amt:87.20,   date:'2026-12-31' },
   { label:'One World Observatory — 31 Dec 13:40 (4 pax)', cat:'activities', amt:159.05,  date:'2026-12-31' },
-  { label:'UberXXL Beach Club → MCO (Reserve, 05:15)',      cat:'transport',  amt:56.97,   date:'2026-12-24' },
+  { label:'UberXXL Beach Club → MCO (Reserve, 05:30)',      cat:'transport',  amt:56.97,   date:'2026-12-24' },
   { label:'Alamo SUV (7 days, BTV→JFK one-way)',           cat:'transport',  amt:798.82,  date:'2026-12-24' },
 ];
 // Note: Worthington Renaissance Fort Worth (2 nts) excluded — cost TBC, work/self split pending
@@ -880,6 +922,76 @@ function expListHTML(dt) {
 /* ─────────────────────────────────────────
    RENDER
 ───────────────────────────────────────── */
+/* Ride heights — kids' heights in cm; ride minimums in inches (as the parks publish them) */
+const FAMILY_KIDS = [
+  { name:'Evan',  cm:135 },
+  { name:'Elena', cm:130 }
+];
+const RIDE_HEIGHTS = {
+  dec19: { park:'Islands of Adventure + Universal Studios', rides:[
+    { name:"Hagrid's Motorbike Adventure", min:48 },
+    { name:'Jurassic World VelociCoaster', min:51, note:'Elena is right on the line: proper shoes, stand tall at the measuring post. If she is turned away, use Rider Switch.' },
+    { name:"Harry Potter and the Forbidden Journey", min:48 },
+    { name:'The Amazing Adventures of Spider-Man', min:40 },
+    { name:'Incredible Hulk Coaster (not in plan)', min:54, note:'Neither child is tall enough. Worth knowing before they spot it.' },
+    { name:'Hogwarts Express', min:0 },
+    { name:'Harry Potter and the Escape from Gringotts', min:42 },
+    { name:'Revenge of the Mummy', min:48 },
+    { name:'Despicable Me Minion Mayhem', min:40, note:'Under 40" can sit in the fixed (non-moving) seats: an option for Elarie.' }
+  ]},
+  dec20: { park:'Epic Universe', rides:[
+    { name:"Mario Kart: Bowser's Challenge", min:40 },
+    { name:'Mine-Cart Madness (Donkey Kong)', min:40 },
+    { name:'Stardust Racers', min:48 },
+    { name:'Monsters Unchained', min:48 },
+    { name:'Harry Potter and the Battle at the Ministry', min:40 },
+    { name:"Hiccup's Wing Gliders", min:40 }
+  ]},
+  dec21: { park:'Hollywood Studios', rides:[
+    { name:'Star Wars: Rise of the Resistance', min:40 },
+    { name:'Slinky Dog Dash', min:38 },
+    { name:'Millennium Falcon: Smugglers Run', min:38 },
+    { name:'Tower of Terror', min:40 },
+    { name:"Rock 'n' Roller Coaster", min:48 },
+    { name:'Toy Story Mania!', min:0 },
+    { name:"Mickey & Minnie's Runaway Railway", min:0 }
+  ]},
+  dec22: { park:'EPCOT + Magic Kingdom (party)', rides:[
+    { name:'Frozen Ever After', min:0 },
+    { name:"Remy's Ratatouille Adventure", min:0 },
+    { name:'Guardians of the Galaxy: Cosmic Rewind', min:42 },
+    { name:'Test Track', min:48 },
+    { name:"Soarin' Around the World", min:40 },
+    { name:'MK · Haunted Mansion', min:0 },
+    { name:'MK · Big Thunder Mountain', min:40 },
+    { name:'MK · Space Mountain', min:44 },
+    { name:'MK · Seven Dwarfs Mine Train', min:38 },
+    { name:'MK · TRON Lightcycle / Run', min:48 }
+  ]}
+};
+function ridesHTML(day) {
+  const r = RIDE_HEIGHTS[day.id];
+  if(!r) return '';
+  const kidsLine = FAMILY_KIDS.map(k=>`${k.name} ${k.cm} cm (${(k.cm/2.54).toFixed(1)}")`).join(' · ');
+  const rows = r.rides.map(x => {
+    const lim = x.min ? `${x.min}" · ${Math.round(x.min*2.54)} cm` : 'Any height';
+    const chips = FAMILY_KIDS.map(k => {
+      const inches = k.cm/2.54;
+      const cls = !x.min || inches >= x.min + 0.5 ? 'rh-ok' : inches >= x.min ? 'rh-edge' : 'rh-no';
+      const mark = cls==='rh-ok' ? '✓' : cls==='rh-edge' ? '≈' : '✗';
+      return `<span class="rh-chip ${cls}">${mark} ${k.name}</span>`;
+    }).join('');
+    const baby = `<span class="rh-chip ${x.min ? 'rh-swap' : 'rh-ok'}">${x.min ? '⇄ Elarie' : '✓ Elarie'}</span>`;
+    const note = x.note ? `<div class="tl-warn">⚠️ ${x.note}</div>` : '';
+    return `<div class="rh-row"><div class="rh-top"><span class="rh-name">${x.name}</span><span class="rh-lim">${lim}</span></div><div class="rh-chips">${chips}${baby}</div>${note}</div>`;
+  }).join('');
+  return `<div class="sec"><div class="sec-lbl">Ride heights — ${r.park}</div>
+    <div class="rh-kids">${kidsLine}</div>
+    ${rows}
+    <div class="tl-note">✓ clears it · ≈ within ½" (borderline) · ✗ too short · ⇄ Rider Switch: one adult waits with Elarie, then rides without queuing again. Ask the ride attendant at the entrance. Parks measure with shoes on. Limits can change, so check the park app.</div>
+  </div>`;
+}
+
 function renderDay(day) {
   const isToday = day.date === TODAY;
   const todayPill = isToday ? '<span class="today-pill">Today</span>' : '';
@@ -1031,7 +1143,7 @@ function renderDay(day) {
     </div>
     ${lodging}${flights}
     <div class="sec"><div class="sec-lbl">Plan</div>${tl}</div>
-    ${meals}${docs}${prepaid}${expSec}
+    ${ridesHTML(day)}${meals}${docs}${prepaid}${expSec}
   </div>`;
 }
 
@@ -1199,6 +1311,15 @@ function calcWeight(dir) {
   } else {
     const kg=parseFloat(document.getElementById('w-kg').value);
     document.getElementById('w-lbs').value=isNaN(kg)?'':(kg*2.2046).toFixed(2);
+  }
+}
+function calcTemp(dir) {
+  if(dir==='imp') {
+    const f=parseFloat(document.getElementById('t-f').value);
+    document.getElementById('t-c').value=isNaN(f)?'':((f-32)*5/9).toFixed(1);
+  } else {
+    const c=parseFloat(document.getElementById('t-c').value);
+    document.getElementById('t-f').value=isNaN(c)?'':(c*9/5+32).toFixed(1);
   }
 }
 
