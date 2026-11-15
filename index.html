@@ -594,28 +594,36 @@ const DAYS = [
       { label:'Universal 2-Day Ticket', doc:'https://drive.google.com/file/d/1ebUUHPydU1IiJM23N_VRSPpa42AgrPEk/view' }
     ],
     timeline:[
-      { time:'~08:00', icon:'🎢', text:'<strong>IOA — Hagrid\'s Motorbikes FIRST</strong> (Express won\'t cover — go early)', map:null, warn:null },
-      { time:'~08:30', icon:'🎢', text:'VelociCoaster → Forbidden Journey → Spider-Man (all Express Unlimited)', map:null, warn:null },
-      { time:'~10:30', icon:'🚂', text:'Hogwarts Express → Universal Studios Florida', map:null, warn:null },
-      { time:'~11:00', icon:'🎢', text:'Gringotts → Revenge of the Mummy → Minion Mayhem (all Express Unlimited)', map:null, warn:null },
-      { time:'~07:45', icon:'🛶', text:'Depart Royal Pacific — walk or water taxi to IOA, no transfer needed', map:null, warn:null }
+      { time:'~07:15', icon:'🚶', text:'<strong>Walk to Islands of Adventure</strong> (~8 min from Royal Pacific) for Early Park Admission, the hotel\'s 1-hour head start', map:null, warn:'Check the Universal app the night before for which park has Early Park Admission that day and when it opens. Show room keys at the gate.' },
+      { time:'EPA', icon:'🏍', text:'<strong>Hagrid\'s Magical Creatures Motorbike Adventure FIRST</strong> — the one big ride Express doesn\'t cover', map:null, warn:null },
+      { time:'~09:00', icon:'🎢', text:'<strong>Express Unlimited:</strong> Forbidden Journey → VelociCoaster (Evan + adults, Rider Switch) → Spider-Man → Skull Island', map:null, warn:'VelociCoaster: Elena is too short (51″ min). She waits with Elarie and one adult, who then rides without queuing again.' },
+      { time:'~10:45', icon:'🎄', text:'<strong>Seuss Landing — Grinchmas</strong>: the Grinchmas Who-liday Spectacular show + Cat in the Hat / One Fish Two Fish (Elarie can ride)', map:null, warn:'Check Grinchmas showtimes in the Universal app on arrival.' },
+      { time:'~12:00', icon:'🍗', text:'Lunch — Three Broomsticks (Hogsmeade)', map:null, warn:null },
+      { time:'~12:45', icon:'🏨', text:'<strong>Walk back to Royal Pacific: rest</strong> until ~15:30. Naps after the late arrival last night.', map:null, warn:'You land at 21:42 the night before. Without this break the evening shows won\'t happen.' },
+      { time:'~15:30', icon:'🚂', text:'<strong>Hogwarts Express</strong> (Hogsmeade → King\'s Cross) to Universal Studios', map:null, warn:null },
+      { time:'~16:00', icon:'🎢', text:'<strong>Express Unlimited:</strong> Gringotts → Revenge of the Mummy → Men in Black → Simpsons → Minion Mayhem. DreamWorks Land + E.T. for Elarie', map:null, warn:null },
+      { time:'Evening', icon:'🎅', text:'<strong>Universal\'s Holiday Parade featuring Macy\'s</strong> (Universal Studios), then Hogwarts Express back for the <strong>Hogwarts Castle Christmas projection show</strong> (Islands of Adventure). Walk back to the hotel.', map:null, warn:'Parade and castle-show times are in the Universal app. They are usually after dark, around 18:00–21:00.' }
     ],
     meals:[{ tag:'All meals', text:'Casual in-park dining' }]
   },
   {
     id:'dec20', date:'2026-12-20', label:'20 Dec', day:'Sunday',
     city:'Orlando — Epic Universe', theme:'orlando',
-    summary:'Epic Universe · Royal Pacific → Beach Club (evening)',
+    summary:'Epic Universe · Royal Pacific → Beach Club (~17:00)',
     lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view', addr:'1800 Epcot Resorts Blvd, Orlando, FL 32830', map:'https://www.google.com/maps/dir/?api=1&destination=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL+32830' },
     flights:[], docs:[
       { label:'Epic Universe Express Passes', doc:'https://drive.google.com/file/d/1B9DAnWSjmwspeqqKmCRl2Bxbp6bsVWH4/view' }
     ],
     timeline:[
-      { time:'~08:00', icon:'⭐', text:'<strong>Early Park Admission (1 hr)</strong> — Super Nintendo World FIRST', map:null, warn:null },
-      { time:'~08:05', icon:'🎮', text:'Mario Kart: Bowser\'s Challenge + Donkey Kong Country', map:null, warn:null },
-      { time:'~09:00', icon:'🎢', text:'Epic Universe — Express required (pre-purchased, not hotel-included)', map:null, warn:null },
-      { time:'~07:30', icon:'🚌', text:'Depart Royal Pacific on dedicated shuttle to Epic Universe (~10–20 min) — NOT walk/water taxi', map:null, warn:'Epic Universe is NOT walk/water-taxi distance from Royal Pacific' },
-      { time:'~18:00', icon:'🏨', text:'Checkout Royal Pacific → UberXL to Beach Club (~20–30 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Loews+Royal+Pacific+Resort,Universal+Orlando&destination=Disney+Beach+Club+Resort,Orlando,FL&travelmode=driving', warn:null }
+      { time:'~07:00', icon:'🧳', text:'<strong>Check out of Royal Pacific</strong> (in the app or at the desk) and leave the bags with the bell desk', map:null, warn:'No room to go back to today, so the day ends earlier and there is no midday nap.' },
+      { time:'~07:30', icon:'🚌', text:'Hotel shuttle to Epic Universe (~10–20 min). It\'s not walking distance.', map:null, warn:null },
+      { time:'EPA', icon:'⭐', text:'<strong>Early Park Admission: Super Nintendo World FIRST</strong> — Mario Kart: Bowser\'s Challenge → Mine-Cart Madness (Donkey Kong), before the queues explode', map:null, warn:null },
+      { time:'~09:30', icon:'🎢', text:'<strong>With Express:</strong> Battle at the Ministry → Stardust Racers → Hiccup\'s Wing Gliders. Monsters Unchained only if Elena is up for a dark, scary ride.', map:null, warn:'Epic Universe Express was bought separately (not included with the hotel). Check which rides it covers in the Universal app.' },
+      { time:'~12:00', icon:'🍔', text:'Lunch in the park', map:null, warn:null },
+      { time:'~13:00', icon:'🐉', text:'<strong>Sit-down break:</strong> Isle of Berk dragon show + play areas for the kids. A quiet carousel ride in Celestial Park.', map:null, warn:null },
+      { time:'~16:00', icon:'🚌', text:'Shuttle back to Royal Pacific — collect bags from the bell desk', map:null, warn:null },
+      { time:'~17:00', icon:'🚗', text:'<strong>UberXL → Disney\'s Beach Club</strong> (~20–30 min). Check in before dark.', map:'https://www.google.com/maps/dir/?api=1&origin=Loews+Royal+Pacific+Resort,Universal+Orlando&destination=Disney+Beach+Club+Resort,Orlando,FL&travelmode=driving', warn:'Choose UberXL or bigger for 5 people plus luggage and the infant seat.' },
+      { time:'~18:30', icon:'🍦', text:'Dinner at the resort — Beaches & Cream, or quick service at the Beach Club. Early night ahead of Hollywood Studios Early Entry.', map:null, warn:null }
     ],
     meals:[{ tag:'All meals', text:'Casual in-park dining' }]
   },
@@ -630,11 +638,18 @@ const DAYS = [
     ],
     timeline:[
       { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — Rise Single Pass and Multi Pass times were booked on 13 Dec. Swap to an earlier slot if one has opened up.', map:null, warn:'Once you tap in for your first Multi Pass ride, book the next one straight away. Keep doing this all day.' },
-      { time:'~08:15', icon:'🚶', text:'Depart Beach Club on foot — ~15 min walk to Hollywood Studios', map:null, warn:null },
-      { time:'~08:30', icon:'🚀', text:'Rise of the Resistance — use your LLSP timed window', map:null, warn:null },
-      { time:'~10:00', icon:'🎢', text:'Slinky Dog Dash + Smugglers Run + Tower of Terror (LLMP)', map:null, warn:null }
+      { time:'~07:45', icon:'🚶', text:'<strong>Walk (~15–20 min) or take the Friendship Boat to Hollywood Studios</strong> for Early Entry (30 min before opening)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=Disney%27s+Hollywood+Studios,Orlando,FL&travelmode=walking', warn:null },
+      { time:'Early Entry', icon:'🐶', text:'<strong>Slinky Dog Dash standby</strong> (longest queue all day, so ride it first) → Toy Story Mania! (Elarie can ride)', map:null, warn:null },
+      { time:'~09:30', icon:'🚀', text:'<strong>Rise of the Resistance</strong> at your Single Pass time. Multi Pass: <strong>Tower of Terror</strong> (top pick) + Smugglers Run + Runaway Railway', map:null, warn:'Rebook a Multi Pass ride each time you tap in. Rock \'n\' Roller Coaster (now Muppets-themed, 48″) is fine for both kids as a later pick. Rider Switch for Elarie on Rise, Tower, Smugglers Run and Rock \'n\' Roller.' },
+      { time:'~12:30', icon:'🍔', text:'Lunch in the park', map:null, warn:null },
+      { time:'~13:00', icon:'🏨', text:'<strong>Walk back to Beach Club: rest</strong> until ~15:30', map:null, warn:null },
+      { time:'~16:00', icon:'❄️', text:'Back to the park: Frozen Sing-Along, Disney Jr. show (Elarie), Galaxy\'s Edge at dusk, and any Multi Pass rides still left', map:null, warn:null },
+      { time:'After dark', icon:'🎄', text:'<strong>Holiday projections on Sunset Boulevard</strong> + Fantasmic! if it\'s running. Check the app for times.', map:null, warn:null }
     ],
-    meals:[{ tag:'All meals', text:'Casual in-park dining' }]
+    meals:[
+      { tag:'Lunch', text:'In-park quick service' },
+      { tag:'Dinner', text:'In the park after the evening shows, or back at the Beach Club' }
+    ]
   },
   {
     id:'dec22', date:'2026-12-22', label:'22 Dec', day:'Tuesday',
@@ -649,16 +664,25 @@ const DAYS = [
       { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — the Guardians Single Pass and Multi Pass times were booked on 13 Dec. Swap to a better slot if one has opened up, and confirm the Early Entry time.', map:null, warn:'Multi Pass: once you tap in for a ride, book the next one straight away. Keep doing this all day.' },
       { time:'~08:00', icon:'🚶', text:'<strong>Walk to EPCOT\'s back entrance (International Gateway)</strong> — ~5–10 min from Beach Club, comes out between France and the UK. Early Entry starts 30 min before park opening.', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=EPCOT+International+Gateway,Orlando,FL&travelmode=walking', warn:null },
       { time:'~08:30', icon:'🎢', text:'<strong>Early Entry: Remy\'s → Frozen Ever After</strong> — Remy\'s is right by the gate, and Frozen is in Norway. Ride both standby before the queues build. No height limit, so Elarie rides too.', map:null, warn:null },
-      { time:'~09:30', icon:'🚀', text:'<strong>Guardians: Cosmic Rewind (Single Pass) → Test Track → Soarin\' (Multi Pass)</strong> — rebook a ride each time you tap in. Use Rider Switch for Elarie on all three.', map:null, warn:null },
-      { time:'~11:30', icon:'🌍', text:'<strong>World Showcase food walk</strong> — head back around the lagoon: Norway → Germany → Japan → France, grazing the Festival of the Holidays booths. Exit via International Gateway.', map:null, warn:null },
+      { time:'~09:30', icon:'🚀', text:'<strong>Guardians: Cosmic Rewind (Single Pass) → Test Track (Multi Pass top pick) → Soarin\' + Spaceship Earth (Multi Pass second picks)</strong> — rebook a ride each time you tap in', map:null, warn:'Rider Switch for Elarie on Guardians, Test Track and Soarin\'. Spaceship Earth has no height limit, so Elarie rides. Swap Spaceship Earth for Mission: SPACE if the kids want a stronger ride (Green 40″, Orange 44″).' },
+      { time:'~11:00', icon:'💧', text:'<strong>Journey of Water, Inspired by Moana</strong> — 15-min walk-through with water to play with, no booking needed. The Seas with Nemo + Turtle Talk with Crush are next door if Elarie needs a calm stop.', map:null, warn:null },
+      { time:'~11:45', icon:'🌍', text:'<strong>World Showcase food walk</strong> — start at Mexico (ride <strong>Gran Fiesta Tour</strong> inside the pavilion) → Norway → Germany → Japan → France, grazing the Festival of the Holidays booths. Exit via International Gateway.', map:null, warn:null },
       { time:'~13:30', icon:'🏨', text:'<strong>Back to Beach Club: rest</strong> — naps for the kids, then change and pack layers for the evening (Magic Kingdom drops to ~13–15°C after dark).', map:null, warn:'This break is what makes the party work. Without it the day runs 15 hours with a baby.' },
       { time:'~15:45', icon:'🚌', text:'<strong>Beach Club bus → Magic Kingdom</strong> (direct, ~20–30 min) — no need to go through EPCOT', map:null, warn:'Party guests can usually enter from 4pm. Check the time on the ticket. Day guests have to leave around 7pm, so ride waits drop sharply after that.' },
-      { time:'~16:30', icon:'🎄', text:'Party early entry — ride while day crowds thin: Haunted Mansion, Big Thunder Mountain, Space Mountain (see ride heights below)', map:null, warn:null },
-      { time:'19:00', icon:'🎅', text:'<strong>Party begins</strong> — Mickey\'s Once Upon a Christmastime Parade (runs twice, check schedule), Holiday Wishes fireworks (party-exclusive), character meets in holiday costumes, free cookies + hot cocoa throughout the park', map:null, warn:'Popular character meets (rare holiday costumes) fill quickly — check My Disney Experience queue times on arrival and join early. Parade route runs down Main Street; stake out a spot 20–30 min ahead of first showing for best viewing with kids.' }
+      { time:'~16:30', icon:'🎄', text:'<strong>Party early entry</strong> — day guests are still in, so only ride where the posted wait is short. Early quick-service dinner around 17:30.', map:null, warn:'2026 party times as reported: 19:00–midnight, parade 20:30 + 23:00, fireworks ~22:00. Confirm in the app that week. During the party all rides are standby only, so the order below matters.' },
+      { time:'~17:30', icon:'🤶', text:'<strong>Party-only holiday character meets</strong> — join the queues as they open', map:null, warn:'These fill fastest once the party starts at 19:00.' },
+      { time:'19:00', icon:'🎢', text:'<strong>Party begins — big rides now:</strong> Seven Dwarfs Mine Train → Peter Pan\'s Flight (Elarie can ride) → Space Mountain. Free cookies + cocoa along the way.', map:null, warn:'Day guests have gone and party guests are busy with treats, so waits drop.' },
+      { time:'20:00', icon:'📍', text:'<strong>Find a parade spot in Frontierland</strong> — the parade starts there, and it\'s far less packed than Main Street', map:null, warn:null },
+      { time:'20:30', icon:'🎅', text:'<strong>Mickey\'s Once Upon a Christmastime Parade — first showing</strong>', map:null, warn:'Watch this one, while the kids are fresh. Skip the 23:00 showing.' },
+      { time:'~20:50', icon:'👻', text:'Rides right next to the parade spot: Big Thunder Mountain → Haunted Mansion → Pirates of the Caribbean', map:null, warn:null },
+      { time:'~21:35', icon:'📍', text:'Move to a fireworks spot — Liberty Square bridge is easier with a stroller than the area in front of the castle', map:null, warn:null },
+      { time:'~22:00', icon:'🎆', text:'<strong>Minnie\'s Wonderful Christmastime Fireworks</strong> (party-only)', map:null, warn:null },
+      { time:'22:20', icon:'🚀', text:'One last big ride if energy holds (TRON or Space Mountain), then the bus back to Beach Club by ~23:00', map:null, warn:'Waits drop as people line up for the second parade, and you beat the midnight rush for the buses.' }
     ],
     meals:[
       { tag:'World Showcase', text:'Graze the food pavilions — France (Les Halles pastries + crêpes), Japan (Katsura Grill teriyaki/soba), Norway (Kringla school bread), Germany (Sommerfest bratwurst). No sit-down needed; this is the best eating in Orlando.' },
       { tag:'Festival', text:'EPCOT Festival of the Holidays will be running: seasonal food booths around World Showcase. Check the festival menu in the app on the morning.' },
+      { tag:'Dinner', text:'Early quick service at Magic Kingdom ~17:30, before the party starts (e.g. Pecos Bill or Cosmic Ray\'s)' },
       { tag:'Evening', text:'MVMCP — complimentary cookies + hot cocoa included at Magic Kingdom' }
     ]
   },
@@ -933,11 +957,16 @@ const RIDE_HEIGHTS = {
     { name:'Jurassic World VelociCoaster', min:51, note:'Elena (50.4″) is about ½″ short. Plan on Rider Switch: she waits with Elarie and one adult while Evan rides.' },
     { name:"Harry Potter and the Forbidden Journey", min:48 },
     { name:'The Amazing Adventures of Spider-Man', min:40 },
+    { name:'Skull Island: Reign of Kong', min:36 },
+    { name:'The Cat in the Hat', min:0 },
     { name:'Incredible Hulk Coaster (not in plan)', min:54, note:'Neither child is tall enough. Worth knowing before they spot it.' },
     { name:'Hogwarts Express', min:0 },
     { name:'Harry Potter and the Escape from Gringotts', min:42 },
     { name:'Revenge of the Mummy', min:48 },
-    { name:'Despicable Me Minion Mayhem', min:40, note:'Under 40" can sit in the fixed (non-moving) seats: an option for Elarie.' }
+    { name:'Despicable Me Minion Mayhem', min:40, note:'Under 40" can sit in the fixed (non-moving) seats: an option for Elarie.' },
+    { name:'Men in Black: Alien Attack', min:42 },
+    { name:'The Simpsons Ride', min:40 },
+    { name:"E.T. Adventure", min:34 }
   ]},
   dec20: { park:'Epic Universe', rides:[
     { name:"Mario Kart: Bowser's Challenge", min:40 },
@@ -962,6 +991,12 @@ const RIDE_HEIGHTS = {
     { name:'Guardians of the Galaxy: Cosmic Rewind', min:42 },
     { name:'Test Track', min:48 },
     { name:"Soarin' Around the World", min:40 },
+    { name:'Spaceship Earth', min:0 },
+    { name:'Mission: SPACE — Orange (Green is 40″)', min:44 },
+    { name:'Journey of Water (walk-through)', min:0 },
+    { name:'Gran Fiesta Tour (Mexico)', min:0 },
+    { name:"MK · Peter Pan's Flight", min:0 },
+    { name:'MK · Pirates of the Caribbean', min:0 },
     { name:'MK · Haunted Mansion', min:0 },
     { name:'MK · Big Thunder Mountain', min:40 },
     { name:'MK · Space Mountain', min:44 },
