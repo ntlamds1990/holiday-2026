@@ -1,5 +1,10 @@
 # Holiday Planner — Session Handoff
-**Last updated: 15 Nov 2026**
+**Last updated: 28 Nov 2026**
+
+## 28 Nov sync
+- SQ: Evan + Elena's SQ23 return reissued in **Business** (+S$857.40 each); Elarie's infant ticket refunded S$534.50 and she's now a lap infant on Cheryl's KrisFlyer award booking (PE out, Business out waitlisted to 1 Dec 07:00 SGT, Business home). Net +USD 914.02 in budget and `LOCKED_COSTS` (now ~$33,347). Cheryl's award cost and original-ticket refund still TBC. Four PDFs filed in Drive Flights folder and linked on 14 + 31 Dec.
+- Smuggs ski camp: registration still closed as of 15 Nov (new booking system); lunch included; rentals via 3 Mountain Equipment. Page notes updated.
+- Still open: Disney reservation number (concierge promised 24–48h on 15 Nov, nothing since); Royal Pacific reply (22 Nov follow-up was sent to own Gmail, not the hotel); Dagny sent 2 Expedia messages on 20 Nov (unread).
 **Live at: https://ntlamds1990.github.io/holiday-2026/**
 
 ---

@@ -488,7 +488,11 @@ const DAYS = [
     summary:'Arrive JFK · Check in Times Square',
     lodging:{ name:'Residence Inn Times Square', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1japPeJM6lcCdYj8dVzGPTxMtMs7puOy1/view', addr:'1033 6th Ave, New York, NY 10018', map:'https://www.google.com/maps/dir/?api=1&destination=Residence+Inn+Times+Square,1033+6th+Ave,New+York,NY+10018' },
     flights:[{ num:'SQ24', airline:'Singapore Airlines', from:'SIN', to:'JFK', dep:'12:10 SIN (14 Dec)', arr:'17:25 JFK', cabin:'Premium Economy', doc:'https://drive.google.com/file/d/1g0Yehd9flAxbTYYMdxfLYS2K8B_WGXON/view', depTerm:'SIN T3', arrTerm:'JFK T4', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ24' }],
-    docs:[{ label:'SQ Business Award Waitlist (Cheryl + kids)', doc:'https://drive.google.com/file/d/1iuAuRPRgxgkiqyB5agokeG8RDkaQUr-5/view' }],
+    docs:[
+      { label:'SQ e-ticket — Evan (reissued 17 Nov)', doc:'https://drive.google.com/file/d/1N-Uvkxu91cvvHNhAJB2dEcXqHXY6tTOa/view' },
+      { label:'SQ e-ticket — Elena (reissued 17 Nov)', doc:'https://drive.google.com/file/d/1ODI-nHpn9knX7lpDWIr6sWi8zG8QeIwN/view' },
+      { label:'SQ award itinerary — Cheryl + Elarie (Business waitlist decides 1 Dec)', doc:'https://drive.google.com/file/d/1i2-e-YAMGgNPv-8UA56hDwROul5SjOnb/view' }
+    ],
     timeline:[
       { time:'Pre-trip ✅', icon:'📱', text:'<strong>Disney Lightning Lanes should already be booked</strong> — window opened <strong>Sun 13 Dec, 20:00 SGT</strong> (07:00 ET), the night before the flight', map:null, warn:'Disney hotel guests can book 7 days before check-in (Beach Club, 20 Dec) for the whole stay, so both park days were booked in one sitting. HS 21 Dec: Rise of the Resistance Single Pass + Multi Pass. EPCOT 22 Dec: Guardians Single Pass + Multi Pass (Test Track as the top pick). Buy for 4 only (Nicholas, Cheryl, Evan, Elena). Elarie rides free and uses Rider Switch. If anything was missed, fix it in the app before boarding. SQ24 leaves 12:10 SGT on 14 Dec.' },
       { time:'17:25', icon:'✈️', text:'Arrive JFK — immigration, baggage, customs (~1.5–2 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
@@ -740,13 +744,13 @@ const DAYS = [
       { label:"Kids' Ski Camp — Evan & Elena", doc:null }
     ],
     timeline:[
-      { time:'~08:30', icon:'⛷️', text:'<strong>Ski camp check-in</strong> — Evan & Elena', map:null, warn:null },
+      { time:'~08:30', icon:'⛷️', text:'<strong>Ski camp check-in</strong> — Evan & Elena', map:null, warn:'NOT BOOKED YET: as of 15 Nov registration was still closed (new booking system). Lunch is included. Rentals book separately via 3 Mountain Equipment (Smuggs rental shop).' },
       { time:'~09:00', icon:'🎿', text:'Parents alternate: one on slopes, one with baby', map:null, warn:null },
       { time:'~18:00', icon:'🎄', text:'Christmas dinner — eating out, ~$200 (resort dining TBC; off-site backup open)', map:null, warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'Condo (stocked from Hannaford)' },
-      { tag:'Kids\' lunch', text:'Ski camp — confirm if included in camp fee when booking' },
+      { tag:'Kids\' lunch', text:'Included in all-day ski camp (confirmed by Smuggs, 15 Nov)' },
       { tag:'Christmas dinner', text:'Eating out ~$200 — resort dining TBC; off-site backup open' }
     ]
   },
@@ -764,7 +768,7 @@ const DAYS = [
     ],
     meals:[
       { tag:'Breakfast', text:'Condo' },
-      { tag:'Kids\' lunch', text:'Ski camp (confirm inclusion)' },
+      { tag:'Kids\' lunch', text:'Included in ski camp' },
       { tag:'Dinner', text:'The Family Table — chef-owned Italian/wood-fired pizza, ~5 min drive' }
     ]
   },
@@ -851,10 +855,12 @@ const DAYS = [
     city:'New York City — Departure', theme:'nyc',
     summary:'Statue of Liberty · 9/11 Memorial · OWO · SQ23 22:05',
     lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:false, co:true, doc:null },
-    flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Premium Economy', doc:'https://drive.google.com/file/d/1g0Yehd9flAxbTYYMdxfLYS2K8B_WGXON/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
+    flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Business (Cheryl + kids)', doc:'https://drive.google.com/file/d/1i2-e-YAMGgNPv-8UA56hDwROul5SjOnb/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
     docs:[
       { label:'Statue of Liberty ferry — timed entry', doc:'https://drive.google.com/file/d/1PCm0CK5PpxXcuVoz1HvT1wKHu69TVXPg/view' },
-      { label:'One World Observatory — 13:40 tickets (5 QR codes, scan at entry)', doc:'https://drive.google.com/file/d/1M9JPA98lZILkiI3TlwOJaA3B_Ffzmqc-/view' }
+      { label:'One World Observatory — 13:40 tickets (5 QR codes, scan at entry)', doc:'https://drive.google.com/file/d/1M9JPA98lZILkiI3TlwOJaA3B_Ffzmqc-/view' },
+      { label:'SQ23 Business — Evan e-ticket', doc:'https://drive.google.com/file/d/1N-Uvkxu91cvvHNhAJB2dEcXqHXY6tTOa/view' },
+      { label:'SQ23 Business — Elena e-ticket', doc:'https://drive.google.com/file/d/1ODI-nHpn9knX7lpDWIr6sWi8zG8QeIwN/view' }
     ],
     timeline:[
       { time:'08:30', icon:'🗽', text:'<strong>Statue of Liberty ferry</strong> — BOOKED 08:30 security check-in, Liberty Island + Pedestal', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
@@ -886,7 +892,7 @@ const DAYS = [
    LOCKED / COMMITTED COSTS
 ───────────────────────────────────────── */
 const LOCKED_COSTS = [
-  { label:'SQ24/SQ23 — SIN↔JFK (Premium Economy, 5 pax)', cat:'flights',    amt:9403.31, date:'2026-12-14' },
+  { label:'SQ24/SQ23 — SIN↔JFK (PE out, Business home; kids\' upgrade + Elarie refund netted)', cat:'flights',    amt:10317.33, date:'2026-12-14' },
   { label:'AA865 — JFK→DFW (Economy, 5 pax)',              cat:'flights',    amt:1865.37, date:'2026-12-16' },
   { label:'United UA1718/UA4454 — MCO→EWR→BTV (Economy, 5 pax)', cat:'flights', amt:1380.91, date:'2026-12-24' },
   { label:'Residence Inn Times Square (2 nts)',             cat:'hotels',     amt:1275.90, date:'2026-12-14' },
