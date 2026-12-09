@@ -506,7 +506,7 @@ const DAYS = [
     id:'dec15', date:'2026-12-15', label:'15 Dec', day:'Tuesday',
     city:'New York City', theme:'nyc',
     summary:'Bryant Park · Top of the Rock · AMNH · Tavern on the Green',
-    lodging:{ name:'Residence Inn Times Square', status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:'Residence Inn Times Square', status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1japPeJM6lcCdYj8dVzGPTxMtMs7puOy1/view' },
     flights:[], docs:[
       { label:'Top of the Rock — timed entry 11:00', doc:'https://drive.google.com/file/d/1qzxWTaDq4-kfZYqjcJTUTlQms5ZGu8XL/view' },
       { label:'AMNH tickets', doc:'https://drive.google.com/file/d/1HVPsoAe4-HI4gWRrMij10J4bc8NHcStM/view' },
@@ -555,7 +555,7 @@ const DAYS = [
     summary:'Petting Corral · Stockyards · Museum of Science & History (Nicholas working)',
     lodging:{ name:'Worthington Renaissance Fort Worth', status:'tbc', ci:false, co:false, doc:null },
     flights:[], docs:[
-      { label:'Reata Restaurant — dinner reservation', doc:null }
+      { label:'Reata Restaurant — dinner: NOT BOOKED (no confirmation found)', doc:null }
     ],
     timeline:[
       { time:'~09:00', icon:'💼', text:'<strong>Nicholas working</strong>', map:null, warn:null },
@@ -597,7 +597,7 @@ const DAYS = [
     id:'dec19', date:'2026-12-19', label:'19 Dec', day:'Saturday',
     city:'Orlando — Universal', theme:'orlando',
     summary:'USF + Islands of Adventure · Express Unlimited included',
-    lodging:{ name:'Loews Royal Pacific Resort', status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:'Loews Royal Pacific Resort', status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/12RpaaqSq08dNXGiodAwfnZjVDvgtruUp/view' },
     flights:[], docs:[
       { label:'Universal 2-Day Ticket', doc:'https://drive.google.com/file/d/1ebUUHPydU1IiJM23N_VRSPpa42AgrPEk/view' }
     ],
@@ -620,6 +620,7 @@ const DAYS = [
     summary:'Epic Universe · Royal Pacific → Beach Club (~17:00)',
     lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view', addr:'1800 Epcot Resorts Blvd, Orlando, FL 32830', map:'https://www.google.com/maps/dir/?api=1&destination=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL+32830' },
     flights:[], docs:[
+      { label:'Universal 2-Day Ticket (day 2: Epic Universe)', doc:'https://drive.google.com/file/d/1ebUUHPydU1IiJM23N_VRSPpa42AgrPEk/view' },
       { label:'Epic Universe Express Passes', doc:'https://drive.google.com/file/d/1B9DAnWSjmwspeqqKmCRl2Bxbp6bsVWH4/view' }
     ],
     timeline:[
@@ -640,10 +641,10 @@ const DAYS = [
     id:'dec21', date:'2026-12-21', label:'21 Dec', day:'Monday',
     city:'Orlando — Hollywood Studios', theme:'disney',
     summary:'Hollywood Studios · Rise of the Resistance at 07:00',
-    lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view' },
     flights:[], docs:[
       { label:'Disney 2-Day Base Ticket', doc:'https://drive.google.com/file/d/1dfGBi6gohMlrTJ0GiMtAMUOrrWfSQyRm/view' },
-      { label:'Lightning Lane — Hollywood Studios', doc:null }
+      { label:'Lightning Lane — Hollywood Studios (in My Disney Experience app; book 13 Dec 20:00 SGT)', doc:'https://disneyworld.disney.go.com/plans/' }
     ],
     timeline:[
       { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — Rise Single Pass and Multi Pass times were booked on 13 Dec. Swap to an earlier slot if one has opened up.', map:null, warn:'Once you tap in for your first Multi Pass ride, book the next one straight away. Keep doing this all day.' },
@@ -664,10 +665,11 @@ const DAYS = [
     id:'dec22', date:'2026-12-22', label:'22 Dec', day:'Tuesday',
     city:'Orlando — EPCOT + MVMCP', theme:'disney',
     summary:'EPCOT morning · rest at hotel · Christmas Party at MK',
-    lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view' },
     flights:[], docs:[
+      { label:'Disney 2-Day Base Ticket (day 2: EPCOT)', doc:'https://drive.google.com/file/d/1dfGBi6gohMlrTJ0GiMtAMUOrrWfSQyRm/view' },
       { label:'Mickey\'s Very Merry Christmas Party', doc:'https://drive.google.com/file/d/1e0O5s1lB1sMtCVkk6ZYkQe7upVqXqRI1/view' },
-      { label:'Lightning Lane — EPCOT', doc:null }
+      { label:'Lightning Lane — EPCOT (in My Disney Experience app; book 13 Dec 20:00 SGT)', doc:'https://disneyworld.disney.go.com/plans/' }
     ],
     timeline:[
       { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — the Guardians Single Pass and Multi Pass times were booked on 13 Dec. Swap to a better slot if one has opened up, and confirm the Early Entry time.', map:null, warn:'Multi Pass: once you tap in for a ride, book the next one straight away. Keep doing this all day.' },
@@ -699,7 +701,7 @@ const DAYS = [
     id:'dec23', date:'2026-12-23', label:'23 Dec', day:'Wednesday',
     city:'Orlando — Shopping', theme:'disney',
     summary:'Vineland Premium Outlets → Mall at Millenia',
-    lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view' },
     flights:[], docs:[],
     timeline:[
       { time:'~10:00', icon:'🚗', text:'Rideshare Beach Club → Vineland Premium Outlets (~10 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+Vineland+Premium+Outlets,Orlando,FL&travelmode=driving', warn:null },
@@ -722,14 +724,14 @@ const DAYS = [
     ],
     docs:[
       { label:'UberXXL 05:30 Beach Club → MCO (Reserve)', doc:'https://drive.google.com/file/d/1onws3Ezm3J27YAW-nJnYm1X2E3swiCDX/view' },
-      { label:'Alamo SUV — BTV pickup', doc:null }
+      { label:'Alamo SUV voucher — BTV pickup 14:00 (Klook MQE807362, Alamo 2141276016COUNT). Print it.', doc:'https://drive.google.com/file/d/1QquqZUoPWxyz3H-0FLQ5iJREnEcLJavt/view' }
     ],
     timeline:[
       { time:'05:30', icon:'🚗', text:'<strong>UberXXL RESERVED</strong> — Beach Club main lobby → MCO Terminal B, United (~31 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,Orlando&destination=Orlando+International+Airport+Terminal+B&travelmode=driving', warn:'Only 5 min wait included — be at the lobby with bags by 05:25. Bags checked by 07:15, at gate by 07:45. No driver assigned by ~04:45 → book Lyft or ask the front desk for a taxi.' },
       { time:'08:00', icon:'✈️', text:'MCO → EWR (arrive 10:40)', map:null, warn:null },
       { time:'10:40', icon:'🕐', text:'~1h42m layover at Newark', map:null, warn:null },
       { time:'12:22', icon:'✈️', text:'EWR → BTV (arrive 13:43)', map:null, warn:null },
-      { time:'~14:00', icon:'🚗', text:'Alamo SUV pickup at BTV (7-day, BTV→JFK one-way)', map:null, warn:null },
+      { time:'~14:00', icon:'🚗', text:'<strong>Alamo SUV pickup at BTV</strong> (counter inside the terminal; 7-day, BTV→JFK one-way)', map:null, warn:'Bring: passport, Nicholas\'s physical licence + International Driving Permit, a physical credit card in his name (deposit hold ~US$400–850; debit cards refused), and the printed voucher. About US$120 is paid at the counter (one-way fee). An infant seat can be added at the counter if not bringing one. Collision cover is already included (Klook Protect), so decline the counter\'s duplicate cover.' },
       { time:'~14:30', icon:'🛒', text:'<strong>Big grocery shop, in store:</strong> Hannaford, Burlington (~5 min off route). Stock the condo for all 4 nights.', map:'https://www.google.com/maps/dir/?api=1&origin=Burlington+International+Airport,Vermont&destination=Hannaford+North+Avenue,Burlington,Vermont&travelmode=driving', warn:'Stores close early on Christmas Eve and are shut on Christmas Day, so buy everything for the 25th now, including Christmas dinner if eating in. Full kitchen + washer-dryer in the condo. If the shop is packed, a curbside pickup slot booked on 17 Dec is the fallback.' },
       { time:'~15:30', icon:'🏔️', text:"Arrive Smugglers' Notch Resort, Jeffersonville", map:'https://www.google.com/maps/dir/?api=1&origin=Hannaford+North+Avenue,Burlington,Vermont&destination=Smugglers+Notch+Resort,Jeffersonville,Vermont&travelmode=driving', warn:'Use VT-15 — do NOT use VT-108 (Smugglers\' Notch Pass), closed for winter' }
     ],
@@ -739,12 +741,12 @@ const DAYS = [
     id:'dec25', date:'2026-12-25', label:'25 Dec', day:'Friday',
     city:'Vermont — Christmas Day', theme:'vermont',
     summary:'Christmas Day · Ski camp — Evan & Elena · Slopes',
-    lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1PXX7WSkPb1H7N4AE2_I-2Kjn-LiZR_KC/view' },
     flights:[], docs:[
-      { label:"Kids' Ski Camp — Evan & Elena", doc:null }
+      { label:"Kids' Ski Camp 25–26 Dec — Evan & Elena: RESERVED, NOT PAID. Book at shop.smuggs.com at full price; Smuggs refunds the 25% package discount afterwards", doc:'https://shop.smuggs.com/' }
     ],
     timeline:[
-      { time:'~08:30', icon:'⛷️', text:'<strong>Ski camp check-in</strong> — Evan & Elena', map:null, warn:'NOT BOOKED YET: as of 15 Nov registration was still closed (new booking system). Lunch is included. Rentals book separately via 3 Mountain Equipment (Smuggs rental shop).' },
+      { time:'~08:30', icon:'⛷️', text:'<strong>Ski camp check-in</strong> — Evan & Elena', map:null, warn:'NOT PAID YET (as of 9 Dec): Smuggs reserved camp for 25–26 Dec but only take payment by phone. Alternative: book online at shop.smuggs.com at full price, and their staff add the 25% Mountain Experience discount and refund the difference (confirmed 8 Dec). Lunch is included. Rentals book separately via 3 Mountain Equipment (Smuggs rental shop).' },
       { time:'~09:00', icon:'🎿', text:'Parents alternate: one on slopes, one with baby', map:null, warn:null },
       { time:'~18:00', icon:'🎄', text:'Christmas dinner — eating out, ~$200 (resort dining TBC; off-site backup open)', map:null, warn:null }
     ],
@@ -758,9 +760,9 @@ const DAYS = [
     id:'dec26', date:'2026-12-26', label:'26 Dec', day:'Saturday',
     city:'Vermont', theme:'vermont',
     summary:'Ski Day 2 · The Family Table dinner',
-    lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1PXX7WSkPb1H7N4AE2_I-2Kjn-LiZR_KC/view' },
     flights:[], docs:[
-      { label:'The Family Table — dinner reservation', doc:null }
+      { label:'The Family Table — dinner: NOT BOOKED (call 802-644-8920)', doc:null }
     ],
     timeline:[
       { time:'~08:30', icon:'⛷️', text:'Ski camp continues — Evan & Elena', map:null, warn:null },
@@ -776,7 +778,7 @@ const DAYS = [
     id:'dec27', date:'2026-12-27', label:'27 Dec', day:'Sunday',
     city:'Vermont', theme:'vermont',
     summary:'Ski Day 3 (last) · Hearth & Candle dinner on-site',
-    lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:false, co:true, doc:null },
+    lodging:{ name:"Smugglers' Notch Resort", status:'booked', ci:false, co:true, doc:'https://drive.google.com/file/d/1PXX7WSkPb1H7N4AE2_I-2Kjn-LiZR_KC/view' },
     flights:[], docs:[],
     timeline:[
       { time:'~08:30', icon:'⛷️', text:'Last ski day — Evan & Elena', map:null, warn:null },
@@ -812,10 +814,10 @@ const DAYS = [
     id:'dec29', date:'2026-12-29', label:'29 Dec', day:'Tuesday',
     city:'Boston', theme:'boston',
     summary:'Aquarium · Quincy Market · MIT Museum · North End cannoli',
-    lodging:{ name:'The Dagny Boston', status:'booked', ci:false, co:false, doc:null },
+    lodging:{ name:'The Dagny Boston', status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1nstjzZqTy1HvmJxJ9PvWsQ07nZk7US9i/view' },
     flights:[], docs:[
-      { label:'New England Aquarium tickets', doc:null },
-      { label:'MIT Museum tickets', doc:null }
+      { label:'New England Aquarium tickets — NOT BOUGHT (no confirmation found)', doc:null },
+      { label:'MIT Museum tickets — NOT BOUGHT (no confirmation found)', doc:null }
     ],
     timeline:[
       { time:'~09:30', icon:'🐟', text:'<strong>New England Aquarium</strong> — walk from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Marriott+Long+Wharf,Boston&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:null },
@@ -854,10 +856,11 @@ const DAYS = [
     id:'dec31', date:'2026-12-31', label:'31 Dec', day:'Thursday',
     city:'New York City — Departure', theme:'nyc',
     summary:'Statue of Liberty · 9/11 Memorial · OWO · SQ23 22:05',
-    lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:false, co:true, doc:null },
+    lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:false, co:true, doc:'https://drive.google.com/file/d/19wLEJlCsi2epnNE8ekaBgGrW7F6KSmUS/view' },
     flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Business (Cheryl + kids)', doc:'https://drive.google.com/file/d/1i2-e-YAMGgNPv-8UA56hDwROul5SjOnb/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
     docs:[
-      { label:'Statue of Liberty ferry — timed entry', doc:'https://drive.google.com/file/d/1PCm0CK5PpxXcuVoz1HvT1wKHu69TVXPg/view' },
+      { label:'Alamo SUV voucher — return at JFK Federal Circle by 19:00', doc:'https://drive.google.com/file/d/1QquqZUoPWxyz3H-0FLQ5iJREnEcLJavt/view' },
+      { label:'Statue of Liberty ferry — 08:30 security check-in (QR on page 2; conf. 88187675)', doc:'https://drive.google.com/file/d/1O3zPfZJQ6WTXN7jpiFpJm1miJqqytZhH/view' },
       { label:'One World Observatory — 13:40 tickets (5 QR codes, scan at entry)', doc:'https://drive.google.com/file/d/1M9JPA98lZILkiI3TlwOJaA3B_Ffzmqc-/view' },
       { label:'SQ23 Business — Evan e-ticket', doc:'https://drive.google.com/file/d/1N-Uvkxu91cvvHNhAJB2dEcXqHXY6tTOa/view' },
       { label:'SQ23 Business — Elena e-ticket', doc:'https://drive.google.com/file/d/1ODI-nHpn9knX7lpDWIr6sWi8zG8QeIwN/view' }

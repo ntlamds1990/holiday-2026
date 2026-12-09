@@ -1,5 +1,13 @@
 # Holiday Planner — Session Handoff
-**Last updated: 28 Nov 2026**
+**Last updated: 9 Dec 2026**
+
+## 9 Dec link audit
+- Every booked item now has a link on every day it's used. Hotel bookings appear on each night of the stay; the Universal and Disney tickets repeat on their second park days (20 + 22 Dec); Lightning Lane points to My Disney Experience.
+- Several Drive PDFs were text copies of emails, not the real files. Added the real **Alamo/Klook voucher** (`Misc & Insurance/Alamo-Klook-SUV-rental_VOUCHER-MQE807362.pdf`, linked 24 + 31 Dec) and a printed **Statue ferry ticket with QR** (`Activities & Tickets/Statue-of-Liberty-ferry_31Dec_tickets-with-QR.pdf`). The Klook insurance, Gild Hall, Dagny receipt and Hertz emails never had PDFs attached, so the text copies are all there is.
+- 24 Dec pickup notes added from the voucher: International Driving Permit, physical credit card (US$400–850 deposit), printed voucher, ~US$120 paid at the counter.
+- Labelled as not booked (no confirmation in Gmail): Reata 17 Dec, Family Table 26 Dec, NE Aquarium + MIT Museum 29 Dec. Worthington is still TBC.
+- Ski camp 25–26 Dec: Smuggs reserved it but it's unpaid. They take payment by phone only, or you book at shop.smuggs.com at full price and they refund the 25% discount (Jamie, 8 Dec).
+- Dining changes from the claude.ai chats are **not** applied yet. Those chats can't be read from Claude Code; paste the plan in to update.
 
 ## 28 Nov sync
 - SQ: Evan + Elena's SQ23 return reissued in **Business** (+S$857.40 each); Elarie's infant ticket refunded S$534.50 and she's now a lap infant on Cheryl's KrisFlyer award booking (PE out, Business out waitlisted to 1 Dec 07:00 SGT, Business home). Net +USD 914.02 in budget and `LOCKED_COSTS` (now ~$33,347). Cheryl's award cost and original-ticket refund still TBC. Four PDFs filed in Drive Flights folder and linked on 14 + 31 Dec.
