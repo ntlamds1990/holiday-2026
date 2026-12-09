@@ -510,7 +510,7 @@ const DAYS = [
     flights:[], docs:[
       { label:'Top of the Rock — timed entry 11:00', doc:'https://drive.google.com/file/d/1qzxWTaDq4-kfZYqjcJTUTlQms5ZGu8XL/view' },
       { label:'AMNH tickets', doc:'https://drive.google.com/file/d/1HVPsoAe4-HI4gWRrMij10J4bc8NHcStM/view' },
-      { label:'Carmine\'s 91st St — lunch 12:45, party of 5, high chair noted (OpenTable 2113982058; free cancel until 12:40)', doc:'https://www.opentable.com/' },
+      { label:'Carmine\'s 91st St — 12:45 lunch for 5 · Booking #2113982058 (OpenTable, no email; free cancel until 12:40)', doc:'https://www.opentable.com/' },
       { label:'Tavern on the Green — 18:30, table for 5 (OpenTable 2110986363)', doc:'https://drive.google.com/file/d/1fTAzF5JSZfaRRjCYij6W2NdCdSCjqR3S/view' }
     ],
     timeline:[
@@ -518,13 +518,13 @@ const DAYS = [
       { time:'~09:30', icon:'🎄', text:'Bryant Park Winter Village + 5th Ave windows', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Bryant+Park,New+York,NY&travelmode=walking', warn:null },
       { time:'~10:15', icon:'🏙️', text:'Rockefeller Center tree', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York&destination=Rockefeller+Center,New+York,NY&travelmode=walking', warn:null },
       { time:'11:00', icon:'🌆', text:'<strong>Top of the Rock</strong> — BOOKED 11:00 timed entry', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York,NY&destination=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&travelmode=walking', warn:null },
-      { time:'12:45', icon:'🍝', text:'<strong>Carmine\'s — 91st Street</strong> (2450 Broadway) — BOOKED 12:45 lunch, party of 5, family-style Italian', map:'https://www.google.com/maps/dir/?api=1&origin=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&destination=Carmine%27s,2450+Broadway,New+York,NY&travelmode=transit', warn:'Leave Top of the Rock by ~12:15 (subway B/C or taxi, ~25 min). 10-min grace period; table held 1.5 hrs. High chair requested for Elarie. OpenTable 2113982058, booked by Pepper on 9 Dec as a guest: no card, nothing paid.' },
+      { time:'12:45', icon:'🍝', text:'<strong>Carmine\'s — 91st Street</strong> (2450 Broadway) — BOOKED 12:45 lunch, party of 5 · <strong>Booking #2113982058</strong>', map:'https://www.google.com/maps/dir/?api=1&origin=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&destination=Carmine%27s,2450+Broadway,New+York,NY&travelmode=transit', warn:'Leave Top of the Rock by ~12:15 (subway B/C or taxi, ~25 min). 10-min grace period; table held 1.5 hrs. High chair requested for Elarie. OpenTable 2113982058, booked by Pepper on 9 Dec as a guest: no card, nothing paid.' },
       { time:'~14:30', icon:'🦕', text:'<strong>American Museum of Natural History</strong> (~3 hrs) — ~10 min walk down Broadway/Columbus from Carmine\'s', map:'https://www.google.com/maps/dir/?api=1&origin=Carmine%27s,2450+Broadway,New+York,NY&destination=American+Museum+of+Natural+History,New+York,NY&travelmode=walking', warn:null },
       { time:'18:30', icon:'🍽️', text:'<strong>Tavern on the Green</strong> — BOOKED 18:30, table for 5', map:'https://www.google.com/maps/dir/?api=1&origin=American+Museum+of+Natural+History,New+York&destination=Tavern+on+the+Green,New+York,NY&travelmode=walking', warn:'15-min grace period — call (212) 877-8684 if running late' }
     ],
     meals:[
       { tag:'Breakfast', text:'Bagels — Ess-a-Bagel or H&H' },
-      { tag:'Lunch', text:'Carmine\'s 91st St — booked 12:45 (replaces Gallaghers, which had no lunch table for 5)' },
+      { tag:'Lunch', text:'Carmine\'s 91st St — booked 12:45, booking #2113982058 (replaces Gallaghers, which had no lunch table for 5)' },
       { tag:'Dinner', text:'Tavern on the Green — booked 18:30' }
     ]
   },
@@ -845,19 +845,19 @@ const DAYS = [
     city:'Boston → NYC', theme:'nyc',
     summary:'Drive: Providence Children\'s Museum · New Haven apizza · Gild Hall check-in',
     lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/19wLEJlCsi2epnNE8ekaBgGrW7F6KSmUS/view', addr:'15 Gold St, New York, NY 10038', map:'https://www.google.com/maps/dir/?api=1&destination=Gild+Hall+A+Thompson+Hotel,15+Gold+St,New+York,NY+10038' },
-    flights:[], docs:[{ label:'SpotHero Parking ⚠ 60 North End Ave (old Conrad site) — ~15 min walk from Gild Hall; 30 Dec 19:00–31 Dec 19:00', doc:'https://drive.google.com/file/d/1F2zWu3fDLHIczTfcgsNYM97eT2KdgYeF/view' }, { label:'Delmonico\'s — dinner 18:30, party of 5, high chair noted (OpenTable 18846; free cancel until 18:25)', doc:'https://www.opentable.com/' }, { label:'Gild Hall valet parking rates', doc:'https://docs.google.com/document/d/10wJdbZSB3h6XyyWTm-WZPnkM5UkeHR54GrVe6pC6WfU/view' }],
+    flights:[], docs:[{ label:'SpotHero Parking ⚠ 60 North End Ave (old Conrad site) — ~15 min walk from Gild Hall; 30 Dec 19:00–31 Dec 19:00', doc:'https://drive.google.com/file/d/1F2zWu3fDLHIczTfcgsNYM97eT2KdgYeF/view' }, { label:'Delmonico\'s — 18:30 dinner for 5 · Booking #18846 (OpenTable, no email; free cancel until 18:25)', doc:'https://www.opentable.com/' }, { label:'Gild Hall valet parking rates', doc:'https://docs.google.com/document/d/10wJdbZSB3h6XyyWTm-WZPnkM5UkeHR54GrVe6pC6WfU/view' }],
     timeline:[
       { time:'~09:30', icon:'🍳', text:'Breakfast at The Dagny before checkout — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00)', map:null, warn:null },
       { time:'~10:00', icon:'🚗', text:'Checkout + depart Boston (I-95 S via Providence → New Haven → Manhattan)', map:null, warn:null },
       { time:'~11:00', icon:'👶', text:'<strong>Providence Children\'s Museum</strong>, RI (~75 min — car-seat break + real activity)', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Marriott+Long+Wharf,Boston&destination=Providence+Childrens+Museum,Providence,Rhode+Island&travelmode=driving', warn:null },
       { time:'~13:00', icon:'🍕', text:'<strong>New Haven apizza</strong> — Frank Pepe\'s or Sally\'s (~60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Providence,Rhode+Island&destination=Frank+Pepe+Pizzeria,New+Haven,Connecticut&travelmode=driving', warn:'Both can have long waits — pick shorter queue on arrival or call ahead' },
       { time:'~17:00', icon:'🏨', text:'Check in Gild Hall, Financial District (check-in from 15:00)', map:'https://www.google.com/maps/dir/?api=1&origin=New+Haven,Connecticut&destination=Gild+Hall,15+Gold+St,New+York,NY&travelmode=driving', warn:null },
-      { time:'18:30', icon:'🥩', text:'<strong>Delmonico\'s</strong> (56 Beaver St) — BOOKED 18:30 dinner, party of 5 (~8 min walk from Gild Hall)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Delmonico%27s,56+Beaver+St,New+York,NY&travelmode=walking', warn:'15-min grace period. High chair requested for Elarie. OpenTable 18846, booked by Pepper on 8 Dec as a guest: no card, nothing paid. If the drive from New Haven runs late, cancel or move it on opentable.com before 18:25.' }
+      { time:'18:30', icon:'🥩', text:'<strong>Delmonico\'s</strong> (56 Beaver St) — BOOKED 18:30 dinner, party of 5 · <strong>Booking #18846</strong> (~8 min walk from Gild Hall)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Delmonico%27s,56+Beaver+St,New+York,NY&travelmode=walking', warn:'15-min grace period. High chair requested for Elarie. OpenTable 18846, booked by Pepper on 8 Dec as a guest: no card, nothing paid. If the drive from New Haven runs late, cancel or move it on opentable.com before 18:25.' }
     ],
     meals:[
       { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person' },
       { tag:'Lunch', text:'New Haven apizza — Pepe\'s or Sally\'s (a real food destination)' },
-      { tag:'Dinner', text:'Delmonico\'s — booked 18:30, 56 Beaver St (walk from Gild Hall)' }
+      { tag:'Dinner', text:'Delmonico\'s — booked 18:30, booking #18846, 56 Beaver St (walk from Gild Hall)' }
     ]
   },
   {
