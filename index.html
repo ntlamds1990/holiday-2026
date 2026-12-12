@@ -525,14 +525,15 @@ const DAYS = [
       { time:'17:25', icon:'✈️', text:'Arrive JFK — immigration, baggage, customs (~1.5–2 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~19:15', icon:'🚗', text:'UberXL → Residence Inn Times Square', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~20:15', icon:'🏨', text:'Check in. Recovery evening.', map:null, warn:null },
+      { time:'~20:45', icon:'🍕', text:'<strong>Dinner: Joe\'s Pizza</strong>, 1435 Broadway at 40th (~5 min walk). Classic NY slices; one adult brings them back, or everyone walks over. Open until ~2–3am.', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,+1033+6th+Ave,+New+York,+NY&destination=Joe%27s+Pizza,+1435+Broadway,+New+York,+NY&travelmode=walking', warn:'Right next to Whole Foods Bryant Park, so it can be the same trip as the groceries. Listings disagree on closing time; check Google Maps on landing (646-559-4878).' },
       { time:'~20:45', icon:'🛒', text:'<strong>Groceries, in store:</strong> one adult walks to Whole Foods at Bryant Park (6th Ave, a few blocks north) for formula, nappies, water, milk and snacks. Breakfast is included at the hotel.', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,1033+6th+Ave,New+York&destination=Whole+Foods+Market+Bryant+Park,New+York,NY&travelmode=walking', warn:'Check its closing time. 24-hour pharmacies nearby are the backup for formula and nappies. If everyone is wiped out, order Whole Foods delivery via Amazon instead.' }
     ],
-    meals:[{ tag:'Dinner', text:'Room delivery — keep it easy after 18+ hr journey' }]
+    meals:[{ tag:'Dinner', text:'Joe\'s Pizza slices (1435 Broadway at 40th, ~5 min walk; open until ~2–3am). Room delivery as the fallback.' }, { tag:'Optional', text:'The Halal Guys original cart, 53rd & 6th: chicken over rice. Night cart ~19:30–04:00, ~15–20 min walk each way, often a queue. A solo takeaway run if anyone has the energy.' }]
   },
   {
     id:'dec15', date:'2026-12-15', label:'15 Dec', day:'Tuesday',
     city:'New York City', theme:'nyc',
-    summary:'Bryant Park · Top of the Rock · AMNH · Tavern on the Green',
+    summary:'Late start · Ess-a-Bagel · Top of the Rock · AMNH · Bryant Park at dusk · Tavern',
     lodging:{ name:'Residence Inn Times Square', status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1japPeJM6lcCdYj8dVzGPTxMtMs7puOy1/view' },
     flights:[], docs:[
       { label:'Top of the Rock — timed entry 11:00', doc:'https://drive.google.com/file/d/1qzxWTaDq4-kfZYqjcJTUTlQms5ZGu8XL/view' },
@@ -541,18 +542,24 @@ const DAYS = [
       { label:'Tavern on the Green — 18:30, table for 5 (OpenTable 2110986363)', doc:'https://drive.google.com/file/d/1fTAzF5JSZfaRRjCYij6W2NdCdSCjqR3S/view' }
     ],
     timeline:[
-      { time:'~08:30', icon:'🥯', text:'Bagel run — Ess-a-Bagel or H&H before heading out', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Ess-a-Bagel,New+York,NY&travelmode=walking', warn:null },
-      { time:'~09:30', icon:'🎄', text:'Bryant Park Winter Village + 5th Ave windows', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Bryant+Park,New+York,NY&travelmode=walking', warn:null },
-      { time:'~10:15', icon:'🏙️', text:'Rockefeller Center tree', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York&destination=Rockefeller+Center,New+York,NY&travelmode=walking', warn:null },
+      { time:'~09:30', icon:'😴', text:'<strong>Late start.</strong> Leave the hotel ~09:30 (Uber ~10 min, or ~20 min walk)', map:null, warn:'Singapore is 13 hours ahead, so the kids may be up at 4–5am anyway. If everyone is up early, get bagels at Best Bagel or Liberty Bagels on W 35th St (~8 min walk) instead and walk up to Rockefeller from there.' },
+      { time:'~09:45', icon:'🥯', text:'<strong>Ess-a-Bagel</strong>, 770 Third Ave at 48th St (Midtown flagship). Classic, huge NY bagels. Opens ~6:00.', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,+1033+6th+Ave,+New+York,+NY&destination=Ess-a-Bagel,+770+3rd+Ave,+New+York,+NY&travelmode=driving', warn:null },
+      { time:'~10:20', icon:'🛍️', text:'Walk west along 49th/50th St (~10 min): <strong>St Patrick\'s Cathedral</strong> and the <strong>Saks 5th Ave windows</strong>', map:'https://www.google.com/maps/dir/?api=1&origin=Ess-a-Bagel,+770+3rd+Ave,+New+York,+NY&destination=Saks+Fifth+Avenue,+611+5th+Ave,+New+York,+NY&travelmode=walking', warn:null },
+      { time:'~10:40', icon:'🏙️', text:'<strong>Rockefeller Center tree</strong>', map:'https://www.google.com/maps/dir/?api=1&origin=Saks+Fifth+Avenue,+611+5th+Ave,+New+York,+NY&destination=Rockefeller+Center,+New+York,+NY&travelmode=walking', warn:null },
       { time:'11:00', icon:'🌆', text:'<strong>Top of the Rock</strong> — BOOKED 11:00 timed entry', map:'https://www.google.com/maps/dir/?api=1&origin=Bryant+Park,New+York,NY&destination=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&travelmode=walking', warn:null },
       { time:'12:45', icon:'🍝', text:'<strong>Carmine\'s — 91st Street</strong> (2450 Broadway) — BOOKED 12:45 lunch, party of 5 · <strong>Booking #2113982058</strong>', map:'https://www.google.com/maps/dir/?api=1&origin=Top+of+the+Rock,30+Rockefeller+Plaza,New+York,NY&destination=Carmine%27s,2450+Broadway,New+York,NY&travelmode=transit', warn:'Leave Top of the Rock by ~12:15 (subway B/C or taxi, ~25 min). 10-min grace period; table held 1.5 hrs. High chair requested for Elarie. OpenTable 2113982058, booked by Pepper on 9 Dec as a guest: no card, nothing paid.' },
-      { time:'~14:30', icon:'🦕', text:'<strong>American Museum of Natural History</strong> (~3 hrs) — ~10 min walk down Broadway/Columbus from Carmine\'s', map:'https://www.google.com/maps/dir/?api=1&origin=Carmine%27s,2450+Broadway,New+York,NY&destination=American+Museum+of+Natural+History,New+York,NY&travelmode=walking', warn:null },
-      { time:'18:30', icon:'🍽️', text:'<strong>Tavern on the Green</strong> — BOOKED 18:30, table for 5', map:'https://www.google.com/maps/dir/?api=1&origin=American+Museum+of+Natural+History,New+York&destination=Tavern+on+the+Green,New+York,NY&travelmode=walking', warn:'15-min grace period — call (212) 877-8684 if running late' }
+      { time:'~14:15', icon:'🦕', text:'<strong>American Museum of Natural History</strong> (~2 hrs) — ~10 min walk down Broadway/Columbus from Carmine\'s', map:'https://www.google.com/maps/dir/?api=1&origin=Carmine%27s,2450+Broadway,New+York,NY&destination=American+Museum+of+Natural+History,New+York,NY&travelmode=walking', warn:'About 2 hours, so pick the highlights: dinosaurs (4th floor), the blue whale, and the Gilder Center.' },
+      { time:'~16:15', icon:'🚗', text:'Uber back to Midtown (~15–20 min). <em>Optional:</em> walk 10 min to <strong>Gray\'s Papaya</strong> (72nd & Broadway, ~$3.45 hot dog + papaya drink) and get the Uber there.', map:'https://www.google.com/maps/dir/?api=1&origin=American+Museum+of+Natural+History,+New+York,+NY&destination=Gray%27s+Papaya,+2090+Broadway,+New+York,+NY&travelmode=walking', warn:'Gray\'s Papaya hours: listings disagree (24 hours, or 08:00–22:00). Call 212-799-0243 if it matters.' },
+      { time:'~16:40', icon:'🎄', text:'<strong>Bryant Park Winter Village at dusk</strong>: holiday market stalls, the tree and the rink, all lit up (sunset ~16:30). Hot chocolate and snacks from the stalls.', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,+1033+6th+Ave,+New+York,+NY&destination=Bryant+Park,+New+York,+NY&travelmode=walking', warn:'Stalls are open 11:00–20:00 on weekdays, so this is the window. The rink is free (skate rental extra).' },
+      { time:'~17:50', icon:'🏨', text:'Hotel (2 min away): drop bags and coats, change the baby', map:null, warn:null },
+      { time:'~18:10', icon:'🚗', text:'Uber to Tavern on the Green (~15 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,+1033+6th+Ave,+New+York,+NY&destination=Tavern+on+the+Green,+New+York,+NY&travelmode=driving', warn:null },
+      { time:'18:30', icon:'🍽️', text:'<strong>Tavern on the Green</strong> — BOOKED 18:30, table for 5', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=Tavern+on+the+Green,New+York,NY&travelmode=driving', warn:'15-min grace period — call (212) 877-8684 if running late' }
     ],
     meals:[
-      { tag:'Breakfast', text:'Bagels — Ess-a-Bagel or H&H' },
+      { tag:'Breakfast', text:'Ess-a-Bagel, 770 Third Ave at 48th (late start, on the way to Rockefeller). Early option: Best Bagel & Coffee or Liberty Bagels (rainbow bagels), W 35th St, ~8 min walk' },
       { tag:'Lunch', text:'Carmine\'s 91st St — booked 12:45, booking #2113982058 (replaces Gallaghers, which had no lunch table for 5)' },
-      { tag:'Dinner', text:'Tavern on the Green — booked 18:30' }
+      { tag:'Dinner', text:'Tavern on the Green — booked 18:30' },
+      { tag:'Snacks', text:'Bryant Park Winter Village stalls at dusk; optional Gray\'s Papaya hot dog after the AMNH; cart pretzels and roasted nuts along 5th Ave' }
     ]
   },
   {
@@ -572,7 +579,7 @@ const DAYS = [
       { time:'Evening', icon:'🛒', text:'<strong>Groceries for the Fort Worth days:</strong> snacks and water for Cheryl\'s two transit days with the kids, plus quick breakfast extras. In store if a shop is walkable from the hotel; otherwise Amazon (Whole Foods) or Instacart delivery to the Worthington.', map:null, warn:'No car here. Small order only: the suite has a fridge but you leave on the 18th.' }
     ],
     meals:[
-      { tag:'Breakfast', text:'Hotel before checkout' },
+      { tag:'Breakfast', text:'Hotel before checkout. Optional: rainbow bagel to go from Liberty Bagels, 260 W 35th St (~8 min walk, opens ~6:00), for the plane' },
       { tag:'Lunch', text:'JFK T8 — Shake Shack or Dos Toros Taqueria (domestic flight, no meal service)' },
       { tag:'Dinner', text:'Sundance Square — Mi Cocina / Riscky\'s Barbecue / Bird Café' }
     ]
@@ -589,13 +596,13 @@ const DAYS = [
       { time:'~09:00', icon:'💼', text:'<strong>Nicholas working</strong>', map:null, warn:null },
       { time:'~10:30', icon:'🐑', text:'<strong>Barnyard Petting Corral</strong> — Cheryl + kids (opens 10:30am; $5 entry + $3 feed/person)', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Fort+Worth+Stockyards+National+Historic+District,Fort+Worth,TX&travelmode=transit', warn:'Trinity Metro Orange Line from Sundance Square stop (next to Worthington) → Stockyards. Every 15 min, ~$12 day passes for Cheryl + Evan + Elena (newborn free).' },
       { time:'11:30', icon:'🐄', text:'<strong>Fort Worth Stockyards cattle drive</strong> — free, ~20–30 min', map:null, warn:null },
-      { time:'~12:30', icon:'🍖', text:'Lunch — Love Shack or Cattlemen\'s Steakhouse (Stockyards)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Love+Shack+Fort+Worth&travelmode=walking', warn:null },
+      { time:'~12:30', icon:'🍖', text:'Lunch — Love Shack or Cattlemen\'s Steakhouse (Stockyards), or street tacos at <strong>Taco Heads</strong> (2439 N Main St)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Love+Shack+Fort+Worth&travelmode=walking', warn:'Taco Heads opens 10:00 or 11:00 on weekdays (listings disagree), 817-420-6299. Taqueria Temo also runs a trompo-taco truck in the Stockyards on some days; check their social pages.' },
       { time:'~14:00', icon:'🔬', text:'<strong>Fort Worth Museum of Science and History</strong> (~2.5 hrs, open until 5pm)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Fort+Worth+Museum+of+Science+and+History,1600+Gendy+St,Fort+Worth,TX&travelmode=transit', warn:'Orange Line back to Fort Worth Central Station → Route 4 (every 30 min) to Cultural District. Fallback: single UberXL if energy runs short (~$15–20).' },
       { time:'Evening', icon:'📱', text:'<strong>Grocery orders for Orlando + Vermont:</strong> place the delivery for Royal Pacific (lands 18 Dec afternoon) and, if using it, the curbside pickup slot for 24 Dec in Vermont', map:null, warn:'Christmas Eve pickup slots fill early. If you\'d rather shop in store on the 24th, skip the pickup order.' }
     ],
     meals:[
       { tag:'Breakfast', text:'Hotel' },
-      { tag:'Lunch', text:"Love Shack or Cattlemen's Steakhouse (Stockyards)" },
+      { tag:'Lunch', text:"Love Shack or Cattlemen's Steakhouse (Stockyards), or Taco Heads street tacos (2439 N Main St)" },
       { tag:'Dinner', text:'Reata Restaurant — Texas cuisine, walkable from the Worthington (Sundance Square)' }
     ]
   },
@@ -642,6 +649,7 @@ const DAYS = [
     ],
     meals:[
       { tag:'All meals', text:'Casual in-park dining' },
+      { tag:'Snacks', text:'Butterbeer (frozen is the kids\' favourite) in Hogsmeade; Lard Lad\'s giant donut in Springfield, Universal Studios' },
       { tag:'Dinner — pending', text:'Toothsome Chocolate Emporium 18:30 (CityWalk): asked Citi concierge on 8 Dec, awaiting reply. NOT BOOKED.' }
     ]
   },
@@ -668,6 +676,7 @@ const DAYS = [
     ],
     meals:[
       { tag:'All meals', text:'Casual in-park dining' },
+      { tag:'Snacks', text:'Butterbeer in the Wizarding World (Ministry of Magic) area, plus a snack in Super Nintendo World' },
       { tag:'Dinner', text:'Yachtsman Steakhouse 19:30 was requested but unavailable. NOT BOOKED. Beaches & Cream or Beach Club quick service instead.' }
     ]
   },
@@ -728,7 +737,8 @@ const DAYS = [
       { tag:'World Showcase', text:'Graze the food pavilions — France (Les Halles pastries + crêpes), Japan (Katsura Grill teriyaki/soba), Norway (Kringla school bread), Germany (Sommerfest bratwurst). No sit-down needed; this is the best eating in Orlando.' },
       { tag:'Festival', text:'EPCOT Festival of the Holidays will be running: seasonal food booths around World Showcase. Check the festival menu in the app on the morning.' },
       { tag:'Dinner', text:'Early quick service at Magic Kingdom ~17:30, before the party starts (e.g. Pecos Bill or Cosmic Ray\'s)' },
-      { tag:'Evening', text:'MVMCP — complimentary cookies + hot cocoa included at Magic Kingdom' }
+      { tag:'Evening', text:'MVMCP — complimentary cookies + hot cocoa included at Magic Kingdom' },
+      { tag:'Snacks', text:'Dole Whip at Aloha Isle (Adventureland, paid); Mickey pretzel or churro. Party cookies and cocoa are free.' }
     ]
   },
   {
@@ -863,7 +873,7 @@ const DAYS = [
     meals:[
       { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person, not included in room rate' },
       { tag:'Lunch', text:'Quincy Market — clam chowder + lobster roll' },
-      { tag:'Dinner', text:'Regina Pizzeria — North End (on the way back from MIT Museum via North End, historic since 1926)' },
+      { tag:'Dinner', text:'Regina Pizzeria — North End (on the way back from MIT Museum via North End, historic since 1926). 11½ Thacher St; Tue hours 11:00–21:00, 617-227-0765' },
       { tag:'Treat', text:'North End cannoli — Mike\'s or Modern Pastry' }
     ]
   },
@@ -911,7 +921,8 @@ const DAYS = [
     ],
     meals:[
       { tag:'Breakfast', text:'Near Gild Hall (Financial District) — no longer free for adults since the Conrad switch; budget ~$80–120 for the family before the ferry' },
-      { tag:'Lunch', text:'Stage Door Deli, 26 Vesey St — pastrami/Reuben + NY cheesecake (all four WTC stops in the same complex)' }
+      { tag:'Lunch', text:'Stage Door Deli, 26 Vesey St — pastrami/Reuben + NY cheesecake (all four WTC stops in the same complex)' },
+      { tag:'Snacks', text:'Cart hot dog, giant pretzel or roasted nuts at Battery Park after the Statue ferry' }
     ]
   },
   {

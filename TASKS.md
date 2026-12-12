@@ -1,6 +1,11 @@
 # Holiday Planner — Session Handoff
 **Last updated: 12 Dec 2026**
 
+## 12 Dec: 15 Dec replanned + street food
+- 15 Dec: late start → Ess-a-Bagel (770 Third Ave) → St Patrick's / Saks windows → Rockefeller tree → Top of the Rock 11:00 → Carmine's 12:45 → AMNH cut to ~2 h → Bryant Park Winter Village at dusk (stalls open 11:00–20:00 weekdays, so the old 09:30 visit would have missed them) → hotel → Uber to Tavern 18:30.
+- 14 Dec dinner: Joe's Pizza (1435 Broadway, open late); Halal Guys night cart as an option.
+- Street-food snacks added: Liberty Bagels (16 Dec), Taco Heads (17 Dec), Butterbeer and Lard Lad's (19 Dec), Butterbeer (20 Dec), Dole Whip (22 Dec), Regina hours (29 Dec), Battery Park carts (31 Dec). Hours were checked online on 12 Dec, but listings disagree, so check on the day.
+
 ## 12 Dec: weather on each day
 - Weather moved out of the Tools panel and onto every day page, just under the date. It uses Open-Meteo (free, no key): condition icon, high/low in °C and °F, rain chance, snow, wind, feels-like, sunrise/sunset, a "Wear" suggestion, and an hour-by-hour view (07:00–22:00).
 - Travel days show both cities. The current day (or 14 Dec before the trip) also shows "Right now".
