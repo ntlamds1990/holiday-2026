@@ -238,13 +238,39 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); font-family:
 .panel-sec:last-child { border-bottom: none; }
 .panel-sec-title { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .8px; color: var(--t3); margin-bottom: 10px; }
 
-/* Weather */
-#wx-result { font-size: 24px; font-weight: 900; color: var(--t1); }
-#wx-desc   { font-size: 12px; color: var(--t2); margin-top: 2px; }
-#wx-loading { font-size: 12px; color: var(--t3); }
-.wx-fcst-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--t2); margin-top: 5px; }
-.wx-fcst-day { width: 80px; flex-shrink: 0; }
-.wx-fcst-desc { flex: 1; color: var(--t3); font-size: 11px; padding: 0 6px; }
+/* Weather (on each day page) */
+.wx-sec { padding: 10px 16px 12px; border-top: 1px solid var(--border); }
+.wx-loc { padding: 6px 0; }
+.wx-loc + .wx-loc { border-top: 1px dashed var(--border); margin-top: 4px; padding-top: 10px; }
+.wx-loc-name { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; color: var(--t2); margin-bottom: 4px; }
+.wx-main { display: flex; align-items: center; gap: 10px; }
+.wx-icon { font-size: 30px; line-height: 1; width: 36px; text-align: center; flex-shrink: 0; }
+.wx-temps { font-size: 20px; font-weight: 900; color: var(--t1); line-height: 1.1; }
+.wx-temps .lo { color: var(--t2); font-weight: 800; }
+.wx-temps .f { font-size: 11px; font-weight: 700; color: var(--t2); margin-left: 4px; }
+.wx-cond { font-size: 12px; color: var(--t2); margin-top: 1px; }
+.wx-stats { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.wx-stat { font-size: 11px; font-weight: 700; background: rgba(255,255,255,.05); color: var(--t2); border-radius: 6px; padding: 3px 7px; }
+.wx-stat.warn { background: var(--abg); color: var(--amber); }
+.wx-now { font-size: 12px; color: var(--t1); background: #12233f; border-radius: 8px; padding: 6px 9px; margin-bottom: 8px; }
+.wx-now strong { color: #7ab3ff; }
+.wx-wear { font-size: 12px; color: var(--t2); margin-top: 7px; }
+.wx-wear strong { color: var(--t1); }
+.wx-hours { margin-top: 7px; }
+.wx-hours summary { font-size: 11px; font-weight: 700; color: var(--accent); cursor: pointer; list-style: none; }
+.wx-hours summary::-webkit-details-marker { display: none; }
+.wx-hours[open] summary { margin-bottom: 6px; }
+.wx-hgrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; text-align: center; }
+.wx-h { background: rgba(255,255,255,.04); border-radius: 6px; padding: 5px 2px; font-size: 11px; color: var(--t1); }
+.wx-h .t { font-size: 10px; color: var(--t2); }
+.wx-h .i { font-size: 16px; margin: 2px 0; }
+.wx-h .r { font-size: 10px; color: #7ab3ff; }
+.wx-typical { font-size: 12px; color: var(--t2); }
+.wx-typical strong { color: var(--t1); }
+.wx-note { font-size: 10px; color: var(--t3); margin-top: 8px; }
+.wx-note, .wx-loading { color: #4a6888; }
+.wx-loading { font-size: 12px; }
+.nav-wx { margin-left: 3px; }
 
 /* Currency */
 #fx-rate { font-size: 12px; color: var(--t2); margin-bottom: 10px; }
@@ -333,17 +359,6 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); font-family:
   <div class="panel">
     <div class="panel-handle"></div>
     <div class="panel-title">Tools</div>
-
-    <div class="panel-sec">
-      <div class="panel-sec-title">🌤 Weather — <span id="wx-city-label"></span></div>
-      <div id="wx-loading">Fetching…</div>
-      <div id="wx-now" style="display:none">
-        <div id="wx-result"></div>
-        <div id="wx-desc"></div>
-        <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:var(--t3);margin:12px 0 4px">3-Day Forecast</div>
-        <div id="wx-forecast"></div>
-      </div>
-    </div>
 
     <div class="panel-sec">
       <div class="panel-sec-title">💱 Currency</div>
@@ -472,10 +487,22 @@ const IMG = {
   boston:  'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&q=75&auto=format&fit=crop'
 };
 
-const WEATHER_CITY = {
-  nyc: 'New York City', dfw: 'Fort Worth Texas',
-  orlando: 'Orlando Florida', disney: 'Orlando Florida',
-  vermont: 'Jeffersonville Vermont', boston: 'Boston Massachusetts'
+/* Weather: forecast locations and which ones each day uses (in travel order).
+   typ = typical late-December high/low in °C, shown until the day is inside the 16-day forecast. */
+const WX_LOC = {
+  nyc:       { name:'New York',            lat:40.7580, lon:-73.9855,  typ:[6,0],   typIcon:'☁️', typText:'Often grey; rain or snow possible' },
+  fortworth: { name:'Fort Worth',          lat:32.7555, lon:-97.3308,  typ:[14,3],  typIcon:'⛅', typText:'Mostly dry, some sun' },
+  orlando:   { name:'Orlando',             lat:28.4200, lon:-81.5000,  typ:[23,12], typIcon:'🌤️', typText:'Mostly sunny and dry' },
+  vermont:   { name:'Smugglers\' Notch',   lat:44.5880, lon:-72.7900,  typ:[-3,-13], typIcon:'🌨️', typText:'Cold, frequent snow' },
+  boston:    { name:'Boston',              lat:42.3555, lon:-71.0565,  typ:[5,-3],  typIcon:'☁️', typText:'Often grey; rain or snow possible' },
+  singapore: { name:'Singapore',           lat:1.3521,  lon:103.8198,  typ:[30,24], typIcon:'⛈️', typText:'Hot, afternoon showers likely' }
+};
+const DAY_WX = {
+  dec14:['nyc'], dec15:['nyc'], dec16:['nyc','fortworth'], dec17:['fortworth'],
+  dec18:['fortworth','orlando'], dec19:['orlando'], dec20:['orlando'], dec21:['orlando'],
+  dec22:['orlando'], dec23:['orlando'], dec24:['orlando','vermont'], dec25:['vermont'],
+  dec26:['vermont'], dec27:['vermont'], dec28:['vermont','boston'], dec29:['boston'],
+  dec30:['boston','nyc'], dec31:['nyc'], jan01:['singapore']
 };
 
 /* ─────────────────────────────────────────
@@ -1198,10 +1225,185 @@ function renderDay(day) {
         <div class="hero-city">${day.city}</div>
       </div>
     </div>
+    <div class="wx-sec" id="wx-${day.id}">${wxDayHTML(day)}</div>
     ${lodging}${flights}
     <div class="sec"><div class="sec-lbl">Plan</div>${tl}</div>
     ${ridesHTML(day)}${meals}${docs}${prepaid}${expSec}
   </div>`;
+}
+
+/* ─────────────────────────────────────────
+   WEATHER (Open-Meteo: free, no key, 16-day forecast)
+───────────────────────────────────────── */
+const WX_CACHE_KEY = 'wx-cache-v2';
+const WX_MAX_AGE = 30 * 60 * 1000;   // refetch after 30 min
+const WX_DAYS = 16;                  // forecast horizon
+let WX = null;                       // { ts, locs: { key: openMeteoResponse } }
+
+const WMO = {
+  0:['☀️','Clear'], 1:['🌤️','Mostly clear'], 2:['⛅','Partly cloudy'], 3:['☁️','Cloudy'],
+  45:['🌫️','Fog'], 48:['🌫️','Freezing fog'],
+  51:['🌦️','Light drizzle'], 53:['🌦️','Drizzle'], 55:['🌧️','Heavy drizzle'],
+  56:['🌧️','Freezing drizzle'], 57:['🌧️','Freezing drizzle'],
+  61:['🌦️','Light rain'], 63:['🌧️','Rain'], 65:['🌧️','Heavy rain'],
+  66:['🌧️','Freezing rain'], 67:['🌧️','Freezing rain'],
+  71:['🌨️','Light snow'], 73:['🌨️','Snow'], 75:['❄️','Heavy snow'], 77:['🌨️','Snow grains'],
+  80:['🌦️','Showers'], 81:['🌧️','Showers'], 82:['⛈️','Heavy showers'],
+  85:['🌨️','Snow showers'], 86:['❄️','Heavy snow showers'],
+  95:['⛈️','Thunderstorms'], 96:['⛈️','Thunderstorms, hail'], 99:['⛈️','Thunderstorms, hail']
+};
+const WMO_NIGHT = { 0:['🌙','Clear'], 1:['🌙','Mostly clear'], 2:['☁️','Partly cloudy'] };
+const wmo = (c, isDay = 1) => (!isDay && WMO_NIGHT[c]) || WMO[c] || ['🌡️','—'];
+const toF = c => Math.round(c * 9 / 5 + 32);
+const r0 = n => Math.round(n);
+
+function wxDaysAhead(date) {
+  return Math.round((new Date(date) - new Date(TODAY)) / 86400000);
+}
+
+function wxWear(lo, hi, rain, snow) {
+  let w;
+  if(lo <= -5)      w = 'Full snow gear: thermals, ski jackets, hats, gloves, warm boots';
+  else if(lo <= 2)  w = 'Winter coats, hats and gloves; layers for indoors';
+  else if(lo <= 9)  w = 'Warm coat and a layer underneath';
+  else if(lo <= 15) w = 'Jacket or hoodie for the morning and evening';
+  else if(hi >= 24) w = 'T-shirts and shorts; a light layer for the evening; sunscreen';
+  else              w = 'T-shirts with a light layer; sunscreen';
+  if(snow >= 1)      w += '. Snow expected';
+  else if(rain >= 50) w += '. Pack ponchos or an umbrella';
+  return w;
+}
+
+function wxLocHTML(day, key, showNow) {
+  const loc = WX_LOC[key];
+  const data = WX && WX.locs[key];
+  const di = data ? data.daily.time.indexOf(day.date) : -1;
+  const name = `<div class="wx-loc-name">${loc.name}</div>`;
+
+  if(di < 0) {
+    const ahead = wxDaysAhead(day.date);
+    const [hi, lo] = loc.typ;
+    const note = ahead >= WX_DAYS
+      ? `Forecast appears from ${new Date(new Date(day.date) - (WX_DAYS-1)*86400000).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}`
+      : '';
+    return `<div class="wx-loc">${name}
+      <div class="wx-main">
+        <div class="wx-icon">${loc.typIcon}</div>
+        <div class="wx-typical">Typical for late December: <strong>${hi}° / ${lo}°C</strong> (${toF(hi)}° / ${toF(lo)}°F)<br>${loc.typText}</div>
+      </div>
+      <div class="wx-wear"><strong>Wear:</strong> ${wxWear(lo, hi, 0, 0)}</div>
+      ${note ? `<div class="wx-note">${note}</div>` : ''}
+    </div>`;
+  }
+
+  const d = data.daily;
+  const hi = d.temperature_2m_max[di], lo = d.temperature_2m_min[di];
+  const feels = d.apparent_temperature_min[di];
+  const rain = d.precipitation_probability_max[di] ?? 0;
+  const snow = d.snowfall_sum[di] ?? 0;
+  const wind = d.wind_speed_10m_max[di] ?? 0;
+  const [icon, cond] = wmo(d.weather_code[di]);
+
+  let now = '';
+  if(showNow && data.current) {
+    const c = data.current, [ci, cc] = wmo(c.weather_code, c.is_day ?? 1);
+    now = `<div class="wx-now">Right now: <strong>${ci} ${r0(c.temperature_2m)}°C</strong> (${toF(c.temperature_2m)}°F) · ${cc} · feels like ${r0(c.apparent_temperature)}°C</div>`;
+  }
+
+  const stats = [
+    `<span class="wx-stat${rain>=50?' warn':''}">💧 ${rain}% rain</span>`,
+    snow >= 0.5 ? `<span class="wx-stat warn">❄️ ${snow.toFixed(1)} cm snow</span>` : '',
+    `<span class="wx-stat${wind>=35?' warn':''}">💨 ${r0(wind)} km/h</span>`,
+    feels < lo - 2 ? `<span class="wx-stat">🥶 feels ${r0(feels)}°C</span>` : '',
+    `<span class="wx-stat">🌅 ${d.sunrise[di].slice(11)} – ${d.sunset[di].slice(11)}</span>`
+  ].join('');
+
+  // Hour by hour, 07:00–22:00 every 3 hours
+  const hrs = [7,10,13,16,19,22].map(h => {
+    const hi_ = data.hourly.time.indexOf(`${day.date}T${String(h).padStart(2,'0')}:00`);
+    if(hi_ < 0) return '';
+    const H = data.hourly;
+    return `<div class="wx-h"><div class="t">${h}:00</div><div class="i">${wmo(H.weather_code[hi_], H.is_day ? H.is_day[hi_] : 1)[0]}</div>
+      <div>${r0(H.temperature_2m[hi_])}°</div><div class="r">${H.precipitation_probability[hi_] ?? 0}%</div></div>`;
+  }).join('');
+
+  return `<div class="wx-loc">${name}${now}
+    <div class="wx-main">
+      <div class="wx-icon">${icon}</div>
+      <div>
+        <div class="wx-temps">${r0(hi)}° <span class="lo">/ ${r0(lo)}°C</span><span class="f">${toF(hi)}° / ${toF(lo)}°F</span></div>
+        <div class="wx-cond">${cond}</div>
+      </div>
+    </div>
+    <div class="wx-stats">${stats}</div>
+    <div class="wx-wear"><strong>Wear:</strong> ${wxWear(lo, hi, rain, snow)}</div>
+    ${hrs ? `<details class="wx-hours"><summary>Hour by hour ▾</summary><div class="wx-hgrid">${hrs}</div></details>` : ''}
+  </div>`;
+}
+
+function wxDayHTML(day) {
+  const keys = DAY_WX[day.id] || [];
+  if(!keys.length) return '';
+  const showNow = day.date === TODAY || (TODAY < DAYS[0].date && day === DAYS[0]);
+  let foot = '';
+  if(WX && WX.failed) {
+    foot = `<div class="wx-note">Forecast unavailable right now (no connection?). Showing typical weather.</div>`;
+  } else if(WX) {
+    const mins = Math.round((Date.now() - WX.ts) / 60000);
+    const age = mins < 1 ? 'just now' : mins < 60 ? `${mins} min ago` : `${Math.round(mins/60)} h ago`;
+    foot = `<div class="wx-note">Forecast updated ${age}${WX.stale ? ' · offline, showing the last saved forecast' : ''}</div>`;
+  } else {
+    foot = `<div class="wx-loading">Loading forecast…</div>`;
+  }
+  return `<div class="sec-lbl">Weather</div>${keys.map(k => wxLocHTML(day, k, showNow)).join('')}${foot}`;
+}
+
+function wxRender() {
+  DAYS.forEach((d, i) => {
+    const el = document.getElementById(`wx-${d.id}`);
+    if(el) {
+      const open = [...el.querySelectorAll('details')].map(x => x.open);
+      el.innerHTML = wxDayHTML(d);
+      el.querySelectorAll('details').forEach((x, j) => { if(open[j]) x.open = true; });
+    }
+    // Icon on the day pill: the last location of the day (where you end up)
+    const pill = document.getElementById(`nwx-${i}`);
+    const keys = DAY_WX[d.id] || [];
+    const data = WX && WX.locs[keys[keys.length-1]];
+    const di = data ? data.daily.time.indexOf(d.date) : -1;
+    if(pill) pill.textContent = di >= 0 ? wmo(data.daily.weather_code[di])[0] : '';
+  });
+  setContainerHeight();
+}
+
+async function loadWeather(force) {
+  try { WX = JSON.parse(localStorage.getItem(WX_CACHE_KEY)); } catch { WX = null; }
+  if(WX) wxRender();
+  if(!force && WX && Date.now() - WX.ts < WX_MAX_AGE) return;
+
+  const keys = Object.keys(WX_LOC);
+  const q = new URLSearchParams({
+    latitude: keys.map(k => WX_LOC[k].lat).join(','),
+    longitude: keys.map(k => WX_LOC[k].lon).join(','),
+    current: 'temperature_2m,apparent_temperature,weather_code,is_day',
+    hourly: 'temperature_2m,precipitation_probability,weather_code,is_day',
+    daily: 'weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_min,precipitation_probability_max,snowfall_sum,wind_speed_10m_max,sunrise,sunset',
+    timezone: 'auto', forecast_days: WX_DAYS
+  });
+  try {
+    const r = await fetch(`https://api.open-meteo.com/v1/forecast?${q}`);
+    if(!r.ok) throw new Error(r.status);
+    let res = await r.json();
+    if(!Array.isArray(res)) res = [res];
+    const locs = {};
+    keys.forEach((k, i) => { locs[k] = res[i]; });
+    WX = { ts: Date.now(), locs };
+    localStorage.setItem(WX_CACHE_KEY, JSON.stringify(WX));
+  } catch {
+    if(WX) WX.stale = true;
+    else WX = { ts: Date.now(), locs: {}, failed: true };
+  }
+  wxRender();
 }
 
 /* ─────────────────────────────────────────
@@ -1223,7 +1425,7 @@ function buildNav() {
     let cls = 'nav-pill';
     if(d.date === TODAY) cls += ' today';
     else if(d.date < TODAY) cls += ' past';
-    out += `<button class="${cls}" id="pill-${i}" onclick="goTo(${i})">${d.label}</button>`;
+    out += `<button class="${cls}" id="pill-${i}" onclick="goTo(${i})">${d.label}<span class="nav-wx" id="nwx-${i}"></span></button>`;
     return out;
   }).join('');
 }
@@ -1290,33 +1492,6 @@ let fxUpdated = 0;
 async function openTools() {
   document.querySelector('#tools-ov .panel').style.transform = '';
   document.getElementById('tools-ov').classList.add('open');
-  const day = DAYS[currentPage];
-  const city = WEATHER_CITY[day.theme] || 'New York City';
-  document.getElementById('wx-city-label').textContent = city;
-
-  // Weather
-  document.getElementById('wx-loading').style.display = 'block';
-  document.getElementById('wx-now').style.display = 'none';
-  try {
-    const r = await fetch(`https://wttr.in/${encodeURIComponent(city)}?format=j1`);
-    const data = await r.json();
-    const c = data.current_condition[0];
-    document.getElementById('wx-result').textContent = `${c.temp_C}°C`;
-    document.getElementById('wx-desc').textContent = c.weatherDesc[0].value;
-    const days = ['Today','Tomorrow','Day 3'];
-    document.getElementById('wx-forecast').innerHTML = data.weather.slice(0,3).map((w,i) =>
-      `<div class="wx-fcst-row">
-        <span class="wx-fcst-day">${days[i]}</span>
-        <span class="wx-fcst-desc">${w.hourly[4]?.weatherDesc?.[0]?.value||''}</span>
-        <span>↑${w.maxtempC}° ↓${w.mintempC}°</span>
-      </div>`
-    ).join('');
-    document.getElementById('wx-loading').style.display = 'none';
-    document.getElementById('wx-now').style.display = 'block';
-  } catch {
-    document.getElementById('wx-loading').textContent = 'Weather unavailable — check connection';
-  }
-
   // FX rate — refresh every 5 min
   if(!fxRate || Date.now() - fxUpdated > 300000) {
     document.getElementById('fx-rate').textContent = 'Fetching rate…';
@@ -1544,6 +1719,10 @@ function init() {
   setContainerHeight();
   window.addEventListener('resize', setContainerHeight);
   addSwipeToDismiss('tools-ov', closeTools);
+  loadWeather();
+  // Keep the forecast fresh while the page stays open
+  setInterval(() => loadWeather(), WX_MAX_AGE);
+  document.addEventListener('visibilitychange', () => { if(!document.hidden) loadWeather(); });
   addSwipeToDismiss('spend-ov', closeSpend);
 
   const container = document.getElementById('pages');

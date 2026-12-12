@@ -1,5 +1,11 @@
 # Holiday Planner — Session Handoff
-**Last updated: 9 Dec 2026**
+**Last updated: 12 Dec 2026**
+
+## 12 Dec: weather on each day
+- Weather moved out of the Tools panel and onto every day page, just under the date. It uses Open-Meteo (free, no key): condition icon, high/low in °C and °F, rain chance, snow, wind, feels-like, sunrise/sunset, a "Wear" suggestion, and an hour-by-hour view (07:00–22:00).
+- Travel days show both cities. The current day (or 14 Dec before the trip) also shows "Right now".
+- Days more than 16 days ahead show typical late-December weather until the forecast reaches them. Forecasts are saved in the browser, so the last one still shows offline.
+- Locations and typical values: `WX_LOC` / `DAY_WX` in index.html.
 
 ## 9 Dec link audit
 - Every booked item now has a link on every day it's used. Hotel bookings appear on each night of the stay; the Universal and Disney tickets repeat on their second park days (20 + 22 Dec); Lightning Lane points to My Disney Experience.
