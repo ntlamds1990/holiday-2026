@@ -166,6 +166,21 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); font-family:
 .tl-map { display: inline-block; font-size: 10px; color: var(--accent); text-decoration: none; font-weight: 700; margin-top: 3px; }
 .tl-note { font-size: 11px; color: var(--t3); margin-top: 3px; line-height: 1.4; }
 .tl-warn { font-size: 11px; color: var(--amber); margin-top: 3px; }
+.tl-item.done .tl-body, .tl-item.done .tl-time, .tl-item.done .tl-icon { opacity: .4; }
+.tl-item.done .tl-text { text-decoration: line-through; text-decoration-color: rgba(255,255,255,.35); }
+.tl-chk { flex-shrink: 0; width: 26px; height: 26px; margin: -3px -4px 0 4px; border: none; background: none; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.tl-chk span, .tg-chk span { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid #3d5273; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 900; color: transparent; transition: background .15s, border-color .15s; }
+.tl-item.done .tl-chk span, .tg-row.done .tg-chk span { background: var(--green); border-color: var(--green); color: #06210f; }
+.tg-list { margin-top: 6px; }
+.tg-row { display: flex; gap: 8px; align-items: flex-start; padding: 5px 0; cursor: pointer; }
+.tg-row + .tg-row { border-top: 1px dashed var(--border); }
+.tg-chk { flex-shrink: 0; padding-top: 1px; }
+.tg-txt { font-size: 12.5px; line-height: 1.45; color: #b8c5d8; }
+.tg-txt strong { color: var(--t1); }
+.tg-row.done .tg-txt { opacity: .4; text-decoration: line-through; }
+.plan-hdr { display: flex; justify-content: space-between; align-items: baseline; }
+.plan-prog { font-size: 10px; font-weight: 700; color: #4a6888; }
+.plan-prog button { background: none; border: none; color: var(--accent); font: inherit; font-size: 10px; cursor: pointer; padding: 0 0 0 6px; }
 
 /* ── MEALS ── */
 .meal-row { font-size: 13px; color: var(--t2); margin-bottom: 5px; line-height: 1.4; }
@@ -691,7 +706,7 @@ const DAYS = [
     ],
     timeline:[
       { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience.</strong> Lightning Lanes booked on 13 Dec: Smugglers Run 10:05, Star Tours 10:45, Tower of Terror 17:15, Rise 18:15. Tap Modify Time to look for earlier Tower or Rise slots.', map:null, warn:'Park hours 09:00–19:00. Once you tap in for your first Multi Pass ride, book the next one straight away, and keep doing this all day.' },
-      { time:'Targets', icon:'🎯', text:'<strong>Today\'s targets</strong><br>1. <strong>Rise earlier.</strong> Keep tapping Modify Time; anything 09:00–12:00 frees up the evening and takes the pressure off the 19:00 close.<br>2. <strong>Extra Multi Pass rides</strong>, booked one at a time after each tap-in, in this order: Runaway Railway → Rock \'n\' Roller Coaster → Toy Story Mania → Slinky Dog Dash (if missed at Early Entry). Afternoon and evening return times are fine.<br>3. <strong>Standby first thing:</strong> Slinky Dog Dash at Early Entry.<br>4. <strong>Check show times in the app in the morning:</strong> Frozen Sing-Along, Mickey Mouse Clubhouse Live, and whether an 18:00 Sunset Seasons Greetings show is listed for day guests.<br>5. <strong>Must-do:</strong> tap in for Rise before 19:00.', map:null, warn:null },
+      { time:'Targets', icon:'🎯', text:'<strong>Today\'s targets</strong>', list:['<strong>Rise earlier.</strong> Keep tapping Modify Time; anything 09:00–12:00 frees up the evening and takes the pressure off the 19:00 close.','<strong>Extra Multi Pass rides</strong>, booked one at a time after each tap-in, in this order: Runaway Railway → Rock \'n\' Roller Coaster → Toy Story Mania → Slinky Dog Dash (if missed at Early Entry). Afternoon and evening return times are fine.','<strong>Standby first thing:</strong> Slinky Dog Dash at Early Entry.','<strong>Check show times in the app in the morning:</strong> Frozen Sing-Along, Mickey Mouse Clubhouse Live, and whether an 18:00 Sunset Seasons Greetings show is listed for day guests.','<strong>Must-do:</strong> tap in for Rise before 19:00.'], map:null, warn:null },
       { time:'~07:45', icon:'🚶', text:'<strong>Walk (~15–20 min) or take the Friendship Boat to Hollywood Studios</strong> for Early Entry (30 min before opening)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=Disney%27s+Hollywood+Studios,Orlando,FL&travelmode=walking', warn:null },
       { time:'Early Entry', icon:'🐶', text:'<strong>Slinky Dog Dash standby</strong> (longest queue all day, so ride it first) → Toy Story Mania! (Elarie can ride)', map:null, warn:null },
       { time:'~09:00', icon:'🚂', text:'<strong>Standby while the queues are short:</strong> Mickey & Minnie\'s Runaway Railway (Elarie can ride) or Rock \'n\' Roller Coaster (48″, both kids OK)', map:null, warn:null },
@@ -721,7 +736,7 @@ const DAYS = [
     ],
     timeline:[
       { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience.</strong> Lightning Lanes booked on 13 Dec: Spaceship Earth 10:05, Guardians 13:35, Seas with Nemo 14:35, Test Track 15:50. Keep tapping Modify Time for earlier Test Track and Guardians slots, so you can leave for Magic Kingdom sooner.', map:null, warn:'EPCOT hours 09:00–21:00. Multi Pass: once you tap in for a ride, book the next one straight away.' },
-      { time:'Targets', icon:'🎯', text:'<strong>Today\'s targets</strong><br>1. <strong>Guardians earlier.</strong> Keep tapping Modify Time; 09:30–11:30 is ideal and gives you back a full afternoon rest.<br>2. <strong>Test Track earlier.</strong> Anything before ~13:00 lets you leave for Magic Kingdom sooner.<br>3. <strong>Extra Multi Pass rides</strong>, booked one at a time after each tap-in: Soarin\' first (if offered), then Mission: SPACE Green (40″) or Living with the Land. Only take times before you leave for the rest (~12:00) or before ~16:30.<br>4. <strong>Standby first thing:</strong> Remy\'s → Frozen Ever After at Early Entry.<br>5. <strong>Must-do:</strong> leave EPCOT by ~16:30 for the Christmas Party.', map:null, warn:null },
+      { time:'Targets', icon:'🎯', text:'<strong>Today\'s targets</strong>', list:['<strong>Guardians earlier.</strong> Keep tapping Modify Time; 09:30–11:30 is ideal and gives you back a full afternoon rest.','<strong>Test Track earlier.</strong> Anything before ~13:00 lets you leave for Magic Kingdom sooner.','<strong>Extra Multi Pass rides</strong>, booked one at a time after each tap-in: Soarin\' first (if offered), then Mission: SPACE Green (40″) or Living with the Land. Only take times before you leave for the rest (~12:00) or before ~16:30.','<strong>Standby first thing:</strong> Remy\'s → Frozen Ever After at Early Entry.','<strong>Must-do:</strong> leave EPCOT by ~16:30 for the Christmas Party.'], map:null, warn:null },
       { time:'~08:00', icon:'🚶', text:'<strong>Walk to EPCOT\'s back entrance (International Gateway)</strong> — ~5–10 min from Beach Club, comes out between France and the UK. Early Entry starts 30 min before park opening.', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=EPCOT+International+Gateway,Orlando,FL&travelmode=walking', warn:null },
       { time:'~08:30', icon:'🎢', text:'<strong>Early Entry: Remy\'s → Frozen Ever After</strong> — Remy\'s is right by the gate, and Frozen is in Norway. Ride both standby before the queues build. No height limit, so Elarie rides too.', map:null, warn:null },
       { time:'10:05', icon:'🌐', text:'<strong>Spaceship Earth</strong>, Multi Pass, return 10:05–11:05', map:null, warn:'No height limit, so Elarie rides too. As soon as you tap in, book the next Multi Pass ride: Soarin\' if offered, otherwise Mission: SPACE Green or Living with the Land.' },
@@ -1174,13 +1189,27 @@ function renderDay(day) {
   const tl = day.timeline.map(t => {
     const mapLink = t.map ? `<a class="tl-map" href="${t.map}" target="_blank">📍 Maps</a>` : '';
     const warn = t.warn ? `<div class="tl-warn">⚠️ ${t.warn}</div>` : '';
-    return `<div class="tl-item">
+    if(t.list) {
+      const rows = t.list.map(x => {
+        const k = chkKey(day.id, x);
+        return `<div class="tg-row${CHECKS[k]?' done':''}" data-k="${k}" onclick="toggleChk(this)">
+          <div class="tg-chk"><span>✓</span></div><div class="tg-txt">${x}</div></div>`;
+      }).join('');
+      return `<div class="tl-item">
+        <div class="tl-time">${t.time}</div>
+        <div class="tl-icon">${t.icon}</div>
+        <div class="tl-body"><div class="tl-text">${t.text}</div><div class="tg-list">${rows}</div>${warn}</div>
+      </div>`;
+    }
+    const k = chkKey(day.id, t.time + t.text);
+    return `<div class="tl-item${CHECKS[k]?' done':''}" data-k="${k}">
       <div class="tl-time">${t.time}</div>
       <div class="tl-icon">${t.icon}</div>
       <div class="tl-body">
         <div class="tl-text">${t.text}</div>
         ${mapLink}${warn}
       </div>
+      <button class="tl-chk" onclick="toggleChk(this.parentNode)" aria-label="Mark done"><span>✓</span></button>
     </div>`;
   }).join('');
 
@@ -1248,7 +1277,7 @@ function renderDay(day) {
     </div>
     <div class="wx-sec" id="wx-${day.id}">${wxDayHTML(day)}</div>
     ${lodging}${flights}
-    <div class="sec"><div class="sec-lbl">Plan</div>${tl}</div>
+    <div class="sec" id="plan-${day.id}"><div class="plan-hdr"><div class="sec-lbl">Plan</div><div class="plan-prog" id="prog-${day.id}">${progHTML(day.id)}</div></div>${tl}</div>
     ${ridesHTML(day)}${meals}${docs}${prepaid}${expSec}
   </div>`;
 }
@@ -1425,6 +1454,53 @@ async function loadWeather(force) {
     else WX = { ts: Date.now(), locs: {}, failed: true };
   }
   wxRender();
+}
+
+/* ─────────────────────────────────────────
+   CHECKLIST (ticks saved on this device)
+───────────────────────────────────────── */
+const CHK_KEY = 'checks-v1';
+let CHECKS = {};
+try { CHECKS = JSON.parse(localStorage.getItem(CHK_KEY)) || {}; } catch { CHECKS = {}; }
+
+function chkKey(dayId, text) {
+  const t = String(text).replace(/<[^>]*>/g, '');
+  let h = 0;
+  for(let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+  return dayId + ':' + (h >>> 0).toString(36);
+}
+
+function progHTML(dayId) {
+  const page = document.getElementById('plan-' + dayId);
+  let total, done;
+  if(page) {
+    const items = page.querySelectorAll('[data-k]');
+    total = items.length;
+    done = [...items].filter(e => CHECKS[e.dataset.k]).length;
+  } else {
+    const day = DAYS.find(d => d.id === dayId);
+    total = day.timeline.reduce((n, t) => n + (t.list ? t.list.length : 1), 0);
+    done = Object.keys(CHECKS).filter(k => k.startsWith(dayId + ':')).length;
+  }
+  if(!total) return '';
+  return `${done} of ${total} done${done ? `<button onclick="resetChk('${dayId}')">Reset</button>` : ''}`;
+}
+
+function toggleChk(el) {
+  const k = el.dataset.k;
+  if(CHECKS[k]) delete CHECKS[k]; else CHECKS[k] = 1;
+  el.classList.toggle('done', !!CHECKS[k]);
+  localStorage.setItem(CHK_KEY, JSON.stringify(CHECKS));
+  const dayId = k.split(':')[0];
+  document.getElementById('prog-' + dayId).innerHTML = progHTML(dayId);
+}
+
+function resetChk(dayId) {
+  if(!confirm('Clear all ticks for this day?')) return;
+  Object.keys(CHECKS).forEach(k => { if(k.startsWith(dayId + ':')) delete CHECKS[k]; });
+  localStorage.setItem(CHK_KEY, JSON.stringify(CHECKS));
+  document.querySelectorAll(`#plan-${dayId} [data-k]`).forEach(e => e.classList.remove('done'));
+  document.getElementById('prog-' + dayId).innerHTML = progHTML(dayId);
 }
 
 /* ─────────────────────────────────────────
@@ -1737,6 +1813,7 @@ function addSwipeToDismiss(ovId, closeFn) {
 function init() {
   buildNav();
   buildPages();
+  DAYS.forEach(d => { const el = document.getElementById('prog-' + d.id); if(el) el.innerHTML = progHTML(d.id); });
   setContainerHeight();
   window.addEventListener('resize', setContainerHeight);
   addSwipeToDismiss('tools-ov', closeTools);

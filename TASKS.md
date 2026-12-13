@@ -1,6 +1,10 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 13 Dec: tick-off checklist
+- Every plan item on every day has a tick circle, and "Today's targets" are individual tick boxes. Ticks are saved on the phone (localStorage, key `checks-v1`) and are not shared between phones. The Plan header shows "x of y done" and a Reset link.
+- Ticks are tied to each item's text, so editing an item's wording clears its tick.
+
 ## 13 Dec: Lightning Lanes booked
 - Beach Club stay now shows in My Disney Experience (linked). Online check-in is open in the app.
 - 21 Dec Hollywood Studios (park 09:00–19:00): Smugglers Run 10:05, Star Tours 10:45, Tower of Terror 17:15, Rise Single Pass 18:15 (no other times were available).
