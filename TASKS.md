@@ -4,6 +4,7 @@
 ## 13 Dec: Lightning Lanes booked
 - Beach Club stay now shows in My Disney Experience (linked). Online check-in is open in the app.
 - 21 Dec Hollywood Studios (park 09:00–19:00): Smugglers Run 10:05, Star Tours 10:45, Tower of Terror 17:15, Rise Single Pass 18:15 (no other times were available).
+- 21 Dec is a Jollywood Nights party night (separate ticket; day guests out at 19:00). Fantasmic! dropped: the 2025 Jollywood-night pattern was a single 18:30 show, which clashes with Rise. 18:00 Sunset Seasons Greetings projection kept as optional, only if the app lists it for day guests.
 - 22 Dec EPCOT: Spaceship Earth 10:05, Guardians Single Pass 13:35, Seas with Nemo 14:35, Test Track 15:50. Multi Pass $112 for 4. The rest is moved earlier (~12:00–13:10), and you go to Magic Kingdom ~16:30 by Uber or monorail.
 - Both day pages are rewritten around these times. On the day, keep tapping Modify Time for earlier slots.
 
