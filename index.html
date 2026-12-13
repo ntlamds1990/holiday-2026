@@ -521,7 +521,7 @@ const DAYS = [
       { label:'SQ award itinerary — Cheryl + Elarie (Business waitlist decides 1 Dec)', doc:'https://drive.google.com/file/d/1i2-e-YAMGgNPv-8UA56hDwROul5SjOnb/view' }
     ],
     timeline:[
-      { time:'Pre-trip ✅', icon:'📱', text:'<strong>Disney Lightning Lanes should already be booked</strong> — window opened <strong>Sun 13 Dec, 20:00 SGT</strong> (07:00 ET), the night before the flight', map:null, warn:'Disney hotel guests can book 7 days before check-in (Beach Club, 20 Dec) for the whole stay, so both park days were booked in one sitting. HS 21 Dec: Rise of the Resistance Single Pass + Multi Pass. EPCOT 22 Dec: Guardians Single Pass + Multi Pass (Test Track as the top pick). Buy for 4 only (Nicholas, Cheryl, Evan, Elena). Elarie rides free and uses Rider Switch. If anything was missed, fix it in the app before boarding. SQ24 leaves 12:10 SGT on 14 Dec.' },
+      { time:'Pre-trip ✅', icon:'📱', text:'<strong>Disney Lightning Lanes BOOKED</strong> (13 Dec, 20:00 SGT) for Nicholas, Cheryl, Evan and Elena. <strong>21 Dec Hollywood Studios:</strong> Smugglers Run 10:05, Star Tours 10:45, Tower of Terror 17:15, Rise of the Resistance (Single Pass) 18:15. <strong>22 Dec EPCOT:</strong> Spaceship Earth 10:05, Guardians (Single Pass) 13:35, Seas with Nemo 14:35, Test Track 15:50.', map:null, warn:'Beach Club stay is now linked in My Disney Experience. Online check-in is open ("Check In Now!" in the app). Elarie needs no pass: she rides free and uses Rider Switch.' },
       { time:'17:25', icon:'✈️', text:'Arrive JFK — immigration, baggage, customs (~1.5–2 hrs)', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~19:15', icon:'🚗', text:'UberXL → Residence Inn Times Square', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+International+Airport&destination=Residence+Inn+Times+Square,New+York&travelmode=driving', warn:null },
       { time:'~20:15', icon:'🏨', text:'Check in. Recovery evening.', map:null, warn:null },
@@ -683,47 +683,54 @@ const DAYS = [
   {
     id:'dec21', date:'2026-12-21', label:'21 Dec', day:'Monday',
     city:'Orlando — Hollywood Studios', theme:'disney',
-    summary:'Hollywood Studios · Rise of the Resistance at 07:00',
+    summary:'Hollywood Studios · Smugglers 10:05 · Star Tours 10:45 · Tower 17:15 · Rise 18:15',
     lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view' },
     flights:[], docs:[
       { label:'Disney 2-Day Base Ticket', doc:'https://drive.google.com/file/d/1dfGBi6gohMlrTJ0GiMtAMUOrrWfSQyRm/view' },
-      { label:'Lightning Lane — Hollywood Studios (in My Disney Experience app; book 13 Dec 20:00 SGT)', doc:'https://disneyworld.disney.go.com/plans/' }
+      { label:'Lightning Lane — Hollywood Studios: BOOKED · Smugglers Run 10:05–11:05 · Star Tours 10:45–11:45 · Tower of Terror 17:15–18:15 · Rise of the Resistance (Single Pass) 18:15–19:00', doc:'https://disneyworld.disney.go.com/plans/' }
     ],
     timeline:[
-      { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — Rise Single Pass and Multi Pass times were booked on 13 Dec. Swap to an earlier slot if one has opened up.', map:null, warn:'Once you tap in for your first Multi Pass ride, book the next one straight away. Keep doing this all day.' },
+      { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience.</strong> Lightning Lanes booked on 13 Dec: Smugglers Run 10:05, Star Tours 10:45, Tower of Terror 17:15, Rise 18:15. Tap Modify Time to look for earlier Tower or Rise slots.', map:null, warn:'Park hours 09:00–19:00. Once you tap in for your first Multi Pass ride, book the next one straight away, and keep doing this all day.' },
       { time:'~07:45', icon:'🚶', text:'<strong>Walk (~15–20 min) or take the Friendship Boat to Hollywood Studios</strong> for Early Entry (30 min before opening)', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=Disney%27s+Hollywood+Studios,Orlando,FL&travelmode=walking', warn:null },
       { time:'Early Entry', icon:'🐶', text:'<strong>Slinky Dog Dash standby</strong> (longest queue all day, so ride it first) → Toy Story Mania! (Elarie can ride)', map:null, warn:null },
-      { time:'~09:30', icon:'🚀', text:'<strong>Rise of the Resistance</strong> at your Single Pass time. Multi Pass: <strong>Tower of Terror</strong> (top pick) + Smugglers Run + Runaway Railway', map:null, warn:'Rebook a Multi Pass ride each time you tap in. Rock \'n\' Roller Coaster (now Muppets-themed, 48″) is fine for both kids as a later pick. Rider Switch for Elarie on Rise, Tower, Smugglers Run and Rock \'n\' Roller.' },
-      { time:'~12:30', icon:'🍔', text:'Lunch in the park', map:null, warn:null },
-      { time:'~13:00', icon:'🏨', text:'<strong>Walk back to Beach Club: rest</strong> until ~15:30', map:null, warn:null },
-      { time:'~16:00', icon:'❄️', text:'Back to the park: Frozen Sing-Along, Disney Jr. show (Elarie), Galaxy\'s Edge at dusk, and any Multi Pass rides still left', map:null, warn:null },
-      { time:'After dark', icon:'🎄', text:'<strong>Holiday projections on Sunset Boulevard</strong> + Fantasmic! if it\'s running. Check the app for times.', map:null, warn:null }
+      { time:'~09:00', icon:'🚂', text:'<strong>Standby while the queues are short:</strong> Mickey & Minnie\'s Runaway Railway (Elarie can ride) or Rock \'n\' Roller Coaster (48″, both kids OK)', map:null, warn:null },
+      { time:'10:05', icon:'🦅', text:'<strong>Millennium Falcon: Smugglers Run</strong>, Multi Pass, return 10:05–11:05 (Galaxy\'s Edge)', map:null, warn:'Rider Switch for Elarie (38″ ride). After tapping in, book the next Multi Pass ride straight away (e.g. Runaway Railway or Toy Story Mania).' },
+      { time:'~10:50', icon:'🚀', text:'<strong>Star Tours</strong>, Multi Pass, return 10:45–11:45 (Echo Lake, ~10 min walk from Galaxy\'s Edge)', map:null, warn:'Rider Switch for Elarie (40″ ride). The two windows overlap, so ride Smugglers first, then walk over.' },
+      { time:'~12:00', icon:'🍔', text:'Lunch in the park', map:null, warn:null },
+      { time:'~12:45', icon:'🏨', text:'<strong>Walk back to Beach Club: rest</strong> until ~15:30', map:null, warn:null },
+      { time:'~16:00', icon:'❄️', text:'Back to the park: Frozen Sing-Along, Disney Jr. Mickey Mouse Clubhouse Live (Elarie), Galaxy\'s Edge at dusk (sunset ~17:35), plus any extra Multi Pass rides you picked up', map:null, warn:null },
+      { time:'17:15', icon:'🛗', text:'<strong>Tower of Terror</strong>, Multi Pass, return 17:15–18:15 (Sunset Blvd)', map:null, warn:'Rider Switch for Elarie (40″ ride). The Sunset Blvd holiday projections may start after dark, so look out for them as you go.' },
+      { time:'18:15', icon:'⭐', text:'<strong>Rise of the Resistance</strong>, Single Pass, return 18:15–19:00. Last ride of the day.', map:null, warn:'The park closes at 19:00, so walk straight from Tower (~10–15 min) and tap in before 19:00. Rider Switch for Elarie (40″ ride). With a 19:00 close, Fantasmic! is unlikely to run tonight.' }
     ],
     meals:[
       { tag:'Lunch', text:'In-park quick service' },
-      { tag:'Dinner', text:'In the park after the evening shows, or back at the Beach Club. Beaches & Cream 18:30 was requested but unavailable: NOT BOOKED.' }
+      { tag:'Dinner', text:'After Rise (~19:30): back at the Beach Club, quick service or room. Beaches & Cream 18:30 was requested but unavailable: NOT BOOKED.' }
     ]
   },
   {
     id:'dec22', date:'2026-12-22', label:'22 Dec', day:'Tuesday',
     city:'Orlando — EPCOT + MVMCP', theme:'disney',
-    summary:'EPCOT morning · rest at hotel · Christmas Party at MK',
+    summary:'EPCOT · Spaceship Earth 10:05 · Guardians 13:35 · Test Track 15:50 · Christmas Party at MK',
     lodging:{ name:"Disney's Beach Club Resort", status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1UNDuQJKweeVbO31gWX-fd04lNWxVJtbo/view' },
     flights:[], docs:[
       { label:'Disney 2-Day Base Ticket (day 2: EPCOT)', doc:'https://drive.google.com/file/d/1dfGBi6gohMlrTJ0GiMtAMUOrrWfSQyRm/view' },
       { label:'Mickey\'s Very Merry Christmas Party', doc:'https://drive.google.com/file/d/1e0O5s1lB1sMtCVkk6ZYkQe7upVqXqRI1/view' },
-      { label:'Lightning Lane — EPCOT (in My Disney Experience app; book 13 Dec 20:00 SGT)', doc:'https://disneyworld.disney.go.com/plans/' }
+      { label:'Lightning Lane — EPCOT: BOOKED · Spaceship Earth 10:05–11:05 · Guardians (Single Pass) 13:35–14:35 · Seas with Nemo 14:35–15:35 · Test Track 15:50–16:50', doc:'https://disneyworld.disney.go.com/plans/' }
     ],
     timeline:[
-      { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience</strong> — the Guardians Single Pass and Multi Pass times were booked on 13 Dec. Swap to a better slot if one has opened up, and confirm the Early Entry time.', map:null, warn:'Multi Pass: once you tap in for a ride, book the next one straight away. Keep doing this all day.' },
+      { time:'07:00', icon:'📱', text:'<strong>Check My Disney Experience.</strong> Lightning Lanes booked on 13 Dec: Spaceship Earth 10:05, Guardians 13:35, Seas with Nemo 14:35, Test Track 15:50. Keep tapping Modify Time for earlier Test Track and Guardians slots, so you can leave for Magic Kingdom sooner.', map:null, warn:'EPCOT hours 09:00–21:00. Multi Pass: once you tap in for a ride, book the next one straight away.' },
       { time:'~08:00', icon:'🚶', text:'<strong>Walk to EPCOT\'s back entrance (International Gateway)</strong> — ~5–10 min from Beach Club, comes out between France and the UK. Early Entry starts 30 min before park opening.', map:'https://www.google.com/maps/dir/?api=1&origin=Disney+Beach+Club+Resort,1800+Epcot+Resorts+Blvd,Orlando,FL&destination=EPCOT+International+Gateway,Orlando,FL&travelmode=walking', warn:null },
       { time:'~08:30', icon:'🎢', text:'<strong>Early Entry: Remy\'s → Frozen Ever After</strong> — Remy\'s is right by the gate, and Frozen is in Norway. Ride both standby before the queues build. No height limit, so Elarie rides too.', map:null, warn:null },
-      { time:'~09:30', icon:'🚀', text:'<strong>Guardians: Cosmic Rewind (Single Pass) → Test Track (Multi Pass top pick) → Soarin\' + Spaceship Earth (Multi Pass second picks)</strong> — rebook a ride each time you tap in', map:null, warn:'Rider Switch for Elarie on Guardians, Test Track and Soarin\'. Spaceship Earth has no height limit, so Elarie rides. Swap Spaceship Earth for Mission: SPACE if the kids want a stronger ride (Green 40″, Orange 44″).' },
-      { time:'~11:00', icon:'💧', text:'<strong>Journey of Water, Inspired by Moana</strong> — 15-min walk-through with water to play with, no booking needed. The Seas with Nemo + Turtle Talk with Crush are next door if Elarie needs a calm stop.', map:null, warn:null },
-      { time:'~11:45', icon:'🌍', text:'<strong>World Showcase food walk</strong> — start at Mexico (ride <strong>Gran Fiesta Tour</strong> inside the pavilion) → Norway → Germany → Japan → France, grazing the Festival of the Holidays booths. Exit via International Gateway.', map:null, warn:null },
-      { time:'~13:30', icon:'🏨', text:'<strong>Back to Beach Club: rest</strong> — naps for the kids, then change and pack layers for the evening (Magic Kingdom drops to ~13–15°C after dark).', map:null, warn:'This break is what makes the party work. Without it the day runs 15 hours with a baby.' },
-      { time:'~15:45', icon:'🚌', text:'<strong>Beach Club bus → Magic Kingdom</strong> (direct, ~20–30 min) — no need to go through EPCOT', map:null, warn:'Party guests can usually enter from 4pm. Check the time on the ticket. Day guests have to leave around 7pm, so ride waits drop sharply after that.' },
-      { time:'~16:30', icon:'🎄', text:'<strong>Party early entry</strong> — day guests are still in, so only ride where the posted wait is short. Early quick-service dinner around 17:30.', map:null, warn:'2026 party times as reported: 19:00–midnight, parade 20:30 + 23:00, fireworks ~22:00. Confirm in the app that week. During the party all rides are standby only, so the order below matters.' },
+      { time:'10:05', icon:'🌐', text:'<strong>Spaceship Earth</strong>, Multi Pass, return 10:05–11:05', map:null, warn:'No height limit, so Elarie rides too. After tapping in, book another Multi Pass ride straight away.' },
+      { time:'~10:45', icon:'💧', text:'<strong>Journey of Water, Inspired by Moana</strong>: 15-min walk-through with water to play with, no booking needed', map:null, warn:null },
+      { time:'~11:15', icon:'🌍', text:'<strong>World Showcase lunch walk</strong>: Mexico (ride <strong>Gran Fiesta Tour</strong>) → Norway → Germany → Japan → France, grazing the Festival of the Holidays booths. Exit via International Gateway.', map:null, warn:null },
+      { time:'~12:00', icon:'🏨', text:'<strong>Back to Beach Club: rest</strong> (~1 hour). Naps, then change and pack layers for the evening (Magic Kingdom drops to ~13–15°C after dark).', map:null, warn:'Shorter than first planned because Guardians is at 13:35. Leave the hotel by ~13:10.' },
+      { time:'13:35', icon:'🎸', text:'<strong>Guardians of the Galaxy: Cosmic Rewind</strong>, Single Pass, return 13:35–14:35', map:null, warn:'From International Gateway it is ~20 min across the park. Rider Switch for Elarie (42″ ride).' },
+      { time:'14:35', icon:'🐠', text:'<strong>The Seas with Nemo & Friends</strong>, Multi Pass, return 14:35–15:35. Turtle Talk with Crush is in the same building.', map:null, warn:'Elarie can ride.' },
+      { time:'~15:15', icon:'🍪', text:'Festival booths and snacks near the front of the park', map:null, warn:null },
+      { time:'15:50', icon:'🏎️', text:'<strong>Test Track</strong>, Multi Pass, return 15:50–16:50 (next to Guardians)', map:null, warn:'Rider Switch for Elarie (48″ ride; Elena is 128 cm, so OK).' },
+      { time:'~16:30', icon:'🚗', text:'<strong>EPCOT → Magic Kingdom</strong>: Uber or Minnie Van from the EPCOT main entrance (~20 min), or monorail via the Ticket and Transportation Center (~35–45 min)', map:null, warn:'Party guests can enter from about 16:00. Check the time on the ticket.' },
+      { time:'~17:15', icon:'🎄', text:'<strong>Arrive Magic Kingdom.</strong> Early quick-service dinner around 17:30.', map:null, warn:'2026 party times as reported: 19:00–midnight, parade 20:30 + 23:00, fireworks ~22:00. Confirm in the app that week. During the party all rides are standby only, so the order below matters.' },
       { time:'~17:30', icon:'🤶', text:'<strong>Party-only holiday character meets</strong> — join the queues as they open', map:null, warn:'These fill fastest once the party starts at 19:00.' },
       { time:'19:00', icon:'🎢', text:'<strong>Party begins — big rides now:</strong> Seven Dwarfs Mine Train → Peter Pan\'s Flight (Elarie can ride) → Space Mountain. Free cookies + cocoa along the way.', map:null, warn:'Day guests have gone and party guests are busy with treats, so waits drop.' },
       { time:'20:00', icon:'📍', text:'<strong>Find a parade spot in Frontierland</strong> — the parade starts there, and it\'s far less packed than Main Street', map:null, warn:null },

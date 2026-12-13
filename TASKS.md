@@ -1,5 +1,11 @@
 # Holiday Planner — Session Handoff
-**Last updated: 12 Dec 2026**
+**Last updated: 13 Dec 2026**
+
+## 13 Dec: Lightning Lanes booked
+- Beach Club stay now shows in My Disney Experience (linked). Online check-in is open in the app.
+- 21 Dec Hollywood Studios (park 09:00–19:00): Smugglers Run 10:05, Star Tours 10:45, Tower of Terror 17:15, Rise Single Pass 18:15 (no other times were available).
+- 22 Dec EPCOT: Spaceship Earth 10:05, Guardians Single Pass 13:35, Seas with Nemo 14:35, Test Track 15:50. Multi Pass $112 for 4. The rest is moved earlier (~12:00–13:10), and you go to Magic Kingdom ~16:30 by Uber or monorail.
+- Both day pages are rewritten around these times. On the day, keep tapping Modify Time for earlier slots.
 
 ## 12 Dec: 15 Dec replanned + street food
 - 15 Dec: late start → Ess-a-Bagel (770 Third Ave) → St Patrick's / Saks windows → Rockefeller tree → Top of the Rock 11:00 → Carmine's 12:45 → AMNH cut to ~2 h → Bryant Park Winter Village at dusk (stalls open 11:00–20:00 weekdays, so the old 09:30 visit would have missed them) → hotel → Uber to Tavern 18:30.
