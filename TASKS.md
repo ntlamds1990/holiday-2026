@@ -1,6 +1,11 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 14 Dec: Vermont car fit + booster
+- 24 Dec page: counter plan for the Alamo Durango-or-similar (3 bags rated): A) 3-seat middle bench and fold the third row; B) half-fold the third row with one child there; C) upgrade to a large SUV.
+- Elena needs a booster seat in VT, NY and MA (under 8; MA under 8 or 145 cm). Hire one at Alamo or bring an inflatable travel booster.
+- Uber 24 Dec: XXL vs Black SUV question still open with Nicholas.
+
 ## 13 Dec: tick-off checklist
 - Every plan item on every day has a tick circle, and "Today's targets" are individual tick boxes. Ticks are saved on the phone (localStorage, key `checks-v1`) and are not shared between phones. The Plan header shows "x of y done" and a Reset link.
 - Ticks are tied to each item's text, so editing an item's wording clears its tick.
