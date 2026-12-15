@@ -1,6 +1,10 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 15 Dec: day replanned for jet lag
+- Ess-a-Bagel dropped. Slow morning with hotel breakfast, walk via Times Square, Saks windows, St Patrick's and the Rockefeller tree to Top of the Rock 11:00. Carmine's by UberXL. AMNH with the included ticketed exhibition used for a Hayden Planetarium Space Show. B/D train back, hotel rest, Bryant Park after dark, Tavern 18:30, then the Saks light show and the tree at night.
+- Residence Inn is paid: Agoda receipt SGD 1,730.76, payment date 14 Dec.
+
 ## 14 Dec: Vermont car fit + booster
 - 24 Dec page: counter plan for the Alamo Durango-or-similar (3 bags rated): A) 3-seat middle bench and fold the third row; B) half-fold the third row with one child there; C) upgrade to a large SUV.
 - Elena needs a booster seat in VT, NY and MA (under 8; MA under 8 or 145 cm). Hire one at Alamo or bring an inflatable travel booster.
