@@ -2,6 +2,7 @@
 **Last updated: 13 Dec 2026**
 
 ## 16 Dec: Fort Worth stays on Uber (no rental)
+- 18 Dec MCO → Royal Pacific and 20 Dec Royal Pacific → Beach Club changed to UberXXL (luggage). Other XLs are no-luggage trips.
 - 16 Dec: UberXL 08:30 Residence Inn → JFK was reserved (Uber email 14 Dec). DFW → Worthington: UberXXL on demand.
 - 17 Dec: Cheryl + kids by UberXL (Stockyards, museum, back); Orange Line as fallback.
 - 18 Dec: zoo ~10:00–13:30 (Uber both ways), Nicholas back 15:00, UberXXL RESERVED 15:30 Worthington → DFW (US$58.98, added to committed costs). The Uber drop-off is AA Terminal D but the page lists AA2186 from Terminal C: check the AA app. Ask for late checkout to 15:00.
