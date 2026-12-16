@@ -588,10 +588,10 @@ const DAYS = [
     docs:[],
     timeline:[
       { time:'~08:30', icon:'🏨', text:'Hotel checkout', map:null, warn:null },
-      { time:'~08:30', icon:'🚗', text:'UberXL → JFK (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,New+York&destination=JFK+International+Airport&travelmode=driving', warn:null },
+      { time:'08:30', icon:'🚗', text:'<strong>UberXL RESERVED</strong> Residence Inn → JFK Terminal 8 (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Residence+Inn+Times+Square,+New+York,+NY&destination=JFK+Terminal+8,+Queens,+NY&travelmode=driving', warn:'Confirmed by Uber email (14 Dec). Only 5 min of waiting is included, so be in the lobby with the bags by 08:25.' },
       { time:'12:06', icon:'✈️', text:'AA865 departs JFK', map:null, warn:null },
       { time:'15:22', icon:'✈️', text:'Arrive DFW', map:null, warn:null },
-      { time:'~16:00', icon:'🚗', text:'Rideshare DFW → Worthington Renaissance (~25 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Dallas+Fort+Worth+International+Airport&destination=Worthington+Renaissance+Fort+Worth+Hotel,200+Main+St,Fort+Worth&travelmode=driving', warn:null },
+      { time:'~16:00', icon:'🚗', text:'<strong>UberXXL from DFW → Worthington Renaissance</strong> (~25–35 min). Book it in the app once you have the bags.', map:'https://www.google.com/maps/dir/?api=1&origin=Dallas+Fort+Worth+International+Airport&destination=Worthington+Renaissance+Fort+Worth+Hotel,+200+Main+St,+Fort+Worth,+TX&travelmode=driving', warn:'5 people, the infant seat, 4 large cases, a carry-on and the stroller: choose UberXXL (DFW is an XXL airport), and check the car model when a driver accepts. Follow the airport signs to the rideshare pickup zone.' },
       { time:'~17:30', icon:'🌆', text:'Sundance Square — walkable from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Sundance+Square,Fort+Worth,TX&travelmode=walking', warn:null },
       { time:'Evening', icon:'🛒', text:'<strong>Groceries for the Fort Worth days:</strong> snacks and water for Cheryl\'s two transit days with the kids, plus quick breakfast extras. In store if a shop is walkable from the hotel; otherwise Amazon (Whole Foods) or Instacart delivery to the Worthington.', map:null, warn:'No car here. Small order only: the suite has a fridge but you leave on the 18th.' }
     ],
@@ -604,17 +604,17 @@ const DAYS = [
   {
     id:'dec17', date:'2026-12-17', label:'17 Dec', day:'Thursday',
     city:'Fort Worth', theme:'dfw',
-    summary:'Petting Corral · Stockyards · Museum of Science & History (Nicholas working)',
+    summary:'Petting Corral · Stockyards · Museum of Science & History by Uber (Nicholas working)',
     lodging:{ name:'Worthington Renaissance Fort Worth', status:'tbc', ci:false, co:false, doc:null },
     flights:[], docs:[
       { label:'Reata Restaurant — dinner: NOT BOOKED (no confirmation found)', doc:null }
     ],
     timeline:[
       { time:'~09:00', icon:'💼', text:'<strong>Nicholas working</strong>', map:null, warn:null },
-      { time:'~10:30', icon:'🐑', text:'<strong>Barnyard Petting Corral</strong> — Cheryl + kids (opens 10:30am; $5 entry + $3 feed/person)', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Fort+Worth+Stockyards+National+Historic+District,Fort+Worth,TX&travelmode=transit', warn:'Trinity Metro Orange Line from Sundance Square stop (next to Worthington) → Stockyards. Every 15 min, ~$12 day passes for Cheryl + Evan + Elena (newborn free).' },
+      { time:'~10:30', icon:'🐑', text:'<strong>Barnyard Petting Corral</strong> — Cheryl + kids (opens 10:30am; $5 entry + $3 feed/person)', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Fort+Worth+Stockyards+National+Historic+District,Fort+Worth,TX&travelmode=transit', warn:'<strong>Uber</strong> from the Worthington to the Stockyards (~15 min, UberXL for 4 + stroller, ~US$15–25). Fit the infant seat with the seat belt. Fallback: Trinity Metro Orange Line from the Sundance Square stop.' },
       { time:'11:30', icon:'🐄', text:'<strong>Fort Worth Stockyards cattle drive</strong> — free, ~20–30 min', map:null, warn:null },
       { time:'~12:30', icon:'🍖', text:'Lunch — Love Shack or Cattlemen\'s Steakhouse (Stockyards), or street tacos at <strong>Taco Heads</strong> (2439 N Main St)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Love+Shack+Fort+Worth&travelmode=walking', warn:'Taco Heads opens 10:00 or 11:00 on weekdays (listings disagree), 817-420-6299. Taqueria Temo also runs a trompo-taco truck in the Stockyards on some days; check their social pages.' },
-      { time:'~14:00', icon:'🔬', text:'<strong>Fort Worth Museum of Science and History</strong> (~2.5 hrs, open until 5pm)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Fort+Worth+Museum+of+Science+and+History,1600+Gendy+St,Fort+Worth,TX&travelmode=transit', warn:'Orange Line back to Fort Worth Central Station → Route 4 (every 30 min) to Cultural District. Fallback: single UberXL if energy runs short (~$15–20).' },
+      { time:'~14:00', icon:'🔬', text:'<strong>Fort Worth Museum of Science and History</strong> (~2.5 hrs, open until 5pm)', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Stockyards&destination=Fort+Worth+Museum+of+Science+and+History,1600+Gendy+St,Fort+Worth,TX&travelmode=transit', warn:'<strong>UberXL</strong> Stockyards → museum (~15 min, ~US$15–25), then UberXL back to the Worthington (~10 min).' },
       { time:'Evening', icon:'📱', text:'<strong>Grocery orders for Orlando + Vermont:</strong> place the delivery for Royal Pacific (lands 18 Dec afternoon) and, if using it, the curbside pickup slot for 24 Dec in Vermont', map:null, warn:'Christmas Eve pickup slots fill early. If you\'d rather shop in store on the 24th, skip the pickup order.' }
     ],
     meals:[
@@ -626,14 +626,18 @@ const DAYS = [
   {
     id:'dec18', date:'2026-12-18', label:'18 Dec', day:'Friday',
     city:'Fort Worth → Orlando', theme:'orlando',
-    summary:'Fort Worth Zoo · AA2186 DFW→MCO · Royal Pacific check-in',
+    summary:'Zoo morning · Nicholas back 15:00 · UberXXL 15:30 → DFW · AA2186 18:05 → MCO',
     lodging:{ name:'Loews Royal Pacific Resort', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/12RpaaqSq08dNXGiodAwfnZjVDvgtruUp/view', addr:'6300 Hollywood Way, Orlando, FL 32819', map:'https://www.google.com/maps/dir/?api=1&destination=Loews+Royal+Pacific+Resort,6300+Hollywood+Way,Orlando,FL+32819' },
     flights:[{ num:'AA2186', airline:'American Airlines', from:'DFW', to:'MCO', dep:'18:05 DFW', arr:'21:42 MCO', cabin:'Economy', doc:'https://drive.google.com/file/d/19AthULv_hU1dIM0hs44cidvP1J3ZRjLJ/view', depTerm:'DFW C', arrTerm:'MCO B', checkin:'https://www.aa.com/reservation/view/find-your-reservation', track:'https://www.flightradar24.com/AA2186' }],
-    docs:[],
+    docs:[ { label:'UberXXL RESERVED · Fri 18 Dec 15:30 · Worthington main entrance → DFW (drop-off set to AA Terminal D) · US$58.98 · free cancel until 14:30', doc:null } ],
     timeline:[
-      { time:'~09:00', icon:'💼', text:'<strong>Nicholas working</strong>', map:null, warn:null },
-      { time:'~09:00', icon:'🦒', text:'Fort Worth Zoo — Cheryl + kids', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Fort+Worth+Zoo,Fort+Worth,TX&travelmode=driving', warn:null },
-      { time:'~16:00', icon:'🧳', text:'Pack + checkout, rideshare to DFW', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel&destination=Dallas+Fort+Worth+International+Airport&travelmode=driving', warn:null },
+      { time:'Morning', icon:'🧳', text:'<strong>Pack, and sort out checkout.</strong> Ask the front desk for a late checkout until 15:00. If they say no, check out before the zoo and leave the bags with the bell desk.', map:null, warn:null },
+      { time:'~09:00', icon:'💼', text:'<strong>Nicholas working</strong> until ~15:00', map:null, warn:null },
+      { time:'~10:00', icon:'🦒', text:'<strong>Fort Worth Zoo</strong> — Cheryl + kids. UberXL there (~10 min).', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel,+200+Main+St,+Fort+Worth,+TX&destination=Fort+Worth+Zoo,+1989+Colonial+Pkwy,+Fort+Worth,+TX&travelmode=driving', warn:'Check the opening time on the day (likely 10:00, not 09:00). Fit the infant seat with the seat belt in the Uber.' },
+      { time:'~12:00', icon:'🍔', text:'Lunch at the zoo: Bluebonnet Café (Texas Wild)', map:null, warn:null },
+      { time:'~13:30', icon:'🚗', text:'UberXL back to the Worthington. Rest, change the baby, final pack.', map:'https://www.google.com/maps/dir/?api=1&origin=Fort+Worth+Zoo,+Fort+Worth,+TX&destination=Worthington+Renaissance+Fort+Worth+Hotel,+200+Main+St,+Fort+Worth,+TX&travelmode=driving', warn:null },
+      { time:'15:00', icon:'🏨', text:'<strong>Nicholas back at the hotel.</strong> Bags down to the main entrance by 15:25.', map:null, warn:null },
+      { time:'15:30', icon:'🚗', text:'<strong>UberXXL RESERVED</strong> Worthington main entrance → DFW (arrive ~16:01). US$58.98.', map:'https://www.google.com/maps/dir/?api=1&origin=Worthington+Renaissance+Fort+Worth+Hotel,+200+Main+St,+Fort+Worth,+TX&destination=Dallas+Fort+Worth+International+Airport&travelmode=driving', warn:'<strong>Check the terminal:</strong> the Uber drops at AA <strong>Terminal D</strong>, but this page lists AA2186 from <strong>Terminal C</strong>. Check the AA app and edit the Uber drop-off if needed. Only 5 min of waiting is included. When a driver accepts, check the car is a long SUV or van (4 large cases + stroller). Free cancellation until 14:30.' },
       { time:'18:05', icon:'✈️', text:'AA2186 departs DFW', map:null, warn:null },
       { time:'~21:42', icon:'✈️', text:'Arrive MCO — straight to hotel, no restaurant', map:null, warn:null },
       { time:'~22:30', icon:'🚗', text:'UberXL MCO → Loews Royal Pacific Resort (~15–20 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Orlando+International+Airport&destination=Loews+Royal+Pacific+Resort,Universal+Orlando&travelmode=driving', warn:null },
@@ -986,6 +990,7 @@ const LOCKED_COSTS = [
   { label:'Top of the Rock — 15 Dec timed entry (4 pax)',  cat:'activities', amt:189.73,  date:'2026-12-15' },
   { label:'Statue of Liberty ferry (4 pax)',                cat:'activities', amt:87.20,   date:'2026-12-31' },
   { label:'One World Observatory — 31 Dec 13:40 (4 pax)', cat:'activities', amt:159.05,  date:'2026-12-31' },
+  { label:'UberXXL Worthington → DFW (Reserve, 15:30)',    cat:'transport',  amt:58.98,   date:'2026-12-18' },
   { label:'UberXXL Beach Club → MCO (Reserve, 05:30)',      cat:'transport',  amt:56.97,   date:'2026-12-24' },
   { label:'Alamo SUV (7 days, BTV→JFK one-way)',           cat:'transport',  amt:798.82,  date:'2026-12-24' },
 ];

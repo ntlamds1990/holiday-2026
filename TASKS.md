@@ -1,6 +1,12 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 16 Dec: Fort Worth stays on Uber (no rental)
+- 16 Dec: UberXL 08:30 Residence Inn → JFK was reserved (Uber email 14 Dec). DFW → Worthington: UberXXL on demand.
+- 17 Dec: Cheryl + kids by UberXL (Stockyards, museum, back); Orange Line as fallback.
+- 18 Dec: zoo ~10:00–13:30 (Uber both ways), Nicholas back 15:00, UberXXL RESERVED 15:30 Worthington → DFW (US$58.98, added to committed costs). The Uber drop-off is AA Terminal D but the page lists AA2186 from Terminal C: check the AA app. Ask for late checkout to 15:00.
+- Rental considered and rejected: on 18 Dec the car return would put you at the terminal ~16:50, too close to the 17:20 bag-drop cutoff.
+
 ## 15 Dec: day replanned for jet lag
 - Ess-a-Bagel dropped. Slow morning with hotel breakfast, walk via Times Square, Saks windows, St Patrick's and the Rockefeller tree to Top of the Rock 11:00. Carmine's by UberXL. AMNH with the included ticketed exhibition used for a Hayden Planetarium Space Show. B/D train back, hotel rest, Bryant Park after dark, Tavern 18:30, then the Saks light show and the tree at night.
 - Residence Inn is paid: Agoda receipt SGD 1,730.76, payment date 14 Dec.
@@ -100,7 +106,7 @@ Workflow: decisions in chat → update `Family_Trip_Budget.xlsx` on Google Drive
 
 - Waiting: concierge (Elarie added to Beach Club booking, Disney number); Royal Pacific hotel reply on crib/late arrival; Smugglers' Notch ski camp + gear rental (follow-up 15 Nov).
 - Calls: The Family Table 26 Dec (802-644-8920, may be closed); Christmas Day dinner via resort (802-644-1260).
-- Decide: 18 Dec Fort Worth zoo plan vs AA2186 18:05 departure; Worthington cost split.
+- Decide: Worthington cost split. (18 Dec zoo vs flight: resolved 16 Dec, zoo morning + 15:30 UberXXL.)
 - Dates: 1 Dec SQ waitlist; 10 Dec Agoda charge (Residence Inn); 12 Dec Royal Pacific free-cancel deadline; 30 Dec NYC parking (cancel SpotHero once parked); Dagny refund in progress.
 
 ---
