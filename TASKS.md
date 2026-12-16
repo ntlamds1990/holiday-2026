@@ -2,6 +2,7 @@
 **Last updated: 13 Dec 2026**
 
 ## 16 Dec: Fort Worth stays on Uber (no rental)
+- Stroller is the Britax Römer Gravity II (compact fold ~48 × 28 × 58 cm, 8.1 kg), not the B-Free; page updated.
 - 18 Dec MCO → Royal Pacific and 20 Dec Royal Pacific → Beach Club changed to UberXXL (luggage). Other XLs are no-luggage trips.
 - 16 Dec: UberXL 08:30 Residence Inn → JFK was reserved (Uber email 14 Dec). DFW → Worthington: UberXXL on demand.
 - 17 Dec: Cheryl + kids by UberXL (Stockyards, museum, back); Orange Line as fallback.
