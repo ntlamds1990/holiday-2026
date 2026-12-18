@@ -869,7 +869,7 @@ const DAYS = [
   {
     id:'dec28', date:'2026-12-28', label:'28 Dec', day:'Monday',
     city:'Vermont → Boston', theme:'boston',
-    summary:'Drive: Ben & Jerry\'s · Concord lunch · The Dagny Boston',
+    summary:'Drive: Ben & Jerry\'s · Merrimack outlets (tax-free NH) · The Dagny Boston',
     lodging:{ name:'The Dagny Boston', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1nstjzZqTy1HvmJxJ9PvWsQ07nZk7US9i/view', addr:'89 Broad St, Boston, MA 02110', map:'https://www.google.com/maps/dir/?api=1&destination=The+Dagny+Boston,89+Broad+St,Boston,MA+02110' },
     flights:[], docs:[],
     timeline:[
@@ -877,12 +877,13 @@ const DAYS = [
       { time:'~09:30', icon:'🚗', text:'Depart — VT-15 → I-89 S (NOT VT-108)', map:null, warn:null },
       { time:'~10:05', icon:'🍦', text:'<strong>Ben & Jerry\'s Factory Tour</strong>, Waterbury (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Smugglers+Notch+Resort,Jeffersonville,Vermont&destination=Ben+and+Jerrys+Factory,Waterbury,Vermont&travelmode=driving', warn:null },
       { time:'~10:05', icon:'🍩', text:'Cold Hollow Cider Mill — cider donuts (same stop)', map:'https://www.google.com/maps/dir/?api=1&origin=Ben+and+Jerrys+Factory,Waterbury,Vermont&destination=Cold+Hollow+Cider+Mill,Waterbury,Vermont&travelmode=driving', warn:null },
-      { time:'~12:50', icon:'🍔', text:'Concord, NH — lunch + mandatory 2-hr car-seat break (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Waterbury,Vermont&destination=Concord,New+Hampshire&travelmode=driving', warn:null },
-      { time:'~15:00', icon:'🏨', text:'Check in The Dagny Boston (check-in from 16:00 — ask for early check-in or use bell-desk luggage hold)', map:'https://www.google.com/maps/dir/?api=1&origin=Concord,New+Hampshire&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null }
+      { time:'~13:15', icon:'🛍️', text:'<strong>Merrimack Premium Outlets</strong>, NH (~2 h 15 min). Lunch at the outlets first; that is also the 2-hour car-seat break. ~100 outlet stores, and <strong>no sales tax in New Hampshire</strong>.', map:'https://www.google.com/maps/dir/?api=1&origin=Cold+Hollow+Cider+Mill,Waterbury,Vermont&destination=Merrimack+Premium+Outlets,80+Premium+Outlets+Blvd,Merrimack,NH&travelmode=driving', warn:'Route: I-89 S → I-93 S → I-293 / Everett Turnpike S (~2 h 10 min from Waterbury). If the baby needs a break before then, stop at the I-93 Hooksett rest area just south of Concord. Centre hours are usually 10:00–20:00 but some stores close at 18:00; check premiumoutlets.com/merrimack the day before. All your luggage stays in the car: park close and in sight, cover the bags, and keep passports and electronics with you. Space is tight, so new bags go in footwells.' },
+      { time:'~15:30', icon:'🚗', text:'Drive to Boston (~50–60 min, more in late-afternoon traffic): Everett Turnpike / US-3 S → I-93 S', map:'https://www.google.com/maps/dir/?api=1&origin=Merrimack+Premium+Outlets,Merrimack,NH&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null },
+      { time:'~16:30', icon:'🏨', text:'Check in The Dagny Boston (check-in from 16:00)', map:'https://www.google.com/maps/dir/?api=1&origin=Merrimack+Premium+Outlets,Merrimack,NH&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'Condo before departure' },
-      { tag:'Lunch', text:'Concord, NH rest stop — casual, not a food destination' },
+      { tag:'Lunch', text:'Merrimack Premium Outlets — casual, at the outlets before shopping' },
       { tag:'Dinner', text:'Light/easy near The Dagny — save bigger Boston food for tomorrow' }
     ]
   },

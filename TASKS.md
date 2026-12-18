@@ -1,6 +1,10 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 18 Dec: 28 Dec shopping stop
+- 28 Dec: Merrimack Premium Outlets (NH, no sales tax) replaces the Concord lunch: ~13:15 lunch + shopping, ~15:30 drive, ~16:30 Dagny check-in. Check centre hours the day before.
+- Open: golf superstore on 30 Dec (options given in chat; not on the page yet).
+
 ## 16 Dec: Fort Worth stays on Uber (no rental)
 - Stroller is the Britax Römer Gravity II (compact fold ~48 × 28 × 58 cm, 8.1 kg), not the B-Free; page updated.
 - 18 Dec MCO → Royal Pacific and 20 Dec Royal Pacific → Beach Club changed to UberXXL (luggage). Other XLs are no-luggage trips.
