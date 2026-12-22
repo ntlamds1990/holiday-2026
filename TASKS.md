@@ -1,6 +1,10 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 22 Dec: 24 Dec flights rebooked via Chicago (storm risk at Newark)
+- United PH4X5J: UA2683 MCO 09:25 → ORD 11:39, UA1878 ORD 12:59 → BTV 16:14 (80 min connection). Paid from old ticket value + SGD 111.80 for preferred seats 28C/28D.
+- To do: change the 24 Dec UberXXL from 05:30 to 06:45; pick ORD–BTV seats; confirm Elarie is on PH4X5J as a lap infant; tell Alamo/Klook about the 16:14 arrival (voucher says 14:00) and check counter hours; check Hannaford Christmas Eve closing time (now ~17:15 arrival).
+
 ## 18 Dec: 28 Dec shopping stop
 - 28 Dec: Merrimack Premium Outlets (NH, no sales tax) replaces the Concord lunch: ~13:15 lunch + shopping, ~15:30 drive, ~16:30 Dagny check-in. Check centre hours the day before.
 - Open: golf superstore on 30 Dec (options given in chat; not on the page yet).
