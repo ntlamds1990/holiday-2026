@@ -7,7 +7,7 @@
 
 ## 18 Dec: 28 Dec shopping stop
 - 28 Dec: Merrimack Premium Outlets (NH, no sales tax) replaces the Concord lunch: ~13:15 lunch + shopping, ~15:30 drive, ~16:30 Dagny check-in. Check centre hours the day before.
-- 30 Dec: Wrentham, Clinton Crossing and PGA TOUR Superstore Norwalk added as optional items (not in the timings).
+- 30 Dec: Providence Children's Museum and Clinton Crossing dropped; Wrentham Village outlets ~10:40–12:40, pizza ~14:30, Gild Hall ~17:15. Norwalk golf stays optional (very tight).
 
 ## 16 Dec: Fort Worth stays on Uber (no rental)
 - Stroller is the Britax Römer Gravity II (compact fold ~48 × 28 × 58 cm, 8.1 kg), not the B-Free; page updated.
