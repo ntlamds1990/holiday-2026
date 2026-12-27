@@ -6,7 +6,7 @@
 - To do: change the 24 Dec UberXXL from 05:30 to 06:45; pick ORD–BTV seats; confirm Elarie is on PH4X5J as a lap infant; tell Alamo/Klook about the 16:14 arrival (voucher says 14:00) and check counter hours; check Hannaford Christmas Eve closing time (now ~17:15 arrival).
 
 ## 18 Dec: 28 Dec shopping stop
-- 28 Dec: Merrimack Premium Outlets (NH, no sales tax) replaces the Concord lunch: ~13:15 lunch + shopping, ~15:30 drive, ~16:30 Dagny check-in. Check centre hours the day before.
+- 28 Dec (27 Dec update): nor'easter Mon–Tue. Merrimack (outdoor) swapped for Pheasant Lane Mall, Nashua (indoor): ~13:45 lunch + shopping, ~15:45 drive, ~17:00 Dagny. Weather notes added to 27, 28, 29 Dec. No 30 Dec forecast found yet.
 - 30 Dec: Providence Children's Museum and Clinton Crossing dropped; Wrentham Village outlets ~10:40–12:40, pizza ~14:30, Gild Hall ~17:15. Norwalk golf stays optional (very tight).
 
 ## 16 Dec: Fort Worth stays on Uber (no rental)

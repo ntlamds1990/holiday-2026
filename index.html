@@ -861,7 +861,7 @@ const DAYS = [
     flights:[], docs:[],
     timeline:[
       { time:'~08:30', icon:'⛷️', text:'Last ski day — Evan & Elena', map:null, warn:null },
-      { time:'~18:00', icon:'🍷', text:'<strong>Hearth & Candle</strong> — on-site, walk, full bar', map:null, warn:null }
+      { time:'~18:00', icon:'🍷', text:'<strong>Hearth & Candle</strong> — on-site, walk, full bar', map:null, warn:'Nor\'easter arrives from ~1 am. Pack tonight and load what you can into the car, and clear the windscreen before bed so tomorrow\'s start is quick.' }
     ],
     meals:[
       { tag:'Breakfast', text:'Condo — last morning, pack tonight' },
@@ -872,22 +872,22 @@ const DAYS = [
   {
     id:'dec28', date:'2026-12-28', label:'28 Dec', day:'Monday',
     city:'Vermont → Boston', theme:'boston',
-    summary:'Drive: Ben & Jerry\'s · Merrimack outlets (tax-free NH) · The Dagny Boston',
+    summary:'Nor\'easter drive: Ben & Jerry\'s · Pheasant Lane Mall (indoor, Nashua) · The Dagny Boston',
     lodging:{ name:'The Dagny Boston', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/1nstjzZqTy1HvmJxJ9PvWsQ07nZk7US9i/view', addr:'89 Broad St, Boston, MA 02110', map:'https://www.google.com/maps/dir/?api=1&destination=The+Dagny+Boston,89+Broad+St,Boston,MA+02110' },
     flights:[], docs:[],
     timeline:[
       { time:'~08:30', icon:'🌅', text:'Wake, feed baby, final pack', map:null, warn:null },
-      { time:'~09:30', icon:'🚗', text:'Depart — VT-15 → I-89 S (NOT VT-108)', map:null, warn:null },
-      { time:'~10:05', icon:'🍦', text:'<strong>Ben & Jerry\'s Factory Tour</strong>, Waterbury (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Smugglers+Notch+Resort,Jeffersonville,Vermont&destination=Ben+and+Jerrys+Factory,Waterbury,Vermont&travelmode=driving', warn:null },
+      { time:'~09:30', icon:'🚗', text:'Depart — VT-15 → I-89 S (NOT VT-108)', map:null, warn:'<strong>Nor\'easter today and tonight.</strong> Vermont valleys: rain or wet snow during the day (32–35°F), turning to heavy snow after dark, with gusts of 30–40 mph. Southern NH gets the heaviest rain today; Boston has a High Wind Warning with heavy rain. Leave on time, drive slowly and add ~30 min to every drive. Check road conditions on newengland511.org before leaving.' },
+      { time:'~10:05', icon:'🍦', text:'<strong>Ben & Jerry\'s Factory Tour</strong>, Waterbury (~45–60 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Smugglers+Notch+Resort,Jeffersonville,Vermont&destination=Ben+and+Jerrys+Factory,Waterbury,Vermont&travelmode=driving', warn:'The tour is indoors, but don\'t linger: aim to be back on I-89 by ~11:15 while it is still rain rather than snow.' },
       { time:'~10:05', icon:'🍩', text:'Cold Hollow Cider Mill — cider donuts (same stop)', map:'https://www.google.com/maps/dir/?api=1&origin=Ben+and+Jerrys+Factory,Waterbury,Vermont&destination=Cold+Hollow+Cider+Mill,Waterbury,Vermont&travelmode=driving', warn:null },
-      { time:'~13:15', icon:'🛍️', text:'<strong>Merrimack Premium Outlets</strong>, NH (~2 h 15 min). Lunch at the outlets first; that is also the 2-hour car-seat break. ~100 outlet stores, and <strong>no sales tax in New Hampshire</strong>.', map:'https://www.google.com/maps/dir/?api=1&origin=Cold+Hollow+Cider+Mill,Waterbury,Vermont&destination=Merrimack+Premium+Outlets,80+Premium+Outlets+Blvd,Merrimack,NH&travelmode=driving', warn:'Route: I-89 S → I-93 S → I-293 / Everett Turnpike S (~2 h 10 min from Waterbury). If the baby needs a break before then, stop at the I-93 Hooksett rest area just south of Concord. Centre hours are usually 10:00–20:00 but some stores close at 18:00; check premiumoutlets.com/merrimack the day before. All your luggage stays in the car: park close and in sight, cover the bags, and keep passports and electronics with you. Space is tight, so new bags go in footwells.' },
-      { time:'~15:30', icon:'🚗', text:'Drive to Boston (~50–60 min, more in late-afternoon traffic): Everett Turnpike / US-3 S → I-93 S', map:'https://www.google.com/maps/dir/?api=1&origin=Merrimack+Premium+Outlets,Merrimack,NH&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null },
-      { time:'~16:30', icon:'🏨', text:'Check in The Dagny Boston (check-in from 16:00)', map:'https://www.google.com/maps/dir/?api=1&origin=Merrimack+Premium+Outlets,Merrimack,NH&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null }
+      { time:'~13:45', icon:'🛍️', text:'<strong>Pheasant Lane Mall</strong>, Nashua, NH (~2 h, all indoors). Lunch at the food court first; that is also the car-seat break. ~120 stores incl. Macy\'s, JCPenney, Apple and LEGO, and <strong>no sales tax</strong> at stores on the New Hampshire side.', map:'https://www.google.com/maps/dir/?api=1&origin=Cold+Hollow+Cider+Mill,Waterbury,Vermont&destination=Pheasant+Lane+Mall,310+Daniel+Webster+Hwy,Nashua,NH&travelmode=driving', warn:'Swapped in for Merrimack, which is an outdoor outlet centre. Route: I-89 S → I-93 S → I-293 / Everett Turnpike S → exit 1 (~2 h 20 min from Waterbury, longer in the rain). If the baby needs a break sooner, stop at the I-93 Hooksett rest area. Usual Monday hours 10:00–20:00; check simon.com the day before. Park near a main entrance so the run in the rain is short. All your luggage stays in the car: cover the bags, keep passports and electronics with you.' },
+      { time:'~15:45', icon:'🚗', text:'Drive to Boston (~50–75 min in rain and late-afternoon traffic): US-3 S → I-95 / I-93 S', map:'https://www.google.com/maps/dir/?api=1&origin=Pheasant+Lane+Mall,Nashua,NH&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null },
+      { time:'~17:00', icon:'🏨', text:'Check in The Dagny Boston (check-in from 16:00)', map:'https://www.google.com/maps/dir/?api=1&origin=Pheasant+Lane+Mall,Nashua,NH&destination=The+Dagny+Boston,89+Broad+St,Boston,MA&travelmode=driving', warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'Condo before departure' },
-      { tag:'Lunch', text:'Merrimack Premium Outlets — casual, at the outlets before shopping' },
-      { tag:'Dinner', text:'Light/easy near The Dagny — save bigger Boston food for tomorrow' }
+      { tag:'Lunch', text:'Pheasant Lane Mall food court — casual, before shopping' },
+      { tag:'Dinner', text:'Light/easy at or next to The Dagny (heavy rain and strong wind tonight) — save bigger Boston food for tomorrow' }
     ]
   },
   {
@@ -900,11 +900,11 @@ const DAYS = [
       { label:'MIT Museum tickets — NOT BOUGHT (no confirmation found)', doc:null }
     ],
     timeline:[
-      { time:'~09:30', icon:'🐟', text:'<strong>New England Aquarium</strong> — walk from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Marriott+Long+Wharf,Boston&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:null },
+      { time:'~09:30', icon:'🐟', text:'<strong>New England Aquarium</strong> — walk from hotel', map:'https://www.google.com/maps/dir/?api=1&origin=Boston+Marriott+Long+Wharf,Boston&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:'The storm should move out this morning, but rain and wind may linger. Today\'s plan is mostly indoors (Aquarium, Quincy Market hall, MIT Museum). Rain covers on the stroller; take an Uber for any walk that looks miserable.' },
       { time:'~12:00', icon:'🦞', text:'<strong>Faneuil Hall / Quincy Market</strong> — chowder + lobster roll', map:'https://www.google.com/maps/dir/?api=1&origin=New+England+Aquarium,Boston&destination=Faneuil+Hall+Marketplace,Boston,MA&travelmode=walking', warn:null },
       { time:'~13:30', icon:'🚗', text:'Drive to MIT Museum, Kendall Square (~15 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Faneuil+Hall+Marketplace,Boston&destination=MIT+Museum,314+Main+St,Cambridge,MA&travelmode=driving', warn:null },
       { time:'~16:00', icon:'🍮', text:'<strong>North End cannoli</strong> — Mike\'s or Modern Pastry', map:'https://www.google.com/maps/dir/?api=1&origin=MIT+Museum,Cambridge,MA&destination=Modern+Pastry,Boston,MA&travelmode=transit', warn:null },
-      { time:'~17:00', icon:'⛸️', text:'Frog Pond skating + Parker House cream pie — bonus only if energy allows', map:null, warn:null }
+      { time:'~17:00', icon:'⛸️', text:'Frog Pond skating + Parker House cream pie — bonus only if energy allows', map:null, warn:'Likely a washout after the storm: check the rink is open. Parker House cream pie (Omni Parker House, indoors) still works on its own.' }
     ],
     meals:[
       { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person, not included in room rate' },
