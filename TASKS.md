@@ -1,6 +1,14 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 27 Dec evening: Boston/NYC parking, MIT, Aquarium, Mon dinner, 31 Dec airport plan
+- BOOKED: International Place Garage (SpotHero 142027698, 28 Dec 15:30 → 30 Dec 11:30, $98.50 per email; user noted $88.51). Add Palisade plate before arrival.
+- BOOKED: 15 Cliff St valet (SpotHero 142029213, 30 Dec 17:00 → 31 Dec 17:00, $60.42 per email + ~$10 oversize on site). Add plate. Old 60 North End Ave booking was refunded 9 Dec. Do not use Gild Hall valet.
+- BOOKED: MIT Museum 29 Dec family ticket, $55, order PT8-D5V-9BWL (email shows "1 x General Admission").
+- PENDING: New England Aquarium 29 Dec 09:40 via Tiqets, $131.10, free cancel until 28 Dec 09:40. No confirmation in Gmail yet.
+- WALK-IN: 28 Dec dinner Bostonia Public House ~18:00 (do not book OpenTable), fallback Granary Tavern.
+- 31 Dec: car out of Cliff St by 17:00; drop family at T4, Nicholas returns Alamo alone. All four Business on SQ23; Capital One Lounge T4. Book the Cook by Wed ~22:00.
+
 ## 22 Dec: 24 Dec flights rebooked via Chicago (storm risk at Newark)
 - United PH4X5J: UA2683 MCO 09:25 → ORD 11:39, UA1878 ORD 12:59 → BTV 16:14 (80 min connection). Paid from old ticket value + SGD 111.80 for preferred seats 28C/28D.
 - To do: change the 24 Dec UberXXL from 05:30 to 06:45; pick ORD–BTV seats; confirm Elarie is on PH4X5J as a lap infant; tell Alamo/Klook about the 16:14 arrival (voucher says 14:00) and check counter hours; check Hannaford Christmas Eve closing time (now ~17:15 arrival).
