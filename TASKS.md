@@ -4,7 +4,7 @@
 ## 27 Dec evening: Boston/NYC parking, MIT, Aquarium, Mon dinner, 31 Dec airport plan
 - BOOKED: International Place Garage (SpotHero 142027698, 28 Dec 15:30 → 30 Dec 11:30, $98.50 per email; user noted $88.51). Add Palisade plate before arrival.
 - BOOKED: 15 Cliff St valet (SpotHero 142029213, 30 Dec 17:00 → 31 Dec 17:00, $60.42 per email + ~$10 oversize on site). Add plate. Old 60 North End Ave booking was refunded 9 Dec. Do not use Gild Hall valet.
-- BOOKED: MIT Museum 29 Dec family ticket, $55, order PT8-D5V-9BWL (email shows "1 x General Admission").
+- BOOKED: MIT Museum 29 Dec family ticket, $55, order PT8-D5V-9BWL (confirmed: Family Ticket, 2 Adults, 2 Youth).
 - PENDING: New England Aquarium 29 Dec 09:40 via Tiqets, $131.10, free cancel until 28 Dec 09:40. No confirmation in Gmail yet.
 - WALK-IN: 28 Dec dinner Bostonia Public House ~18:00 (do not book OpenTable), fallback Granary Tavern.
 - 31 Dec: car out of Cliff St by 17:00; drop family at T4, Nicholas returns Alamo alone. All four Business on SQ23; Capital One Lounge T4. Book the Cook by Wed ~22:00.
