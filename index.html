@@ -899,87 +899,94 @@ const DAYS = [
   {
     id:'dec29', date:'2026-12-29', label:'29 Dec', day:'Tuesday',
     city:'Boston', theme:'boston',
-    summary:'Car parked · Aquarium 9:40 (pending) · Quincy Market · MIT Museum · North End dinner',
+    summary:'Car parked · Aquarium · Legal Sea Foods 12:15 · MIT Museum · Frog Pond? · Regina\'s',
     lodging:{ name:'The Dagny Boston', status:'booked', ci:false, co:false, doc:'https://drive.google.com/file/d/1nstjzZqTy1HvmJxJ9PvWsQ07nZk7US9i/view' },
     flights:[],
     docs:[
-      { label:'PENDING · New England Aquarium — Tue 29 Dec 09:40 entry via Tiqets, $131.10 (2 adults + 2 children; Elarie free). Payment failed Sun night: complete it, or rebook. Free cancellation until Mon 28 Dec 09:40.', doc:null },
-      { label:'BOOKED · MIT Museum — Tue 29 Dec Family Ticket (2 adults + 2 youth), $55, order PT8-D5V-9BWL. Date-specific, not timed; 10:00–17:00, last entry 16:30. Elarie free.', doc:null },
-      { label:'BOOKED · Car stays at International Place Garage all day (SpotHero 142027698, until Wed 11:30)', doc:null }
+      { label:'BOOKED · The Dagny Boston 28–30 Dec — conf. 41516SH525511 · Expedia 73577370182087 · crib confirmed', doc:null },
+      { label:'BOOKED · New England Aquarium 09:40 — Tripster order RD02185376, $120, non-refundable, Elarie free', doc:null },
+      { label:'BOOKED · Legal Sea Foods – Long Wharf, 255 State St, 12:15, party of 5 + high chair — OpenTable 2111519420, no deposit', doc:null },
+      { label:'BOOKED · MIT Museum — Family Ticket (2 adults + 2 youth), $55, order PT8-D5V-9BWL · date-specific, not timed · open until 17:00, last entry 16:30 · Elarie free', doc:null },
+      { label:'BOOKED · Car parked at International Place Garage, 55 Purchase St — SpotHero 142027698, $98.50, no in-and-out; retrieve Wed morning', doc:null }
     ],
     timeline:[
-      { time:'~09:15', icon:'🚶', text:'Walk to the Aquarium (~10 min from The Dagny). Car stays parked all day: Red Line and walking only.', map:'https://www.google.com/maps/dir/?api=1&origin=The+Dagny+Boston,89+Broad+St,Boston,MA&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:'Storm should clear this morning, but rain and wind may linger: stroller rain cover on. Kids 11 and under ride the MBTA free; check elevator alerts on the MBTA site before leaving.' },
-      { time:'09:40', icon:'🐟', text:'<strong>New England Aquarium</strong> — 09:40 entry · <strong>PENDING: Tiqets payment not completed</strong>', map:'https://www.google.com/maps/dir/?api=1&origin=The+Dagny+Boston,Boston,MA&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:'Complete the Tiqets payment ($131.10) before Mon 28 Dec 09:40, when free cancellation ends, or buy tickets at the door.' },
-      { time:'~12:00', icon:'🦞', text:'<strong>Quincy Market lunch</strong> — Boston Chowda Co., Boston & Maine Fish Co. or Wicked Lobsta (chowder, lobster roll). Budget ~$90–110 for the family.', map:'https://www.google.com/maps/dir/?api=1&origin=New+England+Aquarium,Boston&destination=Quincy+Market,Boston,MA&travelmode=walking', warn:null },
-      { time:'~13:30', icon:'🚇', text:'<strong>Red Line</strong>: Downtown Crossing → Kendall/MIT (~10 min ride)', map:'https://www.google.com/maps/dir/?api=1&origin=Quincy+Market,Boston,MA&destination=MIT+Museum,314+Main+St,Cambridge,MA&travelmode=transit', warn:null },
-      { time:'~14:00', icon:'🔬', text:'<strong>MIT Museum</strong>, 314 Main St (booked, ~2 h) · order PT8-D5V-9BWL', map:'https://www.google.com/maps/dir/?api=1&origin=Kendall+MIT+Station,Cambridge,MA&destination=MIT+Museum,314+Main+St,Cambridge,MA&travelmode=walking', warn:'Backpacks and large bags aren\'t allowed in the galleries and lockers are limited: travel light today. Last entry 16:30, closes 17:00.' },
-      { time:'Option', icon:'🎓', text:'<strong>Optional: Harvard</strong> ~16:15 — Yard stroll + Harvard COOP (Red Line Kendall → Harvard, 2 stops)', map:'https://www.google.com/maps/dir/?api=1&origin=MIT+Museum,Cambridge,MA&destination=Harvard+Yard,Cambridge,MA&travelmode=transit', warn:'Light add-on only: museums close 17:00 and the Visitor Center is closed for winter recess. Choose this or Frog Pond, not both.' },
-      { time:'Option', icon:'⛸️', text:'<strong>Optional: Frog Pond skating</strong>, Boston Common ~16:30–17:30, if the ice and energy allow', map:'https://www.google.com/maps/dir/?api=1&origin=MIT+Museum,Cambridge,MA&destination=Frog+Pond,Boston+Common,Boston,MA&travelmode=transit', warn:'Check bostonfrogpond.com on Tuesday afternoon: Monday\'s warm rain may affect the ice. Parker House cream pie (Omni Parker House, indoors) still works on its own.' },
-      { time:'~18:00', icon:'🍕', text:'<strong>North End dinner: Regina Pizzeria</strong>, 11½ Thacher St, then cannoli', map:'https://www.google.com/maps/dir/?api=1&destination=Regina+Pizzeria,11+1%2F2+Thacher+St,Boston,MA&travelmode=transit', warn:'Cannoli: Mike\'s Pastry is cash only; Modern Pastry takes cards and usually has a shorter line. Walk back to The Dagny (~15 min).' }
+      { time:'09:40', icon:'🐟', text:'<strong>New England Aquarium</strong> — 09:40 entry · BOOKED, Tripster RD02185376', map:'https://www.google.com/maps/dir/?api=1&origin=The+Dagny+Boston,89+Broad+St,Boston,MA&destination=New+England+Aquarium,Boston,MA&travelmode=walking', warn:null },
+      { time:'12:15', icon:'🦞', text:'<strong>Legal Sea Foods – Long Wharf</strong>, 255 State St — BOOKED 12:15, party of 5, high chair · OpenTable 2111519420', map:'https://www.google.com/maps/dir/?api=1&origin=New+England+Aquarium,Boston,MA&destination=Legal+Sea+Foods+Long+Wharf,255+State+St,Boston,MA&travelmode=walking', warn:'Right next to the Aquarium. No deposit.' },
+      { time:'~13:45', icon:'🚇', text:'<strong>Red Line</strong>: Downtown Crossing → Kendall/MIT (~10 min ride)', map:'https://www.google.com/maps/dir/?api=1&origin=Legal+Sea+Foods+Long+Wharf,Boston,MA&destination=MIT+Museum,314+Main+St,Cambridge,MA&travelmode=transit', warn:'Kids 11 and under ride free. Check MBTA elevator alerts for Downtown Crossing and Kendall/MIT.' },
+      { time:'~14:15', icon:'🔬', text:'<strong>MIT Museum</strong>, 314 Main St — BOOKED family ticket, order PT8-D5V-9BWL', map:'https://www.google.com/maps/dir/?api=1&origin=Kendall+MIT+Station,Cambridge,MA&destination=MIT+Museum,314+Main+St,Cambridge,MA&travelmode=walking', warn:'Open until 17:00, last entry 16:30. Backpacks and large bags aren\'t allowed in the galleries and lockers are limited.' },
+      { time:'16:00', icon:'⛸️', text:'<strong>Frog Pond recheck</strong>: is the ice open after the storm? (check bostonfrogpond.com)', map:'https://bostonfrogpond.com/', warn:'Preferred evening order, not confirmed: MIT → Frog Pond → Regina\'s. Frog Pond is next to Park Street on the Red Line (Kendall/MIT → Park Street, ~8 min).' },
+      { time:'Option', icon:'⛸️', text:'<strong>Frog Pond skating</strong>, Boston Common ~16:30–17:30 — only if the ice is open (unconfirmed)', map:'https://www.google.com/maps/dir/?api=1&origin=MIT+Museum,Cambridge,MA&destination=Frog+Pond,Boston+Common,Boston,MA&travelmode=transit', warn:null },
+      { time:'Option', icon:'🎓', text:'<strong>Harvard light add-on</strong> ~16:15 — Yard stroll + COOP (unconfirmed)', map:'https://www.google.com/maps/dir/?api=1&origin=MIT+Museum,Cambridge,MA&destination=Harvard+Yard,Cambridge,MA&travelmode=transit', warn:'Red Line Kendall → Harvard, 2 stops. Museums close 17:00; Visitor Center closed for winter recess. Realistically Harvard or Frog Pond, not both.' },
+      { time:'~18:00', icon:'🍕', text:'<strong>Regina Pizzeria</strong>, 11½ Thacher St, North End — no reservations, cards accepted', map:'https://www.google.com/maps/dir/?api=1&origin=Frog+Pond,Boston+Common,Boston,MA&destination=Regina+Pizzeria,11+Thacher+St,Boston,MA&travelmode=walking', warn:'Queue risk: arrive early or expect a wait. Cannoli after at <strong>Mike\'s Pastry, 300 Hanover St (cash only)</strong>. Walk back to The Dagny (~15 min).' }
     ],
     meals:[
-      { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop (daily) or Fin Point (weekdays 6:30–11:00); ~$10–30/person' },
-      { tag:'Lunch', text:'Quincy Market — Boston Chowda Co. / Boston & Maine Fish Co. / Wicked Lobsta; ~$90–110 family' },
-      { tag:'Dinner', text:'Regina Pizzeria, North End — 11½ Thacher St, 617-227-0765 (walk-in)' },
-      { tag:'Treat', text:'Cannoli — Mike\'s (cash only) or Modern Pastry (cards, shorter line)' }
+      { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop or Fin Point' },
+      { tag:'Lunch', text:'BOOKED 12:15 — Legal Sea Foods – Long Wharf, 255 State St (OpenTable 2111519420)' },
+      { tag:'Dinner', text:'Regina Pizzeria, North End — walk-in, no reservations, cards accepted' },
+      { tag:'Treat', text:'Cannoli — Mike\'s Pastry, 300 Hanover St (cash only)' }
     ]
   },
   {
     id:'dec30', date:'2026-12-30', label:'30 Dec', day:'Wednesday',
-    city:'Boston → NYC', theme:'nyc',
-    summary:'Drive: Wrentham outlets · New Haven apizza · Cliff St parking · Delmonico\'s 18:30',
+    city:'Boston → Newport → NYC', theme:'nyc',
+    summary:'Boston → Newport Ocean Drive → Wrentham outlets → NYC · Delmonico\'s 18:30',
     lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:true, co:false, doc:'https://drive.google.com/file/d/19wLEJlCsi2epnNE8ekaBgGrW7F6KSmUS/view', addr:'15 Gold St, New York, NY 10038', map:'https://www.google.com/maps/dir/?api=1&destination=Gild+Hall+A+Thompson+Hotel,15+Gold+St,New+York,NY+10038' },
     flights:[],
     docs:[
-      { label:'BOOKED · Parking: 15 Cliff St valet garage (between John & Fulton, ~2 min walk from Gild Hall) · SpotHero rental 142029213 · Wed 30 Dec 17:00 → Thu 31 Dec 17:00 · $60.42 paid; ~$10 Palisade oversize fee may be charged on site · covered, 24/7, no in-and-out · free cancel until 17:00 Wed. Add the plate in the SpotHero app. KEEP THE VALET TICKET.', doc:null },
-      { label:'DON\'T USE · Gild Hall valet: $75/24 h for SUVs, extra beyond 24 h, and their garage can\'t take large vehicles, so the Palisade may be refused.', doc:null },
-      { label:'BOOKED · Delmonico\'s — 18:30, party of 5, high chair · Booking #18846 (OpenTable; 15-min grace; free cancel until 18:25)', doc:'https://www.opentable.com/' },
-      { label:'BOOKED · Gild Hall: crib for Elarie and Thursday luggage storage confirmed by the hotel (31 Oct email)', doc:null }
+      { label:'BOOKED · Gild Hall 30–31 Dec — Expedia 73565976488648, Room 2 Double Beds · crib + Thu luggage storage confirmed', doc:'https://drive.google.com/file/d/19wLEJlCsi2epnNE8ekaBgGrW7F6KSmUS/view' },
+      { label:'BOOKED · Parking: 15 Cliff St valet garage — SpotHero 142029213, Wed 17:00 → Thu 17:00, ~$70.42 paid incl. oversize · plate added · no in-and-out · KEEP THE VALET TICKET', doc:null },
+      { label:'BOOKED · Delmonico\'s 18:30, table for 5, high chair — OpenTable #18846 · no deposit · free cancel until 18:25 · 15-min grace', doc:'https://www.opentable.com/' },
+      { label:'DEADLINES today: One World Observatory free cancellation ends 13:40 · SQ Book the Cook pre-order ~22:05 ET', doc:null }
     ],
     timeline:[
-      { time:'~08:45', icon:'🍳', text:'Breakfast at The Dagny — Tradesman Coffee Shop or Fin Point (weekdays 6:30–11:00)', map:null, warn:null },
-      { time:'~09:15', icon:'🅿️', text:'Check out, walk to International Place Garage and retrieve the Palisade (must exit by 11:30)', map:'https://www.google.com/maps/dir/?api=1&origin=The+Dagny+Boston,89+Broad+St,Boston,MA&destination=International+Place+Garage,55+Purchase+St,Boston,MA&travelmode=walking', warn:'Exit gate reads the plate; if not, scan the parking ticket you kept on Monday.' },
-      { time:'~09:30', icon:'🚗', text:'Depart Boston: I-93 S → I-95 S to Wrentham (~40 min)', map:'https://www.google.com/maps/dir/?api=1&origin=International+Place+Garage,Boston,MA&destination=Wrentham+Village+Premium+Outlets,Wrentham,MA&travelmode=driving', warn:null },
-      { time:'~10:15', icon:'🛍️', text:'<strong>Wrentham Village Premium Outlets</strong>, MA — shop until ~12:15, snacks there to tide the kids over', map:'https://www.google.com/maps/dir/?api=1&origin=Boston,MA&destination=Wrentham+Village+Premium+Outlets,Wrentham,MA&travelmode=driving', warn:'Massachusetts doesn\'t tax clothing under $175 per item. Luggage stays in the car: park close, cover the bags. New bags go in footwells.' },
-      { time:'~14:05', icon:'🍕', text:'<strong>New Haven apizza</strong> — Frank Pepe\'s or Sally\'s (~60 min), late lunch', map:'https://www.google.com/maps/dir/?api=1&origin=Wrentham+Village+Premium+Outlets,Wrentham,MA&destination=Frank+Pepe+Pizzeria,New+Haven,CT&travelmode=driving', warn:'~1 h 50 min from Wrentham; stop at a rest area if the baby needs a car-seat break. Both can have long waits: pick the shorter queue or call ahead. Leave New Haven by ~15:15.' },
-      { time:'Option', icon:'⛳', text:'<strong>Optional only: PGA TOUR Superstore, Norwalk</strong>, 51 Richards Ave, CT (right off I-95)', map:'https://www.google.com/maps/dir/?api=1&origin=Frank+Pepe+Pizzeria+Napoletana,New+Haven,CT&destination=PGA+TOUR+Superstore,51+Richards+Ave,Norwalk,CT&travelmode=driving', warn:'Only if you\'re well ahead of time: Delmonico\'s at 18:30 is the hard deadline. Weekdays 10:00–19:00.' },
-      { time:'17:00', icon:'🅿️', text:'<strong>Park at 15 Cliff St valet garage</strong> (booked from 17:00) — between John & Fulton St', map:'https://www.google.com/maps/dir/?api=1&destination=15+Cliff+St,New+York,NY+10038&travelmode=driving', warn:'Don\'t arrive before 17:00. Keep the valet ticket for Thursday. Clothes luggage stays in the car; take one overnight bag to Gild Hall. Do not use Gild Hall\'s valet.' },
-      { time:'~17:15', icon:'🏨', text:'Check in <strong>Gild Hall</strong>, 15 Gold St (~2 min walk from Cliff St). Crib already arranged.', map:'https://www.google.com/maps/dir/?api=1&origin=15+Cliff+St,New+York,NY&destination=Gild+Hall,15+Gold+St,New+York,NY&travelmode=walking', warn:null },
-      { time:'18:30', icon:'🥩', text:'<strong>Delmonico\'s</strong>, 56 Beaver St — BOOKED 18:30, party of 5, high chair · <strong>#18846</strong> (~8 min walk)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Delmonico%27s,56+Beaver+St,New+York,NY&travelmode=walking', warn:'Hard deadline of the day. 15-min grace period. If the drive runs late, move or cancel on OpenTable before 18:25.' },
-      { time:'By ~22:00', icon:'🍽️', text:'<strong>SQ Book the Cook</strong>: pre-order main courses for SQ23 (all four Business tickets)', map:'https://www.singaporeair.com/en_UK/plan-and-book/your-booking/', warn:'Deadline is 24 h before the 22:05 Thursday departure.' }
+      { time:'06:30', icon:'☕', text:'Nicholas solo: <strong>George Howell Coffee</strong>, 505 Washington St (Godfrey Hotel) — pour-over run', map:'https://www.google.com/maps/dir/?api=1&origin=The+Dagny+Boston,89+Broad+St,Boston,MA&destination=George+Howell+Coffee,505+Washington+St,Boston,MA&travelmode=walking', warn:'Back at The Dagny ~07:15 to pack and check out.' },
+      { time:'07:40', icon:'🅿️', text:'<strong>Retrieve the Palisade</strong>, International Place Garage, 55 Purchase St. Load bags.', map:'https://www.google.com/maps/dir/?api=1&origin=The+Dagny+Boston,89+Broad+St,Boston,MA&destination=International+Place+Garage,55+Purchase+St,Boston,MA&travelmode=walking', warn:'~300 miles of driving today: fill up on Route 24 if under half a tank.' },
+      { time:'08:00', icon:'🚗', text:'<strong>Wheels up Boston</strong> → Route 24 south → Sakonnet Bridge → Newport, RI (~70 mi, ~90 min)', map:'https://www.google.com/maps/dir/?api=1&origin=International+Place+Garage,Boston,MA&destination=Brenton+Point+State+Park,Newport,RI&travelmode=driving', warn:null },
+      { time:'09:30', icon:'🌊', text:'<strong>Newport Ocean Drive loop</strong> with a stop at <strong>Brenton Point State Park</strong> (to ~10:15)', map:'https://www.google.com/maps/dir/?api=1&origin=Newport,RI&destination=Brenton+Point+State+Park,Newport,RI&travelmode=driving', warn:'Forecast: morning snow showers, high 39°F, feels like 25°F, wind WNW 13 mph. Hats and gloves; Elarie bundled in the carrier.' },
+      { time:'10:20', icon:'🥯', text:'<strong>Simple Merchant Coffee</strong>, 513 Broadway, Newport — pour-over and brunch (bagels, breakfast burritos), to ~10:50', map:'https://www.google.com/maps/dir/?api=1&origin=Brenton+Point+State+Park,Newport,RI&destination=Simple+Merchant,513+Broadway,Newport,RI&travelmode=driving', warn:null },
+      { time:'10:50', icon:'🌉', text:'Leave Newport via the <strong>Claiborne Pell Bridge</strong> → RI-138 → I-95 north to Wrentham (~65 min)', map:'https://www.google.com/maps/dir/?api=1&origin=Simple+Merchant,513+Broadway,Newport,RI&destination=Wrentham+Village+Premium+Outlets,Wrentham,MA&travelmode=driving', warn:'All-electronic toll, billed through the rental.' },
+      { time:'11:55', icon:'🛍️', text:'<strong>Wrentham Village Premium Outlets</strong>, 1 Premium Outlet Blvd — Cheryl browsing, light lunch/snacks', map:'https://www.google.com/maps/dir/?api=1&destination=Wrentham+Village+Premium+Outlets,1+Premium+Outlet+Blvd,Wrentham,MA', warn:'<strong>Hard departure 13:50.</strong> Bags stay out of sight in the car; passports, electronics and medication on you.' },
+      { time:'13:40', icon:'⏰', text:'Deadline: <strong>One World Observatory</strong> free cancellation ends (keeping it unless plans change)', map:null, warn:null },
+      { time:'13:50', icon:'🚗', text:'<strong>Leave Wrentham</strong> → I-95 south to Manhattan (~194 mi)', map:'https://www.google.com/maps/dir/?api=1&origin=Wrentham+Village+Premium+Outlets,Wrentham,MA&destination=15+Cliff+St,New+York,NY&travelmode=driving', warn:'Take the Merritt Parkway (CT-15) only if live traffic favours it at the New Haven junction.' },
+      { time:'~15:50', icon:'⛽', text:'<strong>Milford Service Plaza</strong>, I-95 southbound between exits 41 and 40 — 15-min break (family restrooms, food, fuel)', map:'https://www.google.com/maps/dir/?api=1&destination=Milford+Service+Plaza+I-95+Southbound,Milford,CT', warn:'If you\'re on the Merritt, use the Fairfield service plaza instead.' },
+      { time:'17:45', icon:'🅿️', text:'<strong>Park at 15 Cliff St valet</strong> (SpotHero 142029213), then check in at <strong>Gild Hall</strong>, 15 Gold St (until ~18:05)', map:'https://www.google.com/maps/dir/?api=1&destination=15+Cliff+St,New+York,NY+10038&travelmode=driving', warn:'Plate added and oversize fee paid online. No in-and-out; keep the valet ticket. One overnight bag into the hotel; other bags out of sight in the car; passports, electronics and medication on you. Gild Hall: Expedia 73565976488648, crib + Thu luggage storage confirmed.' },
+      { time:'18:30', icon:'🥩', text:'<strong>Delmonico\'s</strong>, 56 Beaver St — BOOKED table for 5, high chair · OpenTable <strong>#18846</strong> (8–10 min walk)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Delmonico%27s,56+Beaver+St,New+York,NY&travelmode=walking', warn:'15-min grace; free cancellation until 18:25. Later tables checked 29 Dec (OpenTable 20:15, SevenRooms 20:45), so keeping 18:30.' },
+      { time:'By 22:05', icon:'🍽️', text:'<strong>SQ Book the Cook</strong> pre-order deadline for SQ23 (~22:05 ET)', map:'https://www.singaporeair.com/en_UK/plan-and-book/your-booking/', warn:null }
     ],
     meals:[
-      { tag:'Breakfast', text:'On-site at The Dagny — Tradesman Coffee Shop or Fin Point; ~$10–30/person' },
-      { tag:'Lunch', text:'Late: New Haven apizza ~14:05 — Pepe\'s or Sally\'s. Snacks at Wrentham.' },
-      { tag:'Dinner', text:'Delmonico\'s — booked 18:30, #18846, 56 Beaver St (walk from Gild Hall)' }
+      { tag:'Breakfast', text:'Nicholas: George Howell pour-over 06:30. Family: Simple Merchant, Newport ~10:20 (bagels, breakfast burritos)' },
+      { tag:'Lunch', text:'Light lunch / snacks at Wrentham outlets' },
+      { tag:'Snacks', text:'Milford Service Plaza ~15:50' },
+      { tag:'Dinner', text:'BOOKED 18:30 — Delmonico\'s, 56 Beaver St (OpenTable #18846)' }
     ]
   },
   {
     id:'dec31', date:'2026-12-31', label:'31 Dec', day:'Thursday',
     city:'New York City — Departure', theme:'nyc',
-    summary:'Statue of Liberty · 9/11 Memorial · OWO 13:40 · car from Cliff St 16:45 · SQ23 22:05',
+    summary:'Statue of Liberty 08:30 · 9/11 Memorial · OWO 13:40 · car from Cliff St 16:45 · SQ23 22:05',
     lodging:{ name:'Gild Hall, A Thompson Hotel by Hyatt', status:'booked', ci:false, co:true, doc:'https://drive.google.com/file/d/19wLEJlCsi2epnNE8ekaBgGrW7F6KSmUS/view' },
-    flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Business — Nicholas, Cheryl, Evan, Elena; Elarie lap infant', doc:'https://drive.google.com/file/d/1i2-e-YAMGgNPv-8UA56hDwROul5SjOnb/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
+    flights:[{ num:'SQ23', airline:'Singapore Airlines', from:'JFK', to:'SIN', dep:'22:05 JFK', arr:'06:00+2 SIN', cabin:'Business — Nicholas (FWUC3S), Cheryl (5PCOGY), Evan + Elena (EE42FX); Elarie lap infant', doc:'https://drive.google.com/file/d/1i2-e-YAMGgNPv-8UA56hDwROul5SjOnb/view', depTerm:'JFK T4', arrTerm:'SIN T3', checkin:'https://www.singaporeair.com/en_UK/flight-management/check-in/', track:'https://www.flightradar24.com/SQ23' }],
     docs:[
-      { label:'BOOKED · Alamo voucher (Hyundai Palisade) — return at JFK Federal Circle by 19:00', doc:'https://drive.google.com/file/d/1QquqZUoPWxyz3H-0FLQ5iJREnEcLJavt/view' },
-      { label:'BOOKED · 15 Cliff St valet garage until 17:00 today (SpotHero 142029213) — bring the valet ticket', doc:null },
-      { label:'BOOKED · Statue of Liberty ferry — 08:30 security check-in (QR on page 2; conf. 88187675)', doc:'https://drive.google.com/file/d/1O3zPfZJQ6WTXN7jpiFpJm1miJqqytZhH/view' },
-      { label:'BOOKED · One World Observatory — 13:40 tickets (free cancel until 30 Dec 13:40) (5 QR codes, scan at entry)', doc:'https://drive.google.com/file/d/1M9JPA98lZILkiI3TlwOJaA3B_Ffzmqc-/view' },
+      { label:'BOOKED · Alamo Palisade BTV→JFK — Klook MQE807362 · return at JFK Federal Circle by 19:00', doc:'https://drive.google.com/file/d/1QquqZUoPWxyz3H-0FLQ5iJREnEcLJavt/view' },
+      { label:'BOOKED · 15 Cliff St valet until 17:00 today (SpotHero 142029213) — bring the valet ticket + SpotHero pass', doc:null },
+      { label:'BOOKED · Statue of Liberty ferry — 08:30 security check-in (QR on page 2) · Pedestal Reserve, 2 adults + 2 children, $87.20, all sales final · conf. i88187676 / 88187675', doc:'https://drive.google.com/file/d/1O3zPfZJQ6WTXN7jpiFpJm1miJqqytZhH/view' },
+      { label:'BOOKED · One World Observatory — 13:40 tickets (Expedia, USD 159.05; 5 QR codes, scan at entry)', doc:'https://drive.google.com/file/d/1M9JPA98lZILkiI3TlwOJaA3B_Ffzmqc-/view' },
+      { label:'BOOKED · SQ23 JFK→SIN 22:05 — Nicholas FWUC3S · Cheryl 5PCOGY · Evan + Elena EE42FX · all Business, Elarie lap infant', doc:null },
       { label:'SQ23 Business — Evan e-ticket', doc:'https://drive.google.com/file/d/1N-Uvkxu91cvvHNhAJB2dEcXqHXY6tTOa/view' },
       { label:'SQ23 Business — Elena e-ticket', doc:'https://drive.google.com/file/d/1ODI-nHpn9knX7lpDWIr6sWi8zG8QeIwN/view' },
       { label:'SQ23 Business perks: priority check-in, priority security lane, priority boarding, 2 × 32 kg checked bags each. Lounge: Capital One Lounge, T4 (SQ\'s contract lounge; all four admitted on Business tickets)', doc:null }
     ],
     timeline:[
-      { time:'08:30', icon:'🗽', text:'<strong>Statue of Liberty ferry</strong> — BOOKED 08:30 security check-in, Liberty Island + Pedestal', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
+      { time:'08:30', icon:'🗽', text:'<strong>Statue of Liberty</strong> — Pedestal Reserve security check-in, BOOKED · i88187676 / 88187675', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=Battery+Park+City+Ferry+Landing,New+York,NY&travelmode=walking', warn:null },
       { time:'~12:00', icon:'🥪', text:'Lunch + farewell cheesecake — <strong>Stage Door Deli</strong>, 26 Vesey St (~10 min walk from Gild Hall)', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=26+Vesey+St,New+York,NY&travelmode=walking', warn:null },
       { time:'~13:30', icon:'🕊️', text:'9/11 Memorial reflecting pools — brief walk (same WTC complex, no transit)', map:null, warn:null },
-      { time:'13:40', icon:'🌆', text:'<strong>One World Observatory</strong> — BOOKED 13:40 entry', map:'https://www.google.com/maps/dir/?api=1&origin=9%2F11+Memorial+%26+Museum,New+York,NY&destination=One+World+Observatory,285+Fulton+St,New+York,NY&travelmode=walking', warn:null },
+      { time:'13:40', icon:'🌆', text:'<strong>One World Observatory</strong> — BOOKED 13:40 entry (Expedia, USD 159.05)', map:'https://www.google.com/maps/dir/?api=1&origin=9%2F11+Memorial+%26+Museum,New+York,NY&destination=One+World+Observatory,285+Fulton+St,New+York,NY&travelmode=walking', warn:null },
       { time:'~16:45', icon:'🅿️', text:'<strong>Retrieve the Palisade from 15 Cliff St</strong> — show the valet ticket and SpotHero pass', map:'https://www.google.com/maps/dir/?api=1&origin=Gild+Hall,15+Gold+St,New+York,NY&destination=15+Cliff+St,New+York,NY&travelmode=walking', warn:'Reservation ends at 17:00; later costs extra. Collect the overnight bag from Gild Hall first (luggage storage confirmed if needed).' },
-      { time:'~17:00', icon:'🚗', text:'<strong>Drive to JFK</strong> (15.6 mi — budget 45 min–1 h 15 min for NYE traffic)', map:'https://www.google.com/maps/dir/?api=1&origin=15+Cliff+St,New+York,NY&destination=JFK+Terminal+4,Queens,NY&travelmode=driving', warn:null },
+      { time:'~17:00', icon:'🚗', text:'<strong>Leave Manhattan for JFK</strong> (15.6 mi — budget 45 min–1 h 15 min for NYE traffic)', map:'https://www.google.com/maps/dir/?api=1&origin=15+Cliff+St,New+York,NY&destination=JFK+Terminal+4,Queens,NY&travelmode=driving', warn:null },
       { time:'~18:00', icon:'🧳', text:'<strong>Drop Cheryl, the kids and all bags at Terminal 4 Departures</strong> (SQ priority check-in counters)', map:null, warn:'Cheryl starts check-in with the bags while Nicholas returns the car.' },
-      { time:'~18:15', icon:'🚗', text:'Nicholas alone: <strong>return the Palisade to Alamo, Federal Circle</strong> (by 19:00), then free AirTrain to T4 (~4 min) and meet at SQ check-in', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+Terminal+4,Queens,NY&destination=Alamo+Rent+A+Car,JFK+Airport&travelmode=driving', warn:null },
-      { time:'~19:00', icon:'🛋️', text:'Priority security, then <strong>Capital One Lounge, T4</strong>', map:null, warn:'Private rooms and showers are by QR waitlist inside the lounge (45 / 30 min slots, no advance booking). Parents\' room available.' },
-      { time:'22:05', icon:'✈️', text:'<strong>SQ23 departs JFK T4</strong> → Singapore · all four in Business, Elarie on lap · priority boarding', map:null, warn:null }
+      { time:'~18:15', icon:'🚗', text:'Nicholas alone: <strong>return the Palisade to Alamo, Federal Circle</strong> (Klook MQE807362, by 19:00), then AirTrain to T4 and meet at SQ check-in', map:'https://www.google.com/maps/dir/?api=1&origin=JFK+Terminal+4,Queens,NY&destination=Alamo+Rent+A+Car,JFK+Airport&travelmode=driving', warn:null },
+      { time:'~19:00', icon:'🛋️', text:'Priority security, then <strong>Capital One Lounge, Terminal 4</strong> (all four ticketed passengers)', map:null, warn:'<strong>Join the QR waitlist immediately on entry</strong>: 2 private rooms (45 min) and a shower suite (30 min), bookable only in person. Parents\' room as the fallback for Elarie.' },
+      { time:'22:05', icon:'✈️', text:'<strong>SQ23 JFK → Singapore</strong> · all four in Business, Elarie on lap · FWUC3S / 5PCOGY / EE42FX', map:null, warn:null }
     ],
     meals:[
       { tag:'Breakfast', text:'Near Gild Hall (Financial District) — no longer free for adults since the Conrad switch; budget ~$80–120 for the family before the ferry' },
@@ -1021,13 +1028,14 @@ const LOCKED_COSTS = [
   { label:'AMNH — 15 Dec timed entry (4 pax)',              cat:'activities', amt:129.74,  date:'2026-12-15' },
   { label:'Top of the Rock — 15 Dec timed entry (4 pax)',  cat:'activities', amt:189.73,  date:'2026-12-15' },
   { label:'Statue of Liberty ferry (4 pax)',                cat:'activities', amt:87.20,   date:'2026-12-31' },
+  { label:'New England Aquarium — 29 Dec 09:40 (Tripster RD02185376)', cat:'activities', amt:120.00, date:'2026-12-29' },
   { label:'MIT Museum — 29 Dec Family Ticket', cat:'activities', amt:55.00, date:'2026-12-29' },
   { label:'One World Observatory — 31 Dec 13:40 (4 pax)', cat:'activities', amt:159.05,  date:'2026-12-31' },
   { label:'UberXXL Worthington → DFW (Reserve, 15:30)',    cat:'transport',  amt:58.98,   date:'2026-12-18' },
   { label:'UberXXL Beach Club → MCO (Reserve, 06:45)',      cat:'transport',  amt:56.97,   date:'2026-12-24' },
   { label:'Alamo SUV (7 days, BTV→JFK one-way)',           cat:'transport',  amt:798.82,  date:'2026-12-24' },
   { label:'Parking: International Place Garage, Boston (SpotHero, 28–30 Dec)', cat:'transport', amt:98.50, date:'2026-12-28' },
-  { label:'Parking: 15 Cliff St valet, NYC (SpotHero, 30–31 Dec; excl. ~$10 oversize on site)', cat:'transport', amt:60.42, date:'2026-12-30' },
+  { label:'Parking: 15 Cliff St valet, NYC (SpotHero, 30–31 Dec, incl. oversize)', cat:'transport', amt:70.42, date:'2026-12-30' },
 ];
 // Note: Worthington Renaissance Fort Worth (2 nts) excluded — cost TBC, work/self split pending
 

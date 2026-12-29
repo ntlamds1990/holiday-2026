@@ -1,6 +1,12 @@
 # Holiday Planner — Session Handoff
 **Last updated: 13 Dec 2026**
 
+## 29 Dec full trip update (11:30 ET) — supersedes earlier 29–31 Dec notes
+- 29 Dec: Aquarium booked (Tripster RD02185376, $120). Legal Sea Foods Long Wharf 12:15 (OpenTable 2111519420) replaces Quincy Market. MIT PT8-D5V-9BWL. Frog Pond recheck 16:00; Harvard optional; Regina + Mike's (cash).
+- 30 Dec FINAL: George Howell 06:30 → car 07:40 → Newport Ocean Drive/Brenton Point 09:30 → Simple Merchant 10:20 → Pell Bridge → Wrentham 11:55–13:50 (hard) → Milford plaza ~15:50 → Cliff St 17:45 → Delmonico's 18:30. Book the Cook by ~22:05; OWO free cancel ends 13:40.
+- 31 Dec: refs added (Statue i88187676/88187675, Alamo Klook MQE807362, SQ23 FWUC3S / 5PCOGY / EE42FX). Capital One Lounge QR waitlist on entry.
+- Dropped, do not re-add: New Haven apizza, PGA TOUR Norwalk, Quincy Market lunch, Red Lobster, Corner Cafe Newport.
+
 ## 27 Dec evening: Boston/NYC parking, MIT, Aquarium, Mon dinner, 31 Dec airport plan
 - BOOKED: International Place Garage (SpotHero 142027698, 28 Dec 15:30 → 30 Dec 11:30, $98.50 per email; user noted $88.51). Add Palisade plate before arrival.
 - BOOKED: 15 Cliff St valet (SpotHero 142029213, 30 Dec 17:00 → 31 Dec 17:00, $60.42 per email + ~$10 oversize on site). Add plate. Old 60 North End Ave booking was refunded 9 Dec. Do not use Gild Hall valet.
