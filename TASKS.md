@@ -3,7 +3,7 @@
 
 ## 29 Dec full trip update (11:30 ET) — supersedes earlier 29–31 Dec notes
 - 29 Dec: Aquarium booked (Tripster RD02185376, $120). Legal Sea Foods Long Wharf 12:15 (OpenTable 2111519420) replaces Quincy Market. MIT PT8-D5V-9BWL. Frog Pond recheck 16:00; Harvard optional; Regina + Mike's (cash).
-- 30 Dec FINAL: George Howell 06:30 → car 07:40 → Newport Ocean Drive/Brenton Point 09:30 → Simple Merchant 10:20 → Pell Bridge → Wrentham 11:55–13:50 (hard) → Milford plaza ~15:50 → Cliff St 17:45 → Delmonico's 18:30. Book the Cook by ~22:05; OWO free cancel ends 13:40.
+- 30 Dec REVISED: George Howell 06:30 → check out → car ~08:45, wheels up ~09:00 → Wrentham 10:00–11:40 → Newport drive-through ~12:50 (Ocean Drive, Brenton Point, Simple Merchant takeaway) → HARD leave 14:00 → Milford plaza ~16:00 → Cliff St / Gild Hall 17:50–18:15 → Delmonico's 18:30. Book the Cook by ~22:05; OWO free cancel ends 13:40.
 - 31 Dec: refs added (Statue i88187676/88187675, Alamo Klook MQE807362, SQ23 FWUC3S / 5PCOGY / EE42FX). Capital One Lounge QR waitlist on entry.
 - Dropped, do not re-add: New Haven apizza, PGA TOUR Norwalk, Quincy Market lunch, Red Lobster, Corner Cafe Newport.
 
